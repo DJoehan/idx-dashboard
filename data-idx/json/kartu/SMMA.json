@@ -61,8 +61,8 @@
  "stop_asal": "klaster",
  "stop_pct": 1.6548463356973995,
  "er": 0.2463768115942029,
- "er_persentil": 82.94117647058825,
- "er_n_populasi": 340,
+ "er_persentil": 82.26744186046511,
+ "er_n_populasi": 344,
  "likuiditas_median20": 44987500.0,
  "kualitas": {
   "riwayat": "cukup",
@@ -70,8 +70,8 @@
   "lilin": 5769,
   "nilai20": 44987500.0
  },
- "beku": 0,
- "beku_sejak": null,
+ "beku": 1,
+ "beku_sejak": "2026-11-27",
  "dihitung": "2026-11-27",
  "rsi": 62.849330742213326,
  "stochrsi": [
@@ -200,12 +200,12 @@
  },
  "fundamental": {
   "name": "PT Sinar Mas Multiartha Tbk",
-  "updated": "2026-11-21 04:11",
+  "updated": "2026-11-28 04:52",
   "harga_pada": "2026-11-27",
-  "pe": 83.26771653543307,
-  "pb": 5.0947,
+  "pe": 83.27099492105988,
+  "pb": 5.0886,
   "pbv": 5.088649568643717,
-  "eps": 254.0,
+  "eps": 253.99,
   "roe": 0.04715,
   "der": 47.267,
   "npm": 0.039130002,
@@ -230,24 +230,24 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-11-27",
-  "n_total": 1665,
+  "akhir": "2026-11-30",
+  "n_total": 1666,
   "periode": {
    "5": {
     "n": 5,
-    "beli": 99800,
+    "beli": 96100,
     "jual": 0,
-    "net": 99800,
-    "porsi_beli_pct": 92.6648096564531,
+    "net": 96100,
+    "porsi_beli_pct": 93.03000968054211,
     "porsi_jual_pct": 0.0
    },
    "20": {
     "n": 20,
-    "beli": 537700,
-    "jual": 5200,
-    "net": 532500,
-    "porsi_beli_pct": 92.34071784303623,
-    "porsi_jual_pct": 0.8930104756998112
+    "beli": 535900,
+    "jual": 5000,
+    "net": 530900,
+    "porsi_beli_pct": 92.31696813092162,
+    "porsi_jual_pct": 0.8613264427217916
    }
   },
   "isian_stockbit": []
@@ -275,9 +275,9 @@
  },
  "freq": 2,
  "ukuran_order": 7.0,
- "peringkat_value": 642,
- "peringkat_volume": 809,
- "peringkat_freq": 829,
+ "peringkat_value": 1,
+ "peringkat_volume": 1,
+ "peringkat_freq": 2,
  "porsi_asing": 0.5,
  "net_asing_rp": 29610000,
  "label_fd": "F 50% : D 50%",
@@ -287,12 +287,12 @@
  "asing_net_5h": 2097262500,
  "asing_net_20h": 11166785000,
  "asing_streak": 13,
- "tiket_broker_maks": null,
- "broker_tiket_maks_kode": null,
- "bval_maks": null,
- "nego_blok_rp": null,
+ "tiket_broker_maks": 14805000.0,
+ "broker_tiket_maks_kode": "DH",
+ "bval_maks": 29610000.0,
+ "nego_blok_rp": 0.0,
  "nego_broker_maks_kode": null,
- "top3_pct": null,
- "number_broker_buysell": null,
- "label_accdist": null
+ "top3_pct": 200,
+ "number_broker_buysell": 0,
+ "label_accdist": "Dist"
 }

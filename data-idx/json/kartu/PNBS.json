@@ -1,21 +1,21 @@
 {
  "kode": "PNBS",
- "tgl": "2026-11-27",
+ "tgl": "2026-11-30",
  "harga": 36.0,
  "prev": 36.0,
  "chg": 0.0,
- "n": 3112,
+ "n": 3113,
  "mulai": "2014-01-15",
- "ma20": 36.2,
- "ma50": 39.62,
- "ma200": 47.86,
- "atr": 2.10038993520581,
- "atr_pct": 5.834416486682806,
+ "ma20": 36.15,
+ "ma50": 39.34,
+ "ma200": 47.77,
+ "atr": 2.093219225548252,
+ "atr_pct": 5.814497848745145,
  "support": [
   {
-   "level": 34.0,
-   "sentuhan": 4,
-   "terakhir": "2026-11-20",
+   "level": 34.2,
+   "sentuhan": 5,
+   "terakhir": "2026-11-23",
    "dalam_atr": true,
    "harga": 34
   }
@@ -47,22 +47,22 @@
  "stop_asal": "klaster",
  "stop_pct": 5.555555555555555,
  "er": 0.2222222222222222,
- "er_persentil": 65.29411764705883,
- "er_n_populasi": 340,
+ "er_persentil": 64.24418604651163,
+ "er_n_populasi": 344,
  "likuiditas_median20": 60036200.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "tipis",
-  "lilin": 3112,
+  "lilin": 3113,
   "nilai20": 60036200.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-11-27",
+ "dihitung": "2026-11-30",
  "rsi": 42.215618414571345,
  "stochrsi": [
-  68.05089941646035,
-  74.30567027024028
+  52.22737945366291,
+  65.58099913773185
  ],
  "target": [
   {
@@ -71,30 +71,30 @@
    "sentuhan": 2,
    "terakhir": "2026-11-18",
    "fp": {
-    "n": 3091,
+    "n": 3092,
     "n_efektif": 155,
     "kena": 731,
-    "stop": 1300,
+    "stop": 1301,
     "lewat": 1060,
-    "p_kena": 23.649304432222582,
-    "p_stop": 42.057586541572306,
+    "p_kena": 23.641655886157828,
+    "p_stop": 42.07632600258732,
     "median_hari": 7,
     "q1": 3,
     "q3": 12,
-    "harapan": 0.2911679068262698
+    "harapan": 0.28927698720712947
    },
    "fp60": {
-    "n": 3051,
+    "n": 3052,
     "n_efektif": 51,
     "kena": 1061,
-    "stop": 1501,
+    "stop": 1502,
     "lewat": 489,
-    "p_kena": 34.77548344804982,
-    "p_stop": 49.19698459521468,
+    "p_kena": 34.76408912188729,
+    "p_stop": 49.21363040629096,
     "median_hari": 12,
     "q1": 5,
     "q3": 25,
-    "harapan": 1.1307767944936091
+    "harapan": 1.1285859909713118
    }
   },
   {
@@ -103,30 +103,30 @@
    "sentuhan": 1,
    "terakhir": "2026-10-20",
    "fp": {
-    "n": 3091,
+    "n": 3092,
     "n_efektif": 155,
     "kena": 378,
-    "stop": 1355,
+    "stop": 1356,
     "lewat": 1358,
-    "p_kena": 12.229052086703332,
-    "p_stop": 43.83694597217729,
+    "p_kena": 12.225097024579561,
+    "p_stop": 43.855109961190166,
     "median_hari": 10.0,
     "q1": 6,
     "q3": 16,
-    "harapan": -0.05751464826197905
+    "harapan": -0.05929279862009462
    },
    "fp60": {
-    "n": 3051,
+    "n": 3052,
     "n_efektif": 51,
     "kena": 720,
-    "stop": 1663,
+    "stop": 1664,
     "lewat": 668,
-    "p_kena": 23.59882005899705,
-    "p_stop": 54.50671910848902,
+    "p_kena": 23.591087811271297,
+    "p_stop": 54.521625163827004,
     "median_hari": 20.0,
     "q1": 10,
     "q3": 33,
-    "harapan": 1.56050839433337
+    "harapan": 1.5581767875345856
    }
   },
   {
@@ -135,30 +135,30 @@
    "sentuhan": 1,
    "terakhir": "2026-10-09",
    "fp": {
-    "n": 3091,
+    "n": 3092,
     "n_efektif": 155,
     "kena": 185,
-    "stop": 1370,
+    "stop": 1371,
     "lewat": 1536,
-    "p_kena": 5.985118084762213,
-    "p_stop": 44.32222581688774,
+    "p_kena": 5.983182406209573,
+    "p_stop": 44.340232858990944,
     "median_hari": 10,
     "q1": 6,
     "q3": 15,
-    "harapan": -0.7998130773931484
+    "harapan": -0.801351157107949
    },
    "fp60": {
-    "n": 3051,
+    "n": 3052,
     "n_efektif": 51,
     "kena": 474,
-    "stop": 1708,
+    "stop": 1709,
     "lewat": 869,
-    "p_kena": 15.535889872173058,
-    "p_stop": 55.98164536217634,
+    "p_kena": 15.530799475753604,
+    "p_stop": 55.996068152031455,
     "median_hari": 25.0,
     "q1": 13,
     "q3": 39,
-    "harapan": 1.2054335554827196
+    "harapan": 1.2032182903742537
    }
   }
  ],
@@ -186,10 +186,10 @@
  },
  "fundamental": {
   "name": "PT Bank Panin Dubai Syariah Tbk",
-  "updated": "2026-11-21 04:07",
-  "harga_pada": "2026-11-27",
+  "updated": "2026-11-28 04:49",
+  "harga_pada": "2026-11-30",
   "pe": 27.69230769230769,
-  "pb": 0.4845,
+  "pb": 0.4714,
   "pbv": 0.47141398004347485,
   "eps": 1.3,
   "roe": 0.017029999,
@@ -216,8 +216,8 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-11-27",
-  "n_total": 1665,
+  "akhir": "2026-11-30",
+  "n_total": 1666,
   "periode": {
    "5": {
     "n": 5,
@@ -229,24 +229,24 @@
    },
    "20": {
     "n": 20,
-    "beli": 1460900,
+    "beli": 821200,
     "jual": 86800,
-    "net": 1374100,
-    "porsi_beli_pct": 3.333363756257615,
-    "porsi_jual_pct": 0.1980532370752009
+    "net": 734400,
+    "porsi_beli_pct": 1.8906847170419487,
+    "porsi_jual_pct": 0.19984344062255374
    }
   },
   "isian_stockbit": []
  },
  "ma5": 36.4,
- "ma100": 44.86,
- "ma150": 46.71333333333333,
+ "ma100": 44.72,
+ "ma150": 46.62,
  "bb20": {
-  "mid": 36.2,
-  "atas": 38.354065922853806,
-  "bawah": 34.0459340771462
+  "mid": 36.15,
+  "atas": 38.27367605815953,
+  "bawah": 34.02632394184047
  },
- "posisi_bb": -0.0928,
+ "posisi_bb": -0.0706,
  "ichimoku": {
   "tenkan": 37.5,
   "kijun": 36.5,
@@ -255,23 +255,23 @@
   "di_atas_kumo": false
  },
  "regresi60": {
-  "kemiringan": -0.2858849680466796,
-  "tengah": 32.91639344262295,
-  "posisi": 1.247
+  "kemiringan": -0.2799944429008058,
+  "tengah": 32.856830601092895,
+  "posisi": 1.2532
  },
- "freq": 114,
- "ukuran_order": 62.6579,
- "peringkat_value": 656,
- "peringkat_volume": 475,
- "peringkat_freq": 537,
+ "freq": 172,
+ "ukuran_order": 138.7965,
+ "peringkat_value": 583,
+ "peringkat_volume": 377,
+ "peringkat_freq": 508,
  "porsi_asing": 0.0,
  "net_asing_rp": 0,
  "label_fd": "F 0% : D 100%",
- "tiket_avg": 223973.68,
- "tiket_avg_med60": 474872.05,
- "tiket_lonjakan": 0.4717,
+ "tiket_avg": 496792.44,
+ "tiket_avg_med60": 482746.4,
+ "tiket_lonjakan": 1.0291,
  "asing_net_5h": 0,
- "asing_net_20h": 48486000,
+ "asing_net_20h": 25356800,
  "asing_streak": 0,
  "tiket_broker_maks": null,
  "broker_tiket_maks_kode": null,
