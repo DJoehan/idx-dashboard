@@ -1,30 +1,23 @@
 {
  "kode": "NETV",
- "tgl": "2026-11-30",
- "harga": 33.0,
- "prev": 35.0,
- "chg": -5.714285714285716,
- "n": 1160,
+ "tgl": "2026-12-03",
+ "harga": 29.0,
+ "prev": 29.0,
+ "chg": 0.0,
+ "n": 1163,
  "mulai": "2022-01-26",
- "ma20": 26.85,
- "ma50": 31.46,
- "ma200": 62.05,
- "atr": 2.6355653435758852,
- "atr_pct": 7.986561647199652,
+ "ma20": 27.65,
+ "ma50": 30.24,
+ "ma200": 60.545,
+ "atr": 2.6466242929432284,
+ "atr_pct": 9.126290665321477,
  "support": [
   {
-   "level": 31.0,
+   "level": 25.5,
    "sentuhan": 2,
-   "terakhir": "2026-10-02",
-   "dalam_atr": true,
-   "harga": 31
-  },
-  {
-   "level": 26.0,
-   "sentuhan": 1,
-   "terakhir": "2026-10-20",
+   "terakhir": "2026-11-26",
    "dalam_atr": false,
-   "harga": 26
+   "harga": 25
   },
   {
    "level": 23.0,
@@ -35,6 +28,13 @@
   }
  ],
  "resistance": [
+  {
+   "level": 34.0,
+   "sentuhan": 1,
+   "terakhir": "2026-10-27",
+   "dalam_atr": false,
+   "harga": 34
+  },
   {
    "level": 40.0,
    "sentuhan": 1,
@@ -48,144 +48,137 @@
    "terakhir": "2026-09-25",
    "dalam_atr": false,
    "harga": 50
-  },
-  {
-   "level": 56.0,
-   "sentuhan": 1,
-   "terakhir": "2026-07-22",
-   "dalam_atr": false,
-   "harga": 56
   }
  ],
- "stop": 31,
+ "stop": 25,
  "stop_asal": "klaster",
- "stop_pct": 6.0606060606060606,
+ "stop_pct": 13.793103448275861,
  "er": 0.2222222222222222,
- "er_persentil": 64.24418604651163,
- "er_n_populasi": 344,
- "likuiditas_median20": 181790100.0,
+ "er_persentil": 64.70588235294117,
+ "er_n_populasi": 340,
+ "likuiditas_median20": 184727700.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "tipis",
-  "lilin": 1160,
-  "nilai20": 181790100.0
+  "lilin": 1163,
+  "nilai20": 184727700.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-11-30",
- "rsi": 60.25450270816904,
+ "dihitung": "2026-12-03",
+ "rsi": 49.81647598975694,
  "stochrsi": [
-  80.6468657534199,
-  73.53121258999607
+  42.510845460576256,
+  60.04693090205405
  ],
  "target": [
   {
+   "harga": 34,
+   "pct": 17.24137931034483,
+   "sentuhan": 1,
+   "terakhir": "2026-10-27",
+   "fp": {
+    "n": 1142,
+    "n_efektif": 57,
+    "kena": 393,
+    "stop": 480,
+    "lewat": 269,
+    "p_kena": 34.413309982486865,
+    "p_stop": 42.03152364273205,
+    "median_hari": 6,
+    "q1": 3,
+    "q3": 11,
+    "harapan": 0.13587777039676396
+   },
+   "fp60": {
+    "n": 1102,
+    "n_efektif": 18,
+    "kena": 410,
+    "stop": 678,
+    "lewat": 14,
+    "p_kena": 37.20508166969147,
+    "p_stop": 61.524500907441016,
+    "median_hari": 6.0,
+    "q1": 3,
+    "q3": 12,
+    "harapan": -2.071468802803678
+   }
+  },
+  {
    "harga": 40,
-   "pct": 21.21212121212121,
+   "pct": 37.93103448275862,
    "sentuhan": 1,
    "terakhir": "2026-10-12",
    "fp": {
-    "n": 1139,
+    "n": 1142,
     "n_efektif": 57,
-    "kena": 195,
-    "stop": 850,
-    "lewat": 94,
-    "p_kena": 17.120280948200175,
-    "p_stop": 74.6268656716418,
-    "median_hari": 5,
-    "q1": 3,
-    "q3": 8,
-    "harapan": -0.89126559714795
+    "kena": 157,
+    "stop": 547,
+    "lewat": 438,
+    "p_kena": 13.747810858143609,
+    "p_stop": 47.8984238178634,
+    "median_hari": 8,
+    "q1": 5,
+    "q3": 14,
+    "harapan": -1.391992270064618
    },
    "fp60": {
-    "n": 1099,
+    "n": 1102,
     "n_efektif": 18,
-    "kena": 208,
-    "stop": 887,
-    "lewat": 4,
-    "p_kena": 18.926296633303004,
-    "p_stop": 80.70973612374887,
-    "median_hari": 5.0,
-    "q1": 3,
-    "q3": 10,
-    "harapan": -0.8768301761932333
+    "kena": 201,
+    "stop": 868,
+    "lewat": 33,
+    "p_kena": 18.23956442831216,
+    "p_stop": 78.76588021778585,
+    "median_hari": 12,
+    "q1": 5,
+    "q3": 19,
+    "harapan": -3.945803867576192
    }
   },
   {
    "harga": 50,
-   "pct": 51.515151515151516,
+   "pct": 72.41379310344827,
    "sentuhan": 20,
    "terakhir": "2026-09-25",
    "fp": {
-    "n": 1139,
+    "n": 1142,
     "n_efektif": 57,
-    "kena": 78,
-    "stop": 899,
-    "lewat": 162,
-    "p_kena": 6.848112379280071,
-    "p_stop": 78.92888498683055,
-    "median_hari": 8.0,
-    "q1": 5,
-    "q3": 13,
-    "harapan": -1.2557533189666636
-   },
-   "fp60": {
-    "n": 1099,
-    "n_efektif": 18,
-    "kena": 113,
-    "stop": 976,
-    "lewat": 10,
-    "p_kena": 10.282074613284804,
-    "p_stop": 88.80800727934486,
-    "median_hari": 12,
-    "q1": 6,
-    "q3": 24,
-    "harapan": -0.08547715554084956
-   }
-  },
-  {
-   "harga": 56,
-   "pct": 69.6969696969697,
-   "sentuhan": 1,
-   "terakhir": "2026-07-22",
-   "fp": {
-    "n": 1139,
-    "n_efektif": 57,
-    "kena": 58,
-    "stop": 902,
-    "lewat": 179,
-    "p_kena": 5.092186128182616,
-    "p_stop": 79.19227392449517,
-    "median_hari": 10.0,
-    "q1": 7,
-    "q3": 14,
-    "harapan": -1.2504323303269742
-   },
-   "fp60": {
-    "n": 1099,
-    "n_efektif": 18,
-    "kena": 99,
-    "stop": 990,
-    "lewat": 10,
-    "p_kena": 9.008189262966333,
-    "p_stop": 90.08189262966333,
-    "median_hari": 16,
+    "kena": 66,
+    "stop": 553,
+    "lewat": 523,
+    "p_kena": 5.779334500875657,
+    "p_stop": 48.42381786339755,
+    "median_hari": 11.0,
     "q1": 9,
-    "q3": 31,
-    "harapan": 0.8189262966333031
+    "q3": 16,
+    "harapan": -2.4941119632828075
+   },
+   "fp60": {
+    "n": 1102,
+    "n_efektif": 18,
+    "kena": 123,
+    "stop": 900,
+    "lewat": 79,
+    "p_kena": 11.161524500907442,
+    "p_stop": 81.66969147005445,
+    "median_hari": 18,
+    "q1": 11,
+    "q3": 32,
+    "harapan": -3.1823017710745365
    }
   }
  ],
  "musiman": {
   "n": 5,
-  "naik": 4,
-  "mentah": 80.0,
-  "tersusut": 52.35109717868339,
-  "bawah": 37.552826411853886,
-  "atas": 96.37768390302125,
-  "median": 11.009174311926607,
-  "dasar": 29.310344827586203,
-  "total_bulan": 58
+  "naik": 1,
+  "mentah": 20.0,
+  "tersusut": 24.80739599383667,
+  "bawah": 3.6223160969787456,
+  "atas": 62.44717358814612,
+  "median": -12.121212121212121,
+  "dasar": 28.8135593220339,
+  "total_bulan": 59
  },
  "sektor": {
   "nama": "PT MDTV Media Technologies Tbk",
@@ -201,10 +194,10 @@
  "fundamental": {
   "name": "PT MDTV Media Technologies Tbk",
   "updated": "2026-11-28 04:47",
-  "harga_pada": "2026-11-30",
+  "harga_pada": "2026-12-03",
   "pe": null,
   "pb": 3.4391,
-  "pbv": 3.2426058759948906,
+  "pbv": 2.8495627395106613,
   "eps": -5.31,
   "roe": -0.51474,
   "der": 115.654,
@@ -230,37 +223,37 @@
    "frekuensi": "kali"
   },
   "mulai": "2022-01-26",
-  "akhir": "2026-11-30",
-  "n_total": 1160,
+  "akhir": "2026-12-03",
+  "n_total": 1163,
   "periode": {
    "5": {
     "n": 5,
-    "beli": 1294400,
-    "jual": 685700,
-    "net": 608700,
-    "porsi_beli_pct": 0.3857457642170738,
-    "porsi_jual_pct": 0.20434631529948044
+    "beli": 2069000,
+    "jual": 4145200,
+    "net": -2076200,
+    "porsi_beli_pct": 0.46731536695097836,
+    "porsi_jual_pct": 0.9362569642751067
    },
    "20": {
     "n": 20,
-    "beli": 4340200,
-    "jual": 1597000,
-    "net": 2743200,
-    "porsi_beli_pct": 0.9900825220847804,
-    "porsi_jual_pct": 0.364306204269249
+    "beli": 5012200,
+    "jual": 5051700,
+    "net": -39500,
+    "porsi_beli_pct": 0.9315086008711824,
+    "porsi_jual_pct": 0.938849606763687
    }
   },
   "isian_stockbit": []
  },
- "ma5": 29.4,
- "ma100": 41.04,
- "ma150": 49.593333333333334,
+ "ma5": 31.4,
+ "ma100": 40.43,
+ "ma150": 48.38,
  "bb20": {
-  "mid": 26.85,
-  "atas": 32.37358579185659,
-  "bawah": 21.32641420814341
+  "mid": 27.65,
+  "atas": 33.063871073455665,
+  "bawah": 22.236128926544332
  },
- "posisi_bb": 1.1134,
+ "posisi_bb": 0.2494,
  "ichimoku": {
   "tenkan": 30.0,
   "kijun": 29.0,
@@ -269,24 +262,24 @@
   "di_atas_kumo": false
  },
  "regresi60": {
-  "kemiringan": -0.4666574048346763,
-  "tengah": 20.78360655737705,
-  "posisi": 2.5058
+  "kemiringan": -0.4088357877188108,
+  "tengah": 21.472677595628415,
+  "posisi": 1.4428
  },
- "freq": 1284,
- "ukuran_order": 554.2555,
- "peringkat_value": 213,
- "peringkat_volume": 65,
- "peringkat_freq": 205,
- "porsi_asing": 0.0,
- "net_asing_rp": 105600,
- "label_fd": "F 0% : D 100%",
- "tiket_avg": 1829114.25,
- "tiket_avg_med60": 703720.93,
- "tiket_lonjakan": 2.5992,
- "asing_net_5h": 20583100,
- "asing_net_20h": 79753100,
- "asing_streak": 15,
+ "freq": 725,
+ "ukuran_order": 237.1352,
+ "peringkat_value": 357,
+ "peringkat_volume": 174,
+ "peringkat_freq": 269,
+ "porsi_asing": 0.0105,
+ "net_asing_rp": -10458500,
+ "label_fd": "F 1% : D 99%",
+ "tiket_avg": 700216.28,
+ "tiket_avg_med60": 709001.81,
+ "tiket_lonjakan": 0.9876,
+ "asing_net_5h": -65118600,
+ "asing_net_20h": -8237100,
+ "asing_streak": -3,
  "tiket_broker_maks": null,
  "broker_tiket_maks_kode": null,
  "bval_maks": null,

@@ -1,0 +1,1003 @@
+{
+ "tanggal": "2026-11-25",
+ "horizon": 5,
+ "dinilaiPada": "2026-12-03T21:07:02+07:00",
+ "hariBursaTerakhirSaatDinilai": "2026-12-03",
+ "kelasBukti": "CATATAN",
+ "era": "nilai-transaksi",
+ "n": 100,
+ "menang": 35,
+ "kalah": 5,
+ "gantung": 60,
+ "tak_masuk": 0,
+ "ambigu": 0,
+ "menangDariTuntas": 87.5,
+ "menangDariSemua": 35.0,
+ "preset": [
+  {
+   "preset": "scalping",
+   "n": 20,
+   "menang": 7,
+   "kalah": 0,
+   "gantung": 13,
+   "tak_masuk": 0,
+   "ambigu": 0,
+   "menangDariTuntas": 100.0,
+   "menangDariSemua": 35.0,
+   "saham": [
+    {
+     "kode": "SMCB",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "MFMI",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "CDIA",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 6.383,
+     "tglKeluar": "2026-11-26"
+    },
+    {
+     "kode": "BMRI",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -0.25,
+     "tglKeluar": "2026-11-30"
+    },
+    {
+     "kode": "BBCA",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 1.2876,
+     "tglKeluar": "2026-11-30"
+    },
+    {
+     "kode": "MBMA",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -1.7544,
+     "tglKeluar": "2026-12-01"
+    },
+    {
+     "kode": "BBNI",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": "2026-12-02"
+    },
+    {
+     "kode": "ASII",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 2.2523,
+     "tglKeluar": "2026-11-30"
+    },
+    {
+     "kode": "BYAN",
+     "tpSl": "gantung",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -3.3766,
+     "tglKeluar": null
+    },
+    {
+     "kode": "BHAT",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "TRUK",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "IGAR",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "DPNS",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "BIMA",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "GLOB",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "UNIT",
+     "tpSl": "gantung",
+     "openTinggi": "tak_terukur",
+     "tutupTutup": "tak_terukur",
+     "persen": null,
+     "tglKeluar": null
+    },
+    {
+     "kode": "MTSM",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "IBST",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "FASW",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "IHSG",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 0.8573,
+     "tglKeluar": "2026-11-30"
+    }
+   ],
+   "definisi": {
+    "openTinggi": {
+     "menang": 8,
+     "kalah": 11,
+     "takTerukur": 1,
+     "winRate": 42.1
+    },
+    "tutupTutup": {
+     "menang": 4,
+     "kalah": 15,
+     "takTerukur": 1,
+     "winRate": 21.1,
+     "rataPersen": 0.2842
+    },
+    "tpSl": {
+     "menang": 7,
+     "kalah": 0,
+     "gantung": 13,
+     "tak_masuk": 0,
+     "ambigu": 0,
+     "menangDariTuntas": 100.0,
+     "menangDariSemua": 35.0
+    }
+   }
+  },
+  {
+   "preset": "swing",
+   "n": 20,
+   "menang": 12,
+   "kalah": 1,
+   "gantung": 7,
+   "tak_masuk": 0,
+   "ambigu": 0,
+   "menangDariTuntas": 92.3,
+   "menangDariSemua": 60.0,
+   "saham": [
+    {
+     "kode": "BMRI",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -0.25,
+     "tglKeluar": "2026-11-30"
+    },
+    {
+     "kode": "BBCA",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 1.2876,
+     "tglKeluar": "2026-11-30"
+    },
+    {
+     "kode": "WMUU",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": "2026-11-30"
+    },
+    {
+     "kode": "BIKE",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "PWON",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 2.6667,
+     "tglKeluar": "2026-11-27"
+    },
+    {
+     "kode": "MYOR",
+     "tpSl": "gantung",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 1.9868,
+     "tglKeluar": null
+    },
+    {
+     "kode": "INDF",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 1.4235,
+     "tglKeluar": "2026-11-27"
+    },
+    {
+     "kode": "UNVR",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 2.1672,
+     "tglKeluar": "2026-11-27"
+    },
+    {
+     "kode": "AXIO",
+     "tpSl": "gantung",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -4.5455,
+     "tglKeluar": null
+    },
+    {
+     "kode": "MKNT",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "ASPR",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 1.0417,
+     "tglKeluar": "2026-11-27"
+    },
+    {
+     "kode": "IDEA",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 9.6774,
+     "tglKeluar": "2026-11-26"
+    },
+    {
+     "kode": "ACES",
+     "tpSl": "gantung",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -0.5587,
+     "tglKeluar": null
+    },
+    {
+     "kode": "MAPA",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 0.8197,
+     "tglKeluar": "2026-11-27"
+    },
+    {
+     "kode": "VOKS",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 13.3333,
+     "tglKeluar": "2026-11-26"
+    },
+    {
+     "kode": "BNGA",
+     "tpSl": "gantung",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -2.1472,
+     "tglKeluar": null
+    },
+    {
+     "kode": "INTP",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -0.4016,
+     "tglKeluar": "2026-12-02"
+    },
+    {
+     "kode": "AYAM",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": "2026-11-30"
+    },
+    {
+     "kode": "ARII",
+     "tpSl": "kalah",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -6.9444,
+     "tglKeluar": "2026-12-01"
+    },
+    {
+     "kode": "INOV",
+     "tpSl": "gantung",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 0.6369,
+     "tglKeluar": null
+    }
+   ],
+   "definisi": {
+    "openTinggi": {
+     "menang": 18,
+     "kalah": 2,
+     "takTerukur": 0,
+     "winRate": 90.0
+    },
+    "tutupTutup": {
+     "menang": 10,
+     "kalah": 10,
+     "takTerukur": 0,
+     "winRate": 50.0,
+     "rataPersen": 1.0097
+    },
+    "tpSl": {
+     "menang": 12,
+     "kalah": 1,
+     "gantung": 7,
+     "tak_masuk": 0,
+     "ambigu": 0,
+     "menangDariTuntas": 92.3,
+     "menangDariSemua": 60.0
+    }
+   }
+  },
+  {
+   "preset": "whale-tiket",
+   "n": 20,
+   "menang": 4,
+   "kalah": 3,
+   "gantung": 13,
+   "tak_masuk": 0,
+   "ambigu": 0,
+   "menangDariTuntas": 57.1,
+   "menangDariSemua": 20.0,
+   "saham": [
+    {
+     "kode": "HRME",
+     "tpSl": "menang",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": -3.7736,
+     "tglKeluar": "2026-12-02"
+    },
+    {
+     "kode": "META",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "BIKE",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "BREN",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -0.8696,
+     "tglKeluar": "2026-11-30"
+    },
+    {
+     "kode": "MPXL",
+     "tpSl": "kalah",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": -6.7901,
+     "tglKeluar": "2026-11-27"
+    },
+    {
+     "kode": "MIDI",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 0.8197,
+     "tglKeluar": "2026-11-30"
+    },
+    {
+     "kode": "SGER",
+     "tpSl": "gantung",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -2.5,
+     "tglKeluar": null
+    },
+    {
+     "kode": "TMPO",
+     "tpSl": "kalah",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -6.5574,
+     "tglKeluar": "2026-11-27"
+    },
+    {
+     "kode": "CNMA",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": "2026-12-02"
+    },
+    {
+     "kode": "GPRA",
+     "tpSl": "gantung",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -2.2472,
+     "tglKeluar": null
+    },
+    {
+     "kode": "TRIO",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "BHAT",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "TRUK",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "TSPC",
+     "tpSl": "gantung",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 0.4425,
+     "tglKeluar": null
+    },
+    {
+     "kode": "MLBI",
+     "tpSl": "kalah",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -2.6316,
+     "tglKeluar": "2026-11-27"
+    },
+    {
+     "kode": "IPAC",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "MTPS",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "DPNS",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "GLOB",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "KOIN",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    }
+   ],
+   "definisi": {
+    "openTinggi": {
+     "menang": 8,
+     "kalah": 12,
+     "takTerukur": 0,
+     "winRate": 40.0
+    },
+    "tutupTutup": {
+     "menang": 2,
+     "kalah": 18,
+     "takTerukur": 0,
+     "winRate": 10.0,
+     "rataPersen": -1.2054
+    },
+    "tpSl": {
+     "menang": 4,
+     "kalah": 3,
+     "gantung": 13,
+     "tak_masuk": 0,
+     "ambigu": 0,
+     "menangDariTuntas": 57.1,
+     "menangDariSemua": 20.0
+    }
+   }
+  },
+  {
+   "preset": "whale-akdis",
+   "n": 20,
+   "menang": 0,
+   "kalah": 1,
+   "gantung": 19,
+   "tak_masuk": 0,
+   "ambigu": 0,
+   "menangDariTuntas": 0.0,
+   "menangDariSemua": 0.0,
+   "saham": [
+    {
+     "kode": "MKNT",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "WSKT",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "WIKA",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "TRUK",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "IGAR",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "ZINC",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "WSBP",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "TRIL",
+     "tpSl": "gantung",
+     "openTinggi": "tak_terukur",
+     "tutupTutup": "tak_terukur",
+     "persen": null,
+     "tglKeluar": null
+    },
+    {
+     "kode": "IPPE",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "DPNS",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "TOYS",
+     "tpSl": "gantung",
+     "openTinggi": "tak_terukur",
+     "tutupTutup": "tak_terukur",
+     "persen": null,
+     "tglKeluar": null
+    },
+    {
+     "kode": "LCGP",
+     "tpSl": "gantung",
+     "openTinggi": "tak_terukur",
+     "tutupTutup": "tak_terukur",
+     "persen": null,
+     "tglKeluar": null
+    },
+    {
+     "kode": "DEAL",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "BIMA",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "GLOB",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "INTA",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "ALTO",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "SURE",
+     "tpSl": "kalah",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": -1.107,
+     "tglKeluar": "2026-11-26"
+    },
+    {
+     "kode": "MTSM",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "SMCB",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    }
+   ],
+   "definisi": {
+    "openTinggi": {
+     "menang": 0,
+     "kalah": 17,
+     "takTerukur": 3,
+     "winRate": 0.0
+    },
+    "tutupTutup": {
+     "menang": 0,
+     "kalah": 17,
+     "takTerukur": 3,
+     "winRate": 0.0,
+     "rataPersen": -0.0651
+    },
+    "tpSl": {
+     "menang": 0,
+     "kalah": 1,
+     "gantung": 19,
+     "tak_masuk": 0,
+     "ambigu": 0,
+     "menangDariTuntas": 0.0,
+     "menangDariSemua": 0.0
+    }
+   }
+  },
+  {
+   "preset": "whale-asing",
+   "n": 20,
+   "menang": 12,
+   "kalah": 0,
+   "gantung": 8,
+   "tak_masuk": 0,
+   "ambigu": 0,
+   "menangDariTuntas": 100.0,
+   "menangDariSemua": 60.0,
+   "saham": [
+    {
+     "kode": "ANTM",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 0.7634,
+     "tglKeluar": "2026-11-30"
+    },
+    {
+     "kode": "INDY",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 2.4055,
+     "tglKeluar": "2026-11-30"
+    },
+    {
+     "kode": "PWON",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 2.6667,
+     "tglKeluar": "2026-11-27"
+    },
+    {
+     "kode": "MDIA",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": "2026-12-02"
+    },
+    {
+     "kode": "MAPA",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 0.8197,
+     "tglKeluar": "2026-11-27"
+    },
+    {
+     "kode": "AALI",
+     "tpSl": "gantung",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 0.7979,
+     "tglKeluar": null
+    },
+    {
+     "kode": "MNCN",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 1.2658,
+     "tglKeluar": "2026-11-30"
+    },
+    {
+     "kode": "BMTR",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 1.4925,
+     "tglKeluar": "2026-11-30"
+    },
+    {
+     "kode": "MAPI",
+     "tpSl": "gantung",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -1.4423,
+     "tglKeluar": null
+    },
+    {
+     "kode": "WBSA",
+     "tpSl": "gantung",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "SILO",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 2.2152,
+     "tglKeluar": "2026-11-27"
+    },
+    {
+     "kode": "PTPP",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "WIIM",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 1.3245,
+     "tglKeluar": "2026-11-26"
+    },
+    {
+     "kode": "OLIV",
+     "tpSl": "menang",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": -3.9216,
+     "tglKeluar": "2026-11-30"
+    },
+    {
+     "kode": "PNBN",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 2.5806,
+     "tglKeluar": "2026-11-27"
+    },
+    {
+     "kode": "BMHS",
+     "tpSl": "menang",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -0.5025,
+     "tglKeluar": "2026-12-01"
+    },
+    {
+     "kode": "DRMA",
+     "tpSl": "gantung",
+     "openTinggi": "menang",
+     "tutupTutup": "kalah",
+     "persen": -1.0582,
+     "tglKeluar": null
+    },
+    {
+     "kode": "CASS",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": -0.5525,
+     "tglKeluar": null
+    },
+    {
+     "kode": "SMMA",
+     "tpSl": "gantung",
+     "openTinggi": "kalah",
+     "tutupTutup": "kalah",
+     "persen": 0.0,
+     "tglKeluar": null
+    },
+    {
+     "kode": "NATO",
+     "tpSl": "gantung",
+     "openTinggi": "menang",
+     "tutupTutup": "menang",
+     "persen": 0.5348,
+     "tglKeluar": null
+    }
+   ],
+   "definisi": {
+    "openTinggi": {
+     "menang": 16,
+     "kalah": 4,
+     "takTerukur": 0,
+     "winRate": 80.0
+    },
+    "tutupTutup": {
+     "menang": 11,
+     "kalah": 9,
+     "takTerukur": 0,
+     "winRate": 55.0,
+     "rataPersen": 0.4695
+    },
+    "tpSl": {
+     "menang": 12,
+     "kalah": 0,
+     "gantung": 8,
+     "tak_masuk": 0,
+     "ambigu": 0,
+     "menangDariTuntas": 100.0,
+     "menangDariSemua": 60.0
+    }
+   }
+  }
+ ]
+}

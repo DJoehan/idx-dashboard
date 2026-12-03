@@ -32,8 +32,8 @@
  "stop_asal": "klaster",
  "stop_pct": 68.21862348178138,
  "er": 0.21739130434782608,
- "er_persentil": 59.01162790697675,
- "er_n_populasi": 344,
+ "er_persentil": 59.411764705882355,
+ "er_n_populasi": 340,
  "likuiditas_median20": 5075759600.0,
  "kualitas": {
   "riwayat": "cukup",
@@ -41,8 +41,8 @@
   "lilin": 1257,
   "nilai20": 5075759600.0
  },
- "beku": 0,
- "beku_sejak": null,
+ "beku": 2,
+ "beku_sejak": "2026-11-30",
  "dihitung": "2026-11-30",
  "rsi": 83.14982601222049,
  "stochrsi": [
@@ -104,24 +104,24 @@
    "frekuensi": "kali"
   },
   "mulai": "2021-09-09",
-  "akhir": "2026-11-30",
-  "n_total": 1257,
+  "akhir": "2026-12-03",
+  "n_total": 1260,
   "periode": {
    "5": {
     "n": 5,
-    "beli": 22558600,
-    "jual": 20794700,
-    "net": 1763900,
-    "porsi_beli_pct": 19.68878271957715,
-    "porsi_jual_pct": 18.149279211422296
+    "beli": 10005100,
+    "jual": 7046700,
+    "net": 2958400,
+    "porsi_beli_pct": 23.701466372918294,
+    "porsi_jual_pct": 16.693198777627746
    },
    "20": {
     "n": 20,
-    "beli": 61546200,
-    "jual": 47234000,
-    "net": 14312200,
-    "porsi_beli_pct": 15.601527345677932,
-    "porsi_jual_pct": 11.973485652172702
+    "beli": 55607700,
+    "jual": 41552400,
+    "net": 14055300,
+    "porsi_beli_pct": 16.606843520987578,
+    "porsi_jual_pct": 12.409328289454233
    }
   },
   "isian_stockbit": []
@@ -149,9 +149,9 @@
  },
  "freq": 1619,
  "ukuran_order": 172.2909,
- "peringkat_value": 97,
- "peringkat_volume": 133,
- "peringkat_freq": 162,
+ "peringkat_value": 1,
+ "peringkat_volume": 1,
+ "peringkat_freq": 1,
  "porsi_asing": 0.1651,
  "net_asing_rp": 2916406000,
  "label_fd": "F 17% : D 83%",
@@ -161,12 +161,12 @@
  "asing_net_5h": 948749000,
  "asing_net_20h": 4495214900,
  "asing_streak": 1,
- "tiket_broker_maks": null,
- "broker_tiket_maks_kode": null,
- "bval_maks": null,
- "nego_blok_rp": null,
+ "tiket_broker_maks": 27093567.0,
+ "broker_tiket_maks_kode": "SQ",
+ "bval_maks": 2760369800.0,
+ "nego_blok_rp": 0.0,
  "nego_broker_maks_kode": null,
- "top3_pct": null,
- "number_broker_buysell": null,
- "label_accdist": null
+ "top3_pct": 94.04,
+ "number_broker_buysell": -4,
+ "label_accdist": "Acc"
 }

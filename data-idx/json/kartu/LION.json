@@ -1,22 +1,22 @@
 {
  "kode": "LION",
- "tgl": "2026-11-30",
- "harga": 268.0,
- "prev": 262.0,
- "chg": 2.2900763358778553,
- "n": 5814,
+ "tgl": "2026-12-03",
+ "harga": 278.0,
+ "prev": 268.0,
+ "chg": 3.731343283582089,
+ "n": 5817,
  "mulai": "2003-01-01",
- "ma20": 247.4,
- "ma50": 269.92,
- "ma200": 358.98,
- "atr": 24.769862497512353,
- "atr_pct": 9.24248600653446,
+ "ma20": 252.5,
+ "ma50": 264.08,
+ "ma200": 356.97,
+ "atr": 22.889718625012627,
+ "atr_pct": 8.233711735616053,
  "support": [
   {
    "level": 252.0,
    "sentuhan": 2,
    "terakhir": "2026-10-02",
-   "dalam_atr": true,
+   "dalam_atr": false,
    "harga": 252
   },
   {
@@ -29,13 +29,6 @@
  ],
  "resistance": [
   {
-   "level": 284.0,
-   "sentuhan": 1,
-   "terakhir": "2026-10-23",
-   "dalam_atr": true,
-   "harga": 284
-  },
-  {
    "level": 308.5,
    "sentuhan": 4,
    "terakhir": "2026-11-20",
@@ -43,142 +36,149 @@
    "harga": 310
   },
   {
-   "level": 379.09090909090907,
-   "sentuhan": 22,
+   "level": 378.94736842105266,
+   "sentuhan": 19,
    "terakhir": "2026-09-22",
    "dalam_atr": false,
    "harga": 380
+  },
+  {
+   "level": 444.1818181818182,
+   "sentuhan": 11,
+   "terakhir": "2026-09-07",
+   "dalam_atr": false,
+   "harga": 446
   }
  ],
  "stop": 252,
  "stop_asal": "klaster",
- "stop_pct": 5.970149253731343,
- "er": 0.21839755639097744,
- "er_persentil": 61.627906976744185,
- "er_n_populasi": 344,
- "likuiditas_median20": 11991500.0,
+ "stop_pct": 9.352517985611511,
+ "er": 0.21875,
+ "er_persentil": 62.35294117647059,
+ "er_n_populasi": 340,
+ "likuiditas_median20": 12734800.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "tipis",
-  "lilin": 5814,
-  "nilai20": 11991500.0
+  "lilin": 5817,
+  "nilai20": 12734800.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-11-30",
- "rsi": 56.592222978776775,
+ "dihitung": "2026-12-03",
+ "rsi": 62.26666294482303,
  "stochrsi": [
-  97.57591034660915,
-  95.29738798234392
+  100.0,
+  100.0
  ],
  "target": [
   {
-   "harga": 284,
-   "pct": 5.970149253731343,
-   "sentuhan": 1,
-   "terakhir": "2026-10-23",
-   "fp": {
-    "n": 5793,
-    "n_efektif": 290,
-    "kena": 2102,
-    "stop": 2282,
-    "lewat": 1409,
-    "p_kena": 36.285171759019505,
-    "p_stop": 39.39237010184706,
-    "median_hari": 4.0,
-    "q1": 2,
-    "q3": 9,
-    "harapan": -0.18550437867627156
-   },
-   "fp60": {
-    "n": 5753,
-    "n_efektif": 96,
-    "kena": 2602,
-    "stop": 2811,
-    "lewat": 340,
-    "p_kena": 45.22857639492439,
-    "p_stop": 48.86146358421693,
-    "median_hari": 6.0,
-    "q1": 2,
-    "q3": 16,
-    "harapan": -0.2168887874204506
-   }
-  },
-  {
    "harga": 310,
-   "pct": 15.671641791044777,
+   "pct": 11.510791366906476,
    "sentuhan": 4,
    "terakhir": "2026-11-20",
    "fp": {
-    "n": 5793,
+    "n": 5796,
     "n_efektif": 290,
-    "kena": 1005,
-    "stop": 2674,
-    "lewat": 2114,
-    "p_kena": 17.348524080787158,
-    "p_stop": 46.15915760400483,
-    "median_hari": 7,
+    "kena": 1684,
+    "stop": 1705,
+    "lewat": 2407,
+    "p_kena": 29.054520358868185,
+    "p_stop": 29.416839199447896,
+    "median_hari": 7.0,
     "q1": 3,
-    "q3": 13,
-    "harapan": -0.03697205325006214
+    "q3": 12,
+    "harapan": 0.5931900442379017
    },
    "fp60": {
-    "n": 5753,
+    "n": 5756,
     "n_efektif": 96,
-    "kena": 1627,
-    "stop": 3456,
-    "lewat": 670,
-    "p_kena": 28.28089692334434,
-    "p_stop": 60.07300538849296,
-    "median_hari": 15,
+    "kena": 2531,
+    "stop": 2500,
+    "lewat": 725,
+    "p_kena": 43.97150799166087,
+    "p_stop": 43.43293954134816,
+    "median_hari": 12,
     "q1": 5,
-    "q3": 30,
-    "harapan": 0.8456327782260264
+    "q3": 26,
+    "harapan": 0.99939506351833
    }
   },
   {
    "harga": 380,
-   "pct": 41.7910447761194,
-   "sentuhan": 22,
+   "pct": 36.69064748201439,
+   "sentuhan": 19,
    "terakhir": "2026-09-22",
    "fp": {
-    "n": 5793,
+    "n": 5796,
     "n_efektif": 290,
-    "kena": 152,
-    "stop": 2823,
-    "lewat": 2818,
-    "p_kena": 2.6238563783877096,
-    "p_stop": 48.73122734334542,
-    "median_hari": 8.5,
-    "q1": 4,
-    "q3": 14,
-    "harapan": -1.8127900116197881
+    "kena": 315,
+    "stop": 1918,
+    "lewat": 3563,
+    "p_kena": 5.434782608695652,
+    "p_stop": 33.091787439613526,
+    "median_hari": 11,
+    "q1": 6,
+    "q3": 16,
+    "harapan": -1.1008584436798392
    },
    "fp60": {
-    "n": 5753,
+    "n": 5756,
     "n_efektif": 96,
-    "kena": 483,
-    "stop": 3923,
-    "lewat": 1347,
-    "p_kena": 8.395619676690421,
-    "p_stop": 68.19050929949591,
-    "median_hari": 31,
+    "kena": 896,
+    "stop": 3131,
+    "lewat": 1729,
+    "p_kena": 15.56636553161918,
+    "p_stop": 54.395413481584434,
+    "median_hari": 30.0,
     "q1": 15,
-    "q3": 46,
-    "harapan": -0.5624580037410727
+    "q3": 45,
+    "harapan": 0.6240594737552572
+   }
+  },
+  {
+   "harga": 446,
+   "pct": 60.431654676258994,
+   "sentuhan": 11,
+   "terakhir": "2026-09-07",
+   "fp": {
+    "n": 5796,
+    "n_efektif": 290,
+    "kena": 98,
+    "stop": 1927,
+    "lewat": 3771,
+    "p_kena": 1.6908212560386473,
+    "p_stop": 33.247066942719115,
+    "median_hari": 10.5,
+    "q1": 6,
+    "q3": 16,
+    "harapan": -2.087646652864044
+   },
+   "fp60": {
+    "n": 5756,
+    "n_efektif": 96,
+    "kena": 301,
+    "stop": 3179,
+    "lewat": 2276,
+    "p_kena": 5.229325920778318,
+    "p_stop": 55.229325920778315,
+    "median_hari": 33,
+    "q1": 16,
+    "q3": 49,
+    "harapan": -2.0051644577319383
    }
   }
  ],
  "musiman": {
   "n": 24,
-  "naik": 10,
-  "mentah": 41.66666666666667,
-  "tersusut": 41.095571095571096,
-  "bawah": 24.467347246538232,
-  "atas": 61.16566235061137,
+  "naik": 11,
+  "mentah": 45.83333333333333,
+  "tersusut": 44.47154471544715,
+  "bawah": 27.89105835168143,
+  "atas": 64.92544644689336,
   "median": 0.0,
-  "dasar": 38.81118881118881,
-  "total_bulan": 286
+  "dasar": 39.02439024390244,
+  "total_bulan": 287
  },
  "sektor": {
   "nama": "Lion Metal Works Tbk",
@@ -194,10 +194,10 @@
  "fundamental": {
   "name": "PT Lion Metal Works Tbk",
   "updated": "2026-11-28 04:44",
-  "harga_pada": "2026-11-30",
+  "harga_pada": "2026-12-03",
   "pe": null,
   "pb": 0.3094,
-  "pbv": 0.3164601803350699,
+  "pbv": 0.3282683960192143,
   "eps": -8.273,
   "roe": -0.06911,
   "der": 5.675,
@@ -223,8 +223,8 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-11-30",
-  "n_total": 1666,
+  "akhir": "2026-12-03",
+  "n_total": 1669,
   "periode": {
    "5": {
     "n": 5,
@@ -232,54 +232,54 @@
     "jual": 10000,
     "net": -10000,
     "porsi_beli_pct": 0.0,
-    "porsi_jual_pct": 0.6873797085510036
+    "porsi_jual_pct": 0.6809669731018045
    },
    "20": {
     "n": 20,
-    "beli": 13100,
+    "beli": 10000,
     "jual": 92700,
-    "net": -79600,
-    "porsi_beli_pct": 0.312552191444182,
-    "porsi_jual_pct": 2.2117242860210435
+    "net": -82700,
+    "porsi_beli_pct": 0.23699490460955092,
+    "porsi_jual_pct": 2.196942765730537
    }
   },
   "isian_stockbit": []
  },
- "ma5": 260.4,
- "ma100": 313.3,
- "ma150": 328.8,
+ "ma5": 268.8,
+ "ma100": 311.96,
+ "ma150": 325.85333333333335,
  "bb20": {
-  "mid": 247.4,
-  "atas": 270.9660773146487,
-  "bawah": 223.8339226853513
+  "mid": 252.5,
+  "atas": 279.3588905206451,
+  "bawah": 225.6411094793549
  },
- "posisi_bb": 0.8741,
+ "posisi_bb": 0.9494,
  "ichimoku": {
-  "tenkan": 277.0,
+  "tenkan": 282.0,
   "kijun": 269.0,
-  "senkou_a": 273.0,
-  "senkou_b": 304.0,
+  "senkou_a": 275.5,
+  "senkou_b": 301.0,
   "di_atas_kumo": false
  },
  "regresi60": {
-  "kemiringan": -2.498138371769936,
-  "tengah": 213.57158469945355,
-  "posisi": 1.9074
+  "kemiringan": -2.07229786051681,
+  "tengah": 220.56721311475405,
+  "posisi": 1.8876
  },
- "freq": 916,
- "ukuran_order": 14.5218,
- "peringkat_value": 398,
- "peringkat_volume": 451,
- "peringkat_freq": 245,
- "porsi_asing": 0.0037,
- "net_asing_rp": -2923000,
+ "freq": 36,
+ "ukuran_order": 6.3889,
+ "peringkat_value": 766,
+ "peringkat_volume": 727,
+ "peringkat_freq": 700,
+ "porsi_asing": 0.0,
+ "net_asing_rp": 0,
  "label_fd": "F 0% : D 100%",
- "tiket_avg": 426842.36,
- "tiket_avg_med60": 336255.56,
- "tiket_lonjakan": 1.2694,
+ "tiket_avg": 175322.22,
+ "tiket_avg_med60": 291691.53,
+ "tiket_lonjakan": 0.6011,
  "asing_net_5h": -2923000,
- "asing_net_20h": -22683800,
- "asing_streak": -1,
+ "asing_net_20h": -23427800,
+ "asing_streak": 0,
  "tiket_broker_maks": null,
  "broker_tiket_maks_kode": null,
  "bval_maks": null,

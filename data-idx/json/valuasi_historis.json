@@ -1,8 +1,8 @@
 {
- "diperbarui": "2026-12-01T07:44:53+07:00",
+ "diperbarui": "2026-12-03T21:06:56+07:00",
  "sumber": "keuangan_idx (XBRL tahunan) x ohlc x daftar_emiten.saham (ListedShares)",
  "catatan": "P/E & P/B per tahun buku pada basis jumlah saham HARI INI — sepadan dengan deret harga yang sudah disesuaikan pemecahan saham. Bukan rasio apa adanya yang tercetak di laporan tahun ybs.",
- "n": 833,
+ "n": 832,
  "emiten": {
   "AALI": {
    "saham": 1924688333,
@@ -2547,16 +2547,16 @@
    }
   },
   "BMAS": {
-   "saham": 17921635680,
+   "saham": 17922478009,
    "tahun_terakhir": "2025",
-   "eps_dasar": 1.7754,
-   "bv_dasar": 362.7995,
+   "eps_dasar": 1.7753,
+   "bv_dasar": 362.7825,
    "pe": {
-    "2019": 40.195,
-    "2020": 43.074,
-    "2021": 145.319,
-    "2022": 99.789,
-    "2023": 160.082
+    "2019": 40.196,
+    "2020": 43.076,
+    "2021": 145.326,
+    "2022": 99.794,
+    "2023": 160.089
    },
    "pb": {
     "2019": 1.954,
@@ -2564,7 +2564,7 @@
     "2021": 8.751,
     "2022": 3.638,
     "2023": 1.506,
-    "2024": 1.58,
+    "2024": 1.581,
     "2025": 1.75
    }
   },
@@ -4099,7 +4099,7 @@
    }
   },
   "CSIS": {
-   "saham": 1829805332,
+   "saham": 1829805336,
    "tahun_terakhir": "2025",
    "eps_dasar": 9.4906,
    "bv_dasar": 208.389,
@@ -4205,7 +4205,7 @@
    }
   },
   "CYBR": {
-   "saham": 13488413844,
+   "saham": 13488414944,
    "tahun_terakhir": "2025",
    "eps_dasar": 4.7619,
    "bv_dasar": 18.9965,
@@ -4966,26 +4966,6 @@
     "2023": 0.328,
     "2024": 0.292,
     "2025": 0.238
-   }
-  },
-  "EDGE": {
-   "saham": 2020250000,
-   "tahun_terakhir": "2025",
-   "eps_dasar": 59.8263,
-   "bv_dasar": 905.6038,
-   "pe": {
-    "2021": 76.513,
-    "2022": 43.434,
-    "2023": 40.309,
-    "2024": 32.209,
-    "2025": 75.385
-   },
-   "pb": {
-    "2021": 9.161,
-    "2022": 6.671,
-    "2023": 6.934,
-    "2024": 4.374,
-    "2025": 4.98
    }
   },
   "EKAD": {
@@ -6953,7 +6933,7 @@
    }
   },
   "INET": {
-   "saham": 22378502096,
+   "saham": 22378505709,
    "tahun_terakhir": "2025",
    "eps_dasar": 1.0943,
    "bv_dasar": 19.1796,
@@ -7243,7 +7223,7 @@
    }
   },
   "ISAP": {
-   "saham": 4020383952,
+   "saham": 4020383954,
    "tahun_terakhir": "2025",
    "eps_dasar": 0.4032,
    "bv_dasar": 42.9573,
@@ -8886,7 +8866,7 @@
    }
   },
   "MANG": {
-   "saham": 3812609727,
+   "saham": 3812611627,
    "tahun_terakhir": "2025",
    "eps_dasar": null,
    "bv_dasar": 36.1741,
@@ -9395,7 +9375,7 @@
    }
   },
   "MGNA": {
-   "saham": 3411213864,
+   "saham": 3411221164,
    "tahun_terakhir": "2025",
    "eps_dasar": 0.4265,
    "bv_dasar": 12.2927,
@@ -9407,7 +9387,7 @@
     "2022": 3.805,
     "2023": 0.871,
     "2024": 1.835,
-    "2025": 20.174
+    "2025": 20.175
    }
   },
   "MGRO": {
@@ -10807,18 +10787,18 @@
    }
   },
   "PACK": {
-   "saham": 34142302411,
+   "saham": 34143476411,
    "tahun_terakhir": "2025",
    "eps_dasar": 0.837,
-   "bv_dasar": 3.09,
+   "bv_dasar": 3.0899,
    "pe": {
-    "2023": 44.752,
-    "2025": 169.644
+    "2023": 44.753,
+    "2025": 169.65
    },
    "pb": {
     "2023": 1.871,
-    "2024": 27.769,
-    "2025": 45.954
+    "2024": 27.77,
+    "2025": 45.956
    }
   },
   "PADA": {
@@ -12070,7 +12050,7 @@
    }
   },
   "PYFA": {
-   "saham": 11236752719,
+   "saham": 11236752751,
    "tahun_terakhir": "2025",
    "eps_dasar": null,
    "bv_dasar": 87.6749,
@@ -15881,6 +15861,7 @@
   "DOID": "non_idr",
   "DSSA": "non_idr",
   "DUCK": "tanpa_saham",
+  "EDGE": "tanpa_saham",
   "EMAS": "non_idr",
   "EMMI": "tak_ada_laporan",
   "ENRG": "non_idr",
