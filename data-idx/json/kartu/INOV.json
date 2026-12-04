@@ -1,17 +1,24 @@
 {
  "kode": "INOV",
- "tgl": "2026-12-03",
+ "tgl": "2026-12-04",
  "harga": 161.0,
- "prev": 156.0,
- "chg": 3.205128205128216,
- "n": 1791,
+ "prev": 161.0,
+ "chg": 0.0,
+ "n": 1792,
  "mulai": "2019-07-10",
- "ma20": 153.35,
- "ma50": 143.7,
- "ma200": 138.18,
- "atr": 9.163277270632724,
- "atr_pct": 5.691476565610388,
+ "ma20": 154.05,
+ "ma50": 144.3,
+ "ma200": 138.235,
+ "atr": 9.151614608444673,
+ "atr_pct": 5.684232676052591,
  "support": [
+  {
+   "level": 155.0,
+   "sentuhan": 1,
+   "terakhir": "2026-11-27",
+   "dalam_atr": true,
+   "harga": 155
+  },
   {
    "level": 124.5,
    "sentuhan": 18,
@@ -25,13 +32,6 @@
    "terakhir": "2026-06-30",
    "dalam_atr": false,
    "harga": 107
-  },
-  {
-   "level": 86.09677419354838,
-   "sentuhan": 31,
-   "terakhir": "2026-06-08",
-   "dalam_atr": false,
-   "harga": 86
   }
  ],
  "resistance": [
@@ -57,26 +57,26 @@
    "harga": 202
   }
  ],
- "stop": 124,
+ "stop": 155,
  "stop_asal": "klaster",
- "stop_pct": 22.981366459627328,
+ "stop_pct": 3.7267080745341614,
  "er": 0.18181818181818182,
- "er_persentil": 13.823529411764707,
- "er_n_populasi": 340,
+ "er_persentil": 13.450292397660817,
+ "er_n_populasi": 342,
  "likuiditas_median20": 526800400.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "cukup",
-  "lilin": 1791,
+  "lilin": 1792,
   "nilai20": 526800400.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-12-03",
+ "dihitung": "2026-12-04",
  "rsi": 60.12344867982507,
  "stochrsi": [
-  29.247619837242393,
-  28.909378506089762
+  34.09790342384113,
+  29.055546912139572
  ],
  "target": [
   {
@@ -85,30 +85,30 @@
    "sentuhan": 2,
    "terakhir": "2026-10-29",
    "fp": {
-    "n": 1770,
-    "n_efektif": 88,
-    "kena": 1218,
-    "stop": 108,
-    "lewat": 444,
-    "p_kena": 68.8135593220339,
-    "p_stop": 6.101694915254238,
-    "median_hari": 4.0,
+    "n": 1771,
+    "n_efektif": 89,
+    "kena": 647,
+    "stop": 1118,
+    "lewat": 6,
+    "p_kena": 36.533032185206096,
+    "p_stop": 63.12817617165444,
+    "median_hari": 2,
     "q1": 1,
-    "q3": 8,
-    "harapan": 2.8718812506579647
+    "q3": 5,
+    "harapan": -0.08347040483146362
    },
    "fp60": {
-    "n": 1730,
+    "n": 1731,
     "n_efektif": 29,
-    "kena": 1401,
-    "stop": 275,
-    "lewat": 54,
-    "p_kena": 80.98265895953757,
-    "p_stop": 15.895953757225435,
-    "median_hari": 5,
-    "q1": 2,
-    "q3": 13,
-    "harapan": 1.376871432161706
+    "kena": 636,
+    "stop": 1095,
+    "lewat": 0,
+    "p_kena": 36.741767764298096,
+    "p_stop": 63.258232235701904,
+    "median_hari": 2.0,
+    "q1": 1,
+    "q3": 5,
+    "harapan": -0.07535227187099647
    }
   },
   {
@@ -117,30 +117,30 @@
    "sentuhan": 1,
    "terakhir": "2026-11-20",
    "fp": {
-    "n": 1770,
-    "n_efektif": 88,
-    "kena": 515,
-    "stop": 158,
-    "lewat": 1097,
-    "p_kena": 29.09604519774011,
-    "p_stop": 8.926553672316384,
-    "median_hari": 9,
-    "q1": 4,
-    "q3": 14,
-    "harapan": 3.3701793171211003
+    "n": 1771,
+    "n_efektif": 89,
+    "kena": 276,
+    "stop": 1370,
+    "lewat": 125,
+    "p_kena": 15.584415584415584,
+    "p_stop": 77.35742518351213,
+    "median_hari": 7.0,
+    "q1": 3,
+    "q3": 12,
+    "harapan": 0.021042959201209133
    },
    "fp60": {
-    "n": 1730,
+    "n": 1731,
     "n_efektif": 29,
-    "kena": 810,
-    "stop": 467,
-    "lewat": 453,
-    "p_kena": 46.82080924855491,
-    "p_stop": 26.99421965317919,
-    "median_hari": 15.0,
-    "q1": 7,
-    "q3": 30,
-    "harapan": 2.520733852726817
+    "kena": 314,
+    "stop": 1394,
+    "lewat": 23,
+    "p_kena": 18.13980358174466,
+    "p_stop": 80.5314846909301,
+    "median_hari": 9.0,
+    "q1": 3,
+    "q3": 15,
+    "harapan": 0.37891428140844186
    }
   },
   {
@@ -149,30 +149,30 @@
    "sentuhan": 1,
    "terakhir": "2026-04-30",
    "fp": {
-    "n": 1770,
-    "n_efektif": 88,
-    "kena": 361,
-    "stop": 163,
-    "lewat": 1246,
-    "p_kena": 20.395480225988702,
-    "p_stop": 9.209039548022599,
-    "median_hari": 10,
-    "q1": 5,
-    "q3": 15,
-    "harapan": 3.0775169316068363
+    "n": 1771,
+    "n_efektif": 89,
+    "kena": 204,
+    "stop": 1388,
+    "lewat": 179,
+    "p_kena": 11.518915866741954,
+    "p_stop": 78.37380011293055,
+    "median_hari": 9.0,
+    "q1": 4,
+    "q3": 14,
+    "harapan": 0.012625775520725302
    },
    "fp60": {
-    "n": 1730,
+    "n": 1731,
     "n_efektif": 29,
-    "kena": 639,
-    "stop": 485,
-    "lewat": 606,
-    "p_kena": 36.9364161849711,
-    "p_stop": 28.034682080924856,
-    "median_hari": 18,
-    "q1": 9,
-    "q3": 34,
-    "harapan": 2.9634150719850654
+    "kena": 241,
+    "stop": 1450,
+    "lewat": 40,
+    "p_kena": 13.92258809936453,
+    "p_stop": 83.76660889659156,
+    "median_hari": 11,
+    "q1": 4,
+    "q3": 18,
+    "harapan": 0.42376682418879685
    }
   }
  ],
@@ -201,7 +201,7 @@
  "fundamental": {
   "name": "PT Inocycle Technology Group Tbk",
   "updated": "2026-11-28 04:42",
-  "harga_pada": "2026-12-03",
+  "harga_pada": "2026-12-04",
   "pe": 8.672699849170437,
   "pb": 0.6923,
   "pbv": 0.7054658265342787,
@@ -217,8 +217,8 @@
   "float_pct": 21.62,
   "week52_high": 248,
   "week52_low": 95,
-  "pb_keystats": 0.69,
-  "pe_keystats": 4.23,
+  "pb_keystats": 0.71,
+  "pe_keystats": 4.31,
   "roe_keystats": 16.35
  },
  "asing": {
@@ -230,63 +230,63 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-12-03",
-  "n_total": 1669,
+  "akhir": "2026-12-04",
+  "n_total": 1670,
   "periode": {
    "5": {
     "n": 5,
-    "beli": 707100,
-    "jual": 621800,
-    "net": 85300,
-    "porsi_beli_pct": 7.092845965573968,
-    "porsi_jual_pct": 6.237210608674718
+    "beli": 1113800,
+    "jual": 669400,
+    "net": 444400,
+    "porsi_beli_pct": 8.419954490818787,
+    "porsi_jual_pct": 5.060439518902942
    },
    "20": {
     "n": 20,
-    "beli": 9635800,
-    "jual": 9504300,
-    "net": 131500,
-    "porsi_beli_pct": 6.245131016961237,
-    "porsi_jual_pct": 6.159903560109662
+    "beli": 9078800,
+    "jual": 8956800,
+    "net": 122000,
+    "porsi_beli_pct": 5.947145942468824,
+    "porsi_jual_pct": 5.867228794279504
    }
   },
   "isian_stockbit": []
  },
- "ma5": 157.8,
- "ma100": 141.26,
- "ma150": 136.04666666666665,
+ "ma5": 158.4,
+ "ma100": 141.63,
+ "ma150": 136.30666666666667,
  "bb20": {
-  "mid": 153.35,
-  "atas": 165.94007545648554,
-  "bawah": 140.75992454351444
+  "mid": 154.05,
+  "atas": 166.7066188217865,
+  "bawah": 141.39338117821353
  },
- "posisi_bb": 0.6076,
+ "posisi_bb": 0.5491,
  "ichimoku": {
-  "tenkan": 162.5,
-  "kijun": 162.0,
-  "senkou_a": 162.25,
+  "tenkan": 161.5,
+  "kijun": 162.5,
+  "senkou_a": 162.0,
   "senkou_b": 153.5,
   "di_atas_kumo": true
  },
  "regresi60": {
-  "kemiringan": 0.4457627118644068,
-  "tengah": 155.63333333333333,
-  "posisi": 0.8996
+  "kemiringan": 0.4685190330647402,
+  "tengah": 156.68797814207653,
+  "posisi": 0.7333
  },
- "freq": 308,
- "ukuran_order": 57.3182,
- "peringkat_value": 415,
- "peringkat_volume": 404,
- "peringkat_freq": 397,
- "porsi_asing": 0.101,
- "net_asing_rp": 14948800,
- "label_fd": "F 10% : D 90%",
- "tiket_avg": 910514.94,
- "tiket_avg_med60": 910514.94,
- "tiket_lonjakan": 1.0,
- "asing_net_5h": 11798900,
- "asing_net_20h": -12541400,
- "asing_streak": 1,
+ "freq": 774,
+ "ukuran_order": 71.3372,
+ "peringkat_value": 274,
+ "peringkat_volume": 258,
+ "peringkat_freq": 237,
+ "porsi_asing": 0.0571,
+ "net_asing_rp": 68044100,
+ "label_fd": "F 6% : D 94%",
+ "tiket_avg": 1161055.81,
+ "tiket_avg_med60": 917202.59,
+ "tiket_lonjakan": 1.2659,
+ "asing_net_5h": 69919700,
+ "asing_net_20h": -6964600,
+ "asing_streak": 2,
  "tiket_broker_maks": null,
  "broker_tiket_maks_kode": null,
  "bval_maks": null,

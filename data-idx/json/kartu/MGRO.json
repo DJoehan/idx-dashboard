@@ -1,16 +1,16 @@
 {
  "kode": "MGRO",
- "tgl": "2026-12-03",
- "harga": 705.0,
- "prev": 695.0,
- "chg": 1.4388489208633004,
- "n": 2030,
+ "tgl": "2026-12-04",
+ "harga": 715.0,
+ "prev": 705.0,
+ "chg": 1.4184397163120588,
+ "n": 2031,
  "mulai": "2018-07-12",
- "ma20": 670.75,
- "ma50": 697.4,
- "ma200": 691.075,
- "atr": 27.852816758186076,
- "atr_pct": 3.950754150097316,
+ "ma20": 671.5,
+ "ma50": 697.8,
+ "ma200": 691.175,
+ "atr": 28.00618698974421,
+ "atr_pct": 3.916949229334855,
  "support": [
   {
    "level": 671.551724137931,
@@ -20,70 +20,29 @@
    "harga": 670
   }
  ],
- "resistance": [
-  {
-   "level": 724.9107142857143,
-   "sentuhan": 56,
-   "terakhir": "2026-11-10",
-   "dalam_atr": true,
-   "harga": 725
-  }
- ],
+ "resistance": [],
  "stop": 670,
  "stop_asal": "klaster",
- "stop_pct": 4.964539007092199,
+ "stop_pct": 6.293706293706294,
  "er": 0.16129032258064516,
- "er_persentil": 4.411764705882353,
- "er_n_populasi": 340,
+ "er_persentil": 4.093567251461988,
+ "er_n_populasi": 342,
  "likuiditas_median20": 258060000.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "tipis",
-  "lilin": 2030,
+  "lilin": 2031,
   "nilai20": 258060000.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-12-03",
- "rsi": 60.64545394102478,
+ "dihitung": "2026-12-04",
+ "rsi": 63.65627255652505,
  "stochrsi": [
   100.0,
   100.0
  ],
- "target": [
-  {
-   "harga": 725,
-   "pct": 2.8368794326241136,
-   "sentuhan": 56,
-   "terakhir": "2026-11-10",
-   "fp": {
-    "n": 2009,
-    "n_efektif": 100,
-    "kena": 1155,
-    "stop": 704,
-    "lewat": 150,
-    "p_kena": 57.491289198606275,
-    "p_stop": 35.04230960676954,
-    "median_hari": 4,
-    "q1": 2,
-    "q3": 7,
-    "harapan": -0.10873057058838076
-   },
-   "fp60": {
-    "n": 1969,
-    "n_efektif": 33,
-    "kena": 1211,
-    "stop": 758,
-    "lewat": 0,
-    "p_kena": 61.50330116810564,
-    "p_stop": 38.49669883189436,
-    "median_hari": 4,
-    "q1": 2,
-    "q3": 8,
-    "harapan": -0.16640912872934743
-   }
-  }
- ],
+ "target": [],
  "musiman": {
   "n": 9,
   "naik": 7,
@@ -109,10 +68,10 @@
  "fundamental": {
   "name": "PT Mahkota Group Tbk",
   "updated": "2026-11-28 04:46",
-  "harga_pada": "2026-12-03",
-  "pe": 82.45614035087719,
+  "harga_pada": "2026-12-04",
+  "pe": 83.62573099415204,
   "pb": 6.1557,
-  "pbv": 6.575449788746187,
+  "pbv": 6.668718580075921,
   "eps": 8.55,
   "roe": 0.097670004,
   "der": 528.56,
@@ -125,8 +84,8 @@
   "float_pct": 18.41,
   "week52_high": 795,
   "week52_low": 610,
-  "pb_keystats": 6.27,
-  "pe_keystats": 79.7,
+  "pb_keystats": 6.7,
+  "pe_keystats": 85.13,
   "roe_keystats": 7.87
  },
  "asing": {
@@ -138,63 +97,63 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-12-03",
-  "n_total": 1669,
+  "akhir": "2026-12-04",
+  "n_total": 1670,
   "periode": {
    "5": {
     "n": 5,
-    "beli": 673700,
-    "jual": 761500,
-    "net": -87800,
-    "porsi_beli_pct": 14.579095433888769,
-    "porsi_jual_pct": 16.47911707422636
+    "beli": 871100,
+    "jual": 983400,
+    "net": -112300,
+    "porsi_beli_pct": 13.737364179716453,
+    "porsi_jual_pct": 15.508350286227943
    },
    "20": {
     "n": 20,
-    "beli": 1443300,
-    "jual": 2793300,
-    "net": -1350000,
-    "porsi_beli_pct": 11.928099173553719,
-    "porsi_jual_pct": 23.08512396694215
+    "beli": 1640700,
+    "jual": 3024900,
+    "net": -1384200,
+    "porsi_beli_pct": 15.396814969829487,
+    "porsi_jual_pct": 28.38655793395332
    }
   },
   "isian_stockbit": []
  },
- "ma5": 682.0,
- "ma100": 688.25,
- "ma150": 682.1666666666666,
+ "ma5": 693.0,
+ "ma100": 688.65,
+ "ma150": 682.5,
  "bb20": {
-  "mid": 670.75,
-  "atas": 708.7335490706174,
-  "bawah": 632.7664509293826
+  "mid": 671.5,
+  "atas": 712.2553677446297,
+  "bawah": 630.7446322553703
  },
- "posisi_bb": 0.9017,
+ "posisi_bb": 1.0673,
  "ichimoku": {
-  "tenkan": 667.5,
-  "kijun": 662.5,
-  "senkou_a": 665.0,
+  "tenkan": 675.0,
+  "kijun": 667.5,
+  "senkou_a": 671.25,
   "senkou_b": 677.5,
-  "di_atas_kumo": false
+  "di_atas_kumo": true
  },
  "regresi60": {
-  "kemiringan": -0.7217282578494026,
-  "tengah": 674.6256830601092,
-  "posisi": 1.4453
+  "kemiringan": -0.7089469297026952,
+  "tengah": 675.5027322404371,
+  "posisi": 1.8598
  },
- "freq": 100,
- "ukuran_order": 110.26,
- "peringkat_value": 313,
- "peringkat_volume": 454,
- "peringkat_freq": 590,
- "porsi_asing": 0.0688,
- "net_asing_rp": -105013500,
- "label_fd": "F 7% : D 93%",
- "tiket_avg": 7686285.0,
- "tiket_avg_med60": 15350427.67,
- "tiket_lonjakan": 0.5007,
- "asing_net_5h": -51492000,
- "asing_net_20h": -861447500,
- "asing_streak": -1,
+ "freq": 101,
+ "ukuran_order": 185.0198,
+ "peringkat_value": 240,
+ "peringkat_volume": 377,
+ "peringkat_freq": 539,
+ "porsi_asing": 0.1255,
+ "net_asing_rp": -51166000,
+ "label_fd": "F 13% : D 87%",
+ "tiket_avg": 13077183.17,
+ "tiket_avg_med60": 15310912.79,
+ "tiket_lonjakan": 0.8541,
+ "asing_net_5h": -70328500,
+ "asing_net_20h": -884585000,
+ "asing_streak": -2,
  "tiket_broker_maks": null,
  "broker_tiket_maks_kode": null,
  "bval_maks": null,

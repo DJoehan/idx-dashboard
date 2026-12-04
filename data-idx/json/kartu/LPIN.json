@@ -1,16 +1,16 @@
 {
  "kode": "LPIN",
- "tgl": "2026-12-03",
+ "tgl": "2026-12-04",
  "harga": 454.0,
- "prev": 456.0,
- "chg": -0.43859649122807154,
- "n": 5817,
+ "prev": 454.0,
+ "chg": 0.0,
+ "n": 5818,
  "mulai": "2003-01-01",
  "ma20": 461.9,
- "ma50": 445.8,
- "ma200": 433.04,
- "atr": 14.642241559279634,
- "atr_pct": 3.225163339048378,
+ "ma50": 446.28,
+ "ma200": 433.13,
+ "atr": 14.45351001933109,
+ "atr_pct": 3.183592515271165,
  "support": [
   {
    "level": 396.7450980392157,
@@ -39,23 +39,23 @@
  "stop": 396,
  "stop_asal": "klaster",
  "stop_pct": 12.77533039647577,
- "er": 0.21621621621621623,
- "er_persentil": 58.82352941176471,
- "er_n_populasi": 340,
- "likuiditas_median20": 52745500.0,
+ "er": 0.2160815300350184,
+ "er_persentil": 58.47953216374269,
+ "er_n_populasi": 342,
+ "likuiditas_median20": 48318200.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "tipis",
-  "lilin": 5817,
-  "nilai20": 52745500.0
+  "lilin": 5818,
+  "nilai20": 48318200.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-12-03",
+ "dihitung": "2026-12-04",
  "rsi": 48.6676439681076,
  "stochrsi": [
-  4.046749303796115,
-  11.028715068596723
+  0.0,
+  5.025154790797611
  ],
  "target": [
   {
@@ -64,30 +64,30 @@
    "sentuhan": 1,
    "terakhir": "2025-09-30",
    "fp": {
-    "n": 5796,
+    "n": 5797,
     "n_efektif": 290,
     "kena": 1490,
     "stop": 1448,
-    "lewat": 2858,
-    "p_kena": 25.707384403036578,
-    "p_stop": 24.982746721877156,
+    "lewat": 2859,
+    "p_kena": 25.70294980162153,
+    "p_stop": 24.978437122649648,
     "median_hari": 7.0,
     "q1": 3,
     "q3": 13,
-    "harapan": 0.5455684157082352
+    "harapan": 0.5454743035095624
    },
    "fp60": {
-    "n": 5756,
+    "n": 5757,
     "n_efektif": 96,
     "kena": 2463,
     "stop": 2396,
-    "lewat": 897,
-    "p_kena": 42.79013203613621,
-    "p_stop": 41.62612925642807,
+    "lewat": 898,
+    "p_kena": 42.782699322563836,
+    "p_stop": 41.61889873197846,
     "median_hari": 15,
     "q1": 6,
     "q3": 31,
-    "harapan": 0.9027163381325138
+    "harapan": 0.9025595348776694
    }
   }
  ],
@@ -116,7 +116,7 @@
  "fundamental": {
   "name": "PT Multi Prima Sejahtera Tbk",
   "updated": "2026-11-28 04:45",
-  "harga_pada": "2026-12-03",
+  "harga_pada": "2026-12-04",
   "pe": 7.420725727361883,
   "pb": 0.5461,
   "pbv": 0.5366626909496683,
@@ -132,8 +132,8 @@
   "float_pct": 18.3,
   "week52_high": 490,
   "week52_low": 360,
-  "pb_keystats": 0.55,
-  "pe_keystats": 4.91,
+  "pb_keystats": 0.54,
+  "pe_keystats": 4.83,
   "roe_keystats": 11.12
  },
  "asing": {
@@ -145,15 +145,15 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-12-03",
-  "n_total": 1669,
+  "akhir": "2026-12-04",
+  "n_total": 1670,
   "periode": {
    "5": {
     "n": 5,
     "beli": 4200,
     "jual": 0,
     "net": 4200,
-    "porsi_beli_pct": 2.060843964671246,
+    "porsi_beli_pct": 1.975540921919097,
     "porsi_jual_pct": 0.0
    },
    "20": {
@@ -161,15 +161,15 @@
     "beli": 137600,
     "jual": 40800,
     "net": 96800,
-    "porsi_beli_pct": 3.206861191386222,
-    "porsi_jual_pct": 0.9508716323296356
+    "porsi_beli_pct": 3.3012643650584197,
+    "porsi_jual_pct": 0.978863271034764
    }
   },
   "isian_stockbit": []
  },
- "ma5": 458.8,
- "ma100": 434.98,
- "ma150": 427.93333333333334,
+ "ma5": 457.2,
+ "ma100": 435.4,
+ "ma150": 427.88,
  "bb20": {
   "mid": 461.9,
   "atas": 478.4638159854545,
@@ -177,28 +177,28 @@
  },
  "posisi_bb": -0.4769,
  "ichimoku": {
-  "tenkan": 464.0,
-  "kijun": 451.0,
-  "senkou_a": 457.5,
+  "tenkan": 462.0,
+  "kijun": 455.0,
+  "senkou_a": 458.5,
   "senkou_b": 441.0,
   "di_atas_kumo": true
  },
  "regresi60": {
-  "kemiringan": 0.657404834676299,
-  "tengah": 462.7934426229508,
-  "posisi": -0.7913
+  "kemiringan": 0.6486801889413726,
+  "tengah": 462.96939890710377,
+  "posisi": -0.8034
  },
- "freq": 57,
- "ukuran_order": 5.614,
- "peringkat_value": 717,
- "peringkat_volume": 718,
- "peringkat_freq": 645,
+ "freq": 70,
+ "ukuran_order": 4.9,
+ "peringkat_value": 687,
+ "peringkat_volume": 687,
+ "peringkat_freq": 594,
  "porsi_asing": 0.0,
  "net_asing_rp": 0,
  "label_fd": "F 0% : D 100%",
- "tiket_avg": 255568.42,
+ "tiket_avg": 221717.14,
  "tiket_avg_med60": 767292.31,
- "tiket_lonjakan": 0.3331,
+ "tiket_lonjakan": 0.289,
  "asing_net_5h": 1923600,
  "asing_net_20h": 45526400,
  "asing_streak": 0,

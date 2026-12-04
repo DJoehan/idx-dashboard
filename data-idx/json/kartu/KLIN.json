@@ -1,16 +1,16 @@
 {
  "kode": "KLIN",
- "tgl": "2026-12-03",
+ "tgl": "2026-12-04",
  "harga": 100.0,
- "prev": 99.0,
- "chg": 1.0101010101010166,
- "n": 1037,
+ "prev": 100.0,
+ "chg": 0.0,
+ "n": 1038,
  "mulai": "2022-08-09",
  "ma20": 99.45,
- "ma50": 103.04,
- "ma200": 123.075,
- "atr": 6.124508452009225,
- "atr_pct": 6.124508452009225,
+ "ma50": 102.7,
+ "ma200": 122.74,
+ "atr": 5.758472134008566,
+ "atr_pct": 5.758472134008566,
  "support": [
   {
    "level": 90.85714285714286,
@@ -36,8 +36,8 @@
    "harga": 131
   },
   {
-   "level": 160.46153846153845,
-   "sentuhan": 13,
+   "level": 160.41666666666666,
+   "sentuhan": 12,
    "terakhir": "2026-05-08",
    "dalam_atr": false,
    "harga": 161
@@ -47,22 +47,22 @@
  "stop_asal": "klaster",
  "stop_pct": 10.0,
  "er": 0.21739130434782608,
- "er_persentil": 59.411764705882355,
- "er_n_populasi": 340,
- "likuiditas_median20": 3400600.0,
+ "er_persentil": 59.06432748538012,
+ "er_n_populasi": 342,
+ "likuiditas_median20": 3116400.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "tipis",
-  "lilin": 1037,
-  "nilai20": 3400600.0
+  "lilin": 1038,
+  "nilai20": 3116400.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-12-03",
+ "dihitung": "2026-12-04",
  "rsi": 50.033550447496374,
  "stochrsi": [
-  67.28032038699598,
-  64.68011172147696
+  77.11574238864948,
+  70.19176784405073
  ],
  "target": [
   {
@@ -71,30 +71,30 @@
    "sentuhan": 4,
    "terakhir": "2026-11-18",
    "fp": {
-    "n": 1016,
+    "n": 1017,
     "n_efektif": 51,
-    "kena": 395,
+    "kena": 396,
     "stop": 589,
     "lewat": 32,
-    "p_kena": 38.87795275590551,
-    "p_stop": 57.97244094488189,
-    "median_hari": 3,
+    "p_kena": 38.93805309734513,
+    "p_stop": 57.91543756145526,
+    "median_hari": 3.0,
     "q1": 1,
     "q3": 6,
-    "harapan": -2.298228346456693
+    "harapan": -2.2871189773844645
    },
    "fp60": {
-    "n": 976,
+    "n": 977,
     "n_efektif": 16,
     "kena": 389,
-    "stop": 587,
+    "stop": 588,
     "lewat": 0,
-    "p_kena": 39.85655737704918,
-    "p_stop": 60.143442622950815,
+    "p_kena": 39.815762538382806,
+    "p_stop": 60.184237461617194,
     "median_hari": 3,
     "q1": 1,
     "q3": 7,
-    "harapan": -2.427254098360655
+    "harapan": -2.435005117707267
    }
   },
   {
@@ -103,62 +103,62 @@
    "sentuhan": 7,
    "terakhir": "2026-10-02",
    "fp": {
-    "n": 1016,
+    "n": 1017,
     "n_efektif": 51,
     "kena": 144,
     "stop": 680,
-    "lewat": 192,
-    "p_kena": 14.173228346456693,
-    "p_stop": 66.92913385826772,
+    "lewat": 193,
+    "p_kena": 14.15929203539823,
+    "p_stop": 66.86332350049165,
     "median_hari": 6.0,
     "q1": 4,
     "q3": 11,
-    "harapan": -2.299212598425197
+    "harapan": -2.296951819075714
    },
    "fp60": {
-    "n": 976,
+    "n": 977,
     "n_efektif": 16,
     "kena": 168,
-    "stop": 796,
+    "stop": 797,
     "lewat": 12,
-    "p_kena": 17.21311475409836,
-    "p_stop": 81.55737704918032,
+    "p_kena": 17.195496417604915,
+    "p_stop": 81.57625383828045,
     "median_hari": 7.0,
     "q1": 4,
     "q3": 16,
-    "harapan": -2.8196721311475397
+    "harapan": -2.8270214943705225
    }
   },
   {
    "harga": 161,
    "pct": 61.0,
-   "sentuhan": 13,
+   "sentuhan": 12,
    "terakhir": "2026-05-08",
    "fp": {
-    "n": 1016,
+    "n": 1017,
     "n_efektif": 51,
     "kena": 78,
     "stop": 707,
-    "lewat": 231,
-    "p_kena": 7.677165354330709,
-    "p_stop": 69.58661417322834,
+    "lewat": 232,
+    "p_kena": 7.669616519174041,
+    "p_stop": 69.5181907571288,
     "median_hari": 9.0,
     "q1": 7,
     "q3": 13,
-    "harapan": -2.275590551181102
+    "harapan": -2.2733529990167156
    },
    "fp60": {
-    "n": 976,
+    "n": 977,
     "n_efektif": 16,
     "kena": 89,
-    "stop": 831,
+    "stop": 832,
     "lewat": 56,
-    "p_kena": 9.118852459016393,
-    "p_stop": 85.14344262295081,
+    "p_kena": 9.109518935516888,
+    "p_stop": 85.15864892528148,
     "median_hari": 9,
     "q1": 7,
     "q3": 18,
-    "harapan": -2.951844262295081
+    "harapan": -2.959058341862846
    }
   }
  ],
@@ -187,7 +187,7 @@
  "fundamental": {
   "name": "PT Klinko Karya Imaji Tbk",
   "updated": "2026-11-28 04:44",
-  "harga_pada": "2026-12-03",
+  "harga_pada": "2026-12-04",
   "pe": null,
   "pb": 4.6698,
   "pbv": 4.765081482893358,
@@ -203,7 +203,7 @@
   "float_pct": 9.25,
   "week52_high": 191,
   "week52_low": 86,
-  "pb_keystats": 3.77,
+  "pb_keystats": 3.84,
   "pe_keystats": null,
   "roe_keystats": 0.0
  },
@@ -216,31 +216,31 @@
    "frekuensi": "kali"
   },
   "mulai": "2022-08-09",
-  "akhir": "2026-12-03",
-  "n_total": 1037,
+  "akhir": "2026-12-04",
+  "n_total": 1038,
   "periode": {
    "5": {
     "n": 5,
     "beli": 500,
     "jual": 0,
     "net": 500,
-    "porsi_beli_pct": 0.34435261707988984,
+    "porsi_beli_pct": 0.4340277777777778,
     "porsi_jual_pct": 0.0
    },
    "20": {
     "n": 20,
     "beli": 2500,
-    "jual": 5000,
-    "net": -2500,
-    "porsi_beli_pct": 0.14201317882299477,
-    "porsi_jual_pct": 0.28402635764598955
+    "jual": 0,
+    "net": 2500,
+    "porsi_beli_pct": 0.1514692517418964,
+    "porsi_jual_pct": 0.0
    }
   },
   "isian_stockbit": []
  },
- "ma5": 99.0,
- "ma100": 110.12,
- "ma150": 111.56666666666666,
+ "ma5": 99.4,
+ "ma100": 110.15,
+ "ma150": 111.22,
  "bb20": {
   "mid": 99.45,
   "atas": 103.47367990774615,
@@ -248,31 +248,31 @@
  },
  "posisi_bb": 0.1367,
  "ichimoku": {
-  "tenkan": 98.5,
+  "tenkan": 100.0,
   "kijun": 99.5,
-  "senkou_a": 99.0,
+  "senkou_a": 99.75,
   "senkou_b": 110.5,
   "di_atas_kumo": false
  },
  "regresi60": {
-  "kemiringan": -0.4934981939427619,
-  "tengah": 91.69180327868852,
-  "posisi": 1.3553
+  "kemiringan": -0.47196443456515697,
+  "tengah": 91.91038251366119,
+  "posisi": 1.3049
  },
- "freq": 9,
- "ukuran_order": 25.0,
- "peringkat_value": 797,
- "peringkat_volume": 730,
- "peringkat_freq": 789,
- "porsi_asing": 0.0111,
- "net_asing_rp": 50000,
- "label_fd": "F 1% : D 99%",
- "tiket_avg": 250155.56,
- "tiket_avg_med60": 223380.85,
- "tiket_lonjakan": 1.1199,
+ "freq": 5,
+ "ukuran_order": 2.2,
+ "peringkat_value": 827,
+ "peringkat_volume": 812,
+ "peringkat_freq": 807,
+ "porsi_asing": 0.0,
+ "net_asing_rp": 0,
+ "label_fd": "F 0% : D 100%",
+ "tiket_avg": 21800.0,
+ "tiket_avg_med60": 222492.59,
+ "tiket_lonjakan": 0.098,
  "asing_net_5h": 50000,
- "asing_net_20h": -249000,
- "asing_streak": 1,
+ "asing_net_20h": 256000,
+ "asing_streak": 0,
  "tiket_broker_maks": null,
  "broker_tiket_maks_kode": null,
  "bval_maks": null,

@@ -1,6 +1,6 @@
 {
- "diperbarui": "2026-12-03T21:12:30",
- "data_per": "2026-12-03",
+ "diperbarui": "2026-12-05T03:53:59",
+ "data_per": "2026-12-04",
  "mulai": "2026-09-22",
  "sumber": {
   "redaksi": {
@@ -29,17 +29,17 @@
    }
   },
   "obv": {
-   "n_total": 318,
-   "n_selesai_h5": 239,
+   "n_total": 330,
+   "n_selesai_h5": 249,
    "h5": {
-    "win_rate": 0.3263598326359833,
-    "pf": 0.2544036206196923,
-    "rata": -0.047805468028110816,
-    "median": -0.02867383512544803,
-    "acak_p50_pf": 0.2765362008297726,
-    "acak_p95_pf": 0.371691831285296,
-    "acak_rata": -0.05335137631504995,
-    "ihsg_rata": -0.02872006807716215
+    "win_rate": 0.3413654618473896,
+    "pf": 0.2754866838210192,
+    "rata": -0.04492204697155427,
+    "median": -0.028070175438596492,
+    "acak_p50_pf": 0.3023378364019838,
+    "acak_p95_pf": 0.41479336908896064,
+    "acak_rata": -0.049669841348236314,
+    "ihsg_rata": -0.027023258057339555
    },
    "n_selesai_h20": 160,
    "h20": {
@@ -47,9 +47,9 @@
     "pf": 0.04746907035160337,
     "rata": -0.1705260063243123,
     "median": -0.15630961115187086,
-    "acak_p50_pf": 0.07394677347159145,
-    "acak_p95_pf": 0.1071063323740029,
-    "acak_rata": -0.16800803131365355,
+    "acak_p50_pf": 0.07173274257834819,
+    "acak_p95_pf": 0.115450603619129,
+    "acak_rata": -0.16708670313865379,
     "ihsg_rata": -0.08266858692651294
    }
   },
@@ -61,9 +61,9 @@
     "pf": 0.9941206314081688,
     "rata": -0.00015642905028067974,
     "median": 0.015151515151515152,
-    "acak_p50_pf": 0.1666270007790162,
-    "acak_p95_pf": 1.3532061341526422,
-    "acak_rata": -0.05289548577134075,
+    "acak_p50_pf": 0.16512080205131005,
+    "acak_p95_pf": 1.4104538344416764,
+    "acak_rata": -0.052390472677892944,
     "ihsg_rata": -0.024370274654348587
    },
    "n_selesai_h20": 5,
@@ -72,122 +72,14 @@
     "pf": 0.22523295261025456,
     "rata": -0.06552090801235891,
     "median": -0.03939393939393939,
-    "acak_p50_pf": 0.0474775739788966,
-    "acak_p95_pf": 0.6342715337125371,
-    "acak_rata": -0.1351836690288206,
+    "acak_p50_pf": 0.0,
+    "acak_p95_pf": 0.44664512109150345,
+    "acak_rata": -0.14697231523976645,
     "ihsg_rata": -0.06296240075339443
    }
   }
  },
  "pilihan": [
-  {
-   "tanggal": "2026-11-27",
-   "kode": "INDF",
-   "sumber": "obv",
-   "masuk": 7200.0,
-   "h5": null,
-   "h20": null,
-   "status": "menunggu"
-  },
-  {
-   "tanggal": "2026-11-27",
-   "kode": "ITMG",
-   "sumber": "obv",
-   "masuk": 24900.0,
-   "h5": null,
-   "h20": null,
-   "status": "menunggu"
-  },
-  {
-   "tanggal": "2026-11-27",
-   "kode": "KLBF",
-   "sumber": "obv",
-   "masuk": 825.0,
-   "h5": null,
-   "h20": null,
-   "status": "menunggu"
-  },
-  {
-   "tanggal": "2026-11-27",
-   "kode": "KOTA",
-   "sumber": "obv",
-   "masuk": 70.0,
-   "h5": null,
-   "h20": null,
-   "status": "menunggu"
-  },
-  {
-   "tanggal": "2026-11-27",
-   "kode": "MAPA",
-   "sumber": "obv",
-   "masuk": 645.0,
-   "h5": null,
-   "h20": null,
-   "status": "menunggu"
-  },
-  {
-   "tanggal": "2026-11-27",
-   "kode": "PWON",
-   "sumber": "obv",
-   "masuk": 312.0,
-   "h5": null,
-   "h20": null,
-   "status": "menunggu"
-  },
-  {
-   "tanggal": "2026-11-27",
-   "kode": "SMIL",
-   "sumber": "obv",
-   "masuk": 408.0,
-   "h5": null,
-   "h20": null,
-   "status": "menunggu"
-  },
-  {
-   "tanggal": "2026-11-27",
-   "kode": "UNVR",
-   "sumber": "obv",
-   "masuk": 1800.0,
-   "h5": null,
-   "h20": null,
-   "status": "menunggu"
-  },
-  {
-   "tanggal": "2026-11-30",
-   "kode": "AMRT",
-   "sumber": "obv",
-   "masuk": 1100.0,
-   "h5": null,
-   "h20": null,
-   "status": "menunggu"
-  },
-  {
-   "tanggal": "2026-11-30",
-   "kode": "ARTO",
-   "sumber": "obv",
-   "masuk": 560.0,
-   "h5": null,
-   "h20": null,
-   "status": "menunggu"
-  },
-  {
-   "tanggal": "2026-11-30",
-   "kode": "ASLI",
-   "sumber": "obv",
-   "masuk": 208.0,
-   "h5": null,
-   "h20": null,
-   "status": "menunggu"
-  },
-  {
-   "tanggal": "2026-11-30",
-   "kode": "AYAM",
-   "sumber": "obv",
-   "masuk": 535.0,
-   "h5": null,
-   "h20": null,
-   "status": "menunggu"
-  },
   {
    "tanggal": "2026-11-30",
    "kode": "BBNI",
@@ -444,7 +336,7 @@
    "tanggal": "2026-12-03",
    "kode": "ADRO",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 2610.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -453,7 +345,7 @@
    "tanggal": "2026-12-03",
    "kode": "AMMN",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 3770.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -462,7 +354,7 @@
    "tanggal": "2026-12-03",
    "kode": "ANTM",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 2830.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -471,7 +363,7 @@
    "tanggal": "2026-12-03",
    "kode": "AYAM",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 595.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -480,7 +372,7 @@
    "tanggal": "2026-12-03",
    "kode": "BIPI",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 92.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -489,7 +381,7 @@
    "tanggal": "2026-12-03",
    "kode": "BNGA",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 1650.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -498,7 +390,7 @@
    "tanggal": "2026-12-03",
    "kode": "BUMI",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 151.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -507,7 +399,7 @@
    "tanggal": "2026-12-03",
    "kode": "BWPT",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 86.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -516,7 +408,7 @@
    "tanggal": "2026-12-03",
    "kode": "DEWA",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 272.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -525,7 +417,7 @@
    "tanggal": "2026-12-03",
    "kode": "DOOH",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 222.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -534,7 +426,7 @@
    "tanggal": "2026-12-03",
    "kode": "EMTK",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 292.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -543,7 +435,7 @@
    "tanggal": "2026-12-03",
    "kode": "GGRM",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 17325.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -552,7 +444,7 @@
    "tanggal": "2026-12-03",
    "kode": "GULA",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 815.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -561,7 +453,7 @@
    "tanggal": "2026-12-03",
    "kode": "ICBP",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 7225.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -570,7 +462,7 @@
    "tanggal": "2026-12-03",
    "kode": "IRSX",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 244.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -579,7 +471,7 @@
    "tanggal": "2026-12-03",
    "kode": "KIJA",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 121.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -588,7 +480,7 @@
    "tanggal": "2026-12-03",
    "kode": "MSIN",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 109.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -597,7 +489,7 @@
    "tanggal": "2026-12-03",
    "kode": "PTBA",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 3200.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -606,7 +498,7 @@
    "tanggal": "2026-12-03",
    "kode": "TOBA",
    "sumber": "obv",
-   "masuk": null,
+   "masuk": 426.0,
    "h5": null,
    "h20": null,
    "status": "menunggu"
@@ -614,6 +506,114 @@
   {
    "tanggal": "2026-12-03",
    "kode": "TPIA",
+   "sumber": "obv",
+   "masuk": 1425.0,
+   "h5": null,
+   "h20": null,
+   "status": "menunggu"
+  },
+  {
+   "tanggal": "2026-12-04",
+   "kode": "AKRA",
+   "sumber": "obv",
+   "masuk": null,
+   "h5": null,
+   "h20": null,
+   "status": "menunggu"
+  },
+  {
+   "tanggal": "2026-12-04",
+   "kode": "ASLI",
+   "sumber": "obv",
+   "masuk": null,
+   "h5": null,
+   "h20": null,
+   "status": "menunggu"
+  },
+  {
+   "tanggal": "2026-12-04",
+   "kode": "AYAM",
+   "sumber": "obv",
+   "masuk": null,
+   "h5": null,
+   "h20": null,
+   "status": "menunggu"
+  },
+  {
+   "tanggal": "2026-12-04",
+   "kode": "BNGA",
+   "sumber": "obv",
+   "masuk": null,
+   "h5": null,
+   "h20": null,
+   "status": "menunggu"
+  },
+  {
+   "tanggal": "2026-12-04",
+   "kode": "FUTR",
+   "sumber": "obv",
+   "masuk": null,
+   "h5": null,
+   "h20": null,
+   "status": "menunggu"
+  },
+  {
+   "tanggal": "2026-12-04",
+   "kode": "GGRM",
+   "sumber": "obv",
+   "masuk": null,
+   "h5": null,
+   "h20": null,
+   "status": "menunggu"
+  },
+  {
+   "tanggal": "2026-12-04",
+   "kode": "INDF",
+   "sumber": "obv",
+   "masuk": null,
+   "h5": null,
+   "h20": null,
+   "status": "menunggu"
+  },
+  {
+   "tanggal": "2026-12-04",
+   "kode": "IRSX",
+   "sumber": "obv",
+   "masuk": null,
+   "h5": null,
+   "h20": null,
+   "status": "menunggu"
+  },
+  {
+   "tanggal": "2026-12-04",
+   "kode": "NATO",
+   "sumber": "obv",
+   "masuk": null,
+   "h5": null,
+   "h20": null,
+   "status": "menunggu"
+  },
+  {
+   "tanggal": "2026-12-04",
+   "kode": "SEMA",
+   "sumber": "obv",
+   "masuk": null,
+   "h5": null,
+   "h20": null,
+   "status": "menunggu"
+  },
+  {
+   "tanggal": "2026-12-04",
+   "kode": "SSIA",
+   "sumber": "obv",
+   "masuk": null,
+   "h5": null,
+   "h20": null,
+   "status": "menunggu"
+  },
+  {
+   "tanggal": "2026-12-04",
+   "kode": "TEBE",
    "sumber": "obv",
    "masuk": null,
    "h5": null,
