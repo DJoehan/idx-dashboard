@@ -61,8 +61,8 @@
  "stop_asal": "klaster",
  "stop_pct": 6.224066390041494,
  "er": 0.23763736263736263,
- "er_persentil": 77.61627906976744,
- "er_n_populasi": 344,
+ "er_persentil": 77.74480712166172,
+ "er_n_populasi": 337,
  "likuiditas_median20": 289800.0,
  "kualitas": {
   "riwayat": "cukup",
@@ -70,8 +70,8 @@
   "lilin": 5188,
   "nilai20": 289800.0
  },
- "beku": 0,
- "beku_sejak": null,
+ "beku": 1,
+ "beku_sejak": "2026-12-07",
  "dihitung": "2026-12-07",
  "rsi": 48.055475656067856,
  "stochrsi": [
@@ -217,8 +217,8 @@
   "float_pct": 14.45,
   "week52_high": 705,
   "week52_low": 418,
-  "pb_keystats": 1.66,
-  "pe_keystats": 46.58,
+  "pb_keystats": 1.64,
+  "pe_keystats": 46.01,
   "roe_keystats": 3.56
  },
  "asing": {
@@ -230,24 +230,24 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-12-07",
-  "n_total": 1671,
+  "akhir": "2026-12-08",
+  "n_total": 1672,
   "periode": {
    "5": {
     "n": 5,
     "beli": 1200,
-    "jual": 2100,
-    "net": -900,
-    "porsi_beli_pct": 6.282722513089005,
-    "porsi_jual_pct": 10.99476439790576
+    "jual": 0,
+    "net": 1200,
+    "porsi_beli_pct": 8.75912408759124,
+    "porsi_jual_pct": 0.0
    },
    "20": {
     "n": 20,
     "beli": 1200,
     "jual": 3800,
     "net": -2600,
-    "porsi_beli_pct": 2.079722703639515,
-    "porsi_jual_pct": 6.5857885615251295
+    "porsi_beli_pct": 2.0905923344947737,
+    "porsi_jual_pct": 6.620209059233449
    }
   },
   "isian_stockbit": []
@@ -275,9 +275,9 @@
  },
  "freq": 4,
  "ukuran_order": 6.5,
- "peringkat_value": 817,
- "peringkat_volume": 809,
- "peringkat_freq": 829,
+ "peringkat_value": 3,
+ "peringkat_volume": 1,
+ "peringkat_freq": 2,
  "porsi_asing": 0.0,
  "net_asing_rp": 0,
  "label_fd": "F 0% : D 100%",

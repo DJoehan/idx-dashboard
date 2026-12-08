@@ -1,23 +1,23 @@
 {
  "kode": "BFIN",
- "tgl": "2026-12-07",
- "harga": 765.0,
+ "tgl": "2026-12-08",
+ "harga": 760.0,
  "prev": 765.0,
- "chg": 0.0,
- "n": 6245,
+ "chg": -0.6535947712418277,
+ "n": 6246,
  "mulai": "2001-05-15",
- "ma20": 776.5,
- "ma50": 806.5,
- "ma200": 799.5,
- "atr": 27.54077638148239,
- "atr_pct": 3.6001014877754764,
+ "ma20": 778.25,
+ "ma50": 803.1,
+ "ma200": 799.825,
+ "atr": 26.645006639947933,
+ "atr_pct": 3.5059219263089387,
  "support": [
   {
-   "level": 729.3548387096774,
-   "sentuhan": 31,
-   "terakhir": "2026-11-20",
+   "level": 697.8571428571429,
+   "sentuhan": 14,
+   "terakhir": "2026-11-06",
    "dalam_atr": false,
-   "harga": 725
+   "harga": 695
   },
   {
    "level": 650.0,
@@ -36,11 +36,18 @@
  ],
  "resistance": [
   {
-   "level": 864.4444444444445,
-   "sentuhan": 36,
+   "level": 810.75,
+   "sentuhan": 20,
    "terakhir": "2026-11-30",
    "dalam_atr": false,
-   "harga": 865
+   "harga": 815
+  },
+  {
+   "level": 931.5625,
+   "sentuhan": 16,
+   "terakhir": "2026-10-08",
+   "dalam_atr": false,
+   "harga": 935
   },
   {
    "level": 1040.0,
@@ -50,90 +57,122 @@
    "harga": 1040
   }
  ],
- "stop": 725,
+ "stop": 695,
  "stop_asal": "klaster",
- "stop_pct": 5.228758169934641,
+ "stop_pct": 8.552631578947368,
  "er": 0.23076923076923078,
- "er_persentil": 70.93023255813954,
- "er_n_populasi": 344,
- "likuiditas_median20": 7258327000.0,
+ "er_persentil": 71.2166172106825,
+ "er_n_populasi": 337,
+ "likuiditas_median20": 7073307250.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "cukup",
-  "lilin": 6245,
-  "nilai20": 7258327000.0
+  "lilin": 6246,
+  "nilai20": 7073307250.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-12-07",
- "rsi": 44.42790185357686,
+ "dihitung": "2026-12-08",
+ "rsi": 43.08054521985038,
  "stochrsi": [
-  15.678320991345425,
-  13.218395919563534
+  9.344883824009466,
+  12.161159821671548
  ],
  "target": [
   {
-   "harga": 865,
-   "pct": 13.071895424836603,
-   "sentuhan": 36,
+   "harga": 815,
+   "pct": 7.236842105263158,
+   "sentuhan": 20,
    "terakhir": "2026-11-30",
    "fp": {
-    "n": 6224,
+    "n": 6225,
     "n_efektif": 311,
-    "kena": 1347,
-    "stop": 3120,
-    "lewat": 1757,
-    "p_kena": 21.64203084832905,
-    "p_stop": 50.128534704370175,
-    "median_hari": 7,
+    "kena": 2737,
+    "stop": 1851,
+    "lewat": 1637,
+    "p_kena": 43.967871485943775,
+    "p_stop": 29.734939759036145,
+    "median_hari": 6,
     "q1": 3,
-    "q3": 13,
-    "harapan": 0.20792378648117404
+    "q3": 11,
+    "harapan": 0.6387655886704722
    },
    "fp60": {
-    "n": 6184,
+    "n": 6185,
     "n_efektif": 103,
-    "kena": 2005,
-    "stop": 3852,
-    "lewat": 327,
-    "p_kena": 32.42238033635188,
-    "p_stop": 62.28978007761966,
-    "median_hari": 13,
+    "kena": 3354,
+    "stop": 2576,
+    "lewat": 255,
+    "p_kena": 54.227970897332256,
+    "p_stop": 41.649151172190784,
+    "median_hari": 8.0,
+    "q1": 3,
+    "q3": 16,
+    "harapan": 0.36229417521167573
+   }
+  },
+  {
+   "harga": 935,
+   "pct": 23.026315789473685,
+   "sentuhan": 16,
+   "terakhir": "2026-10-08",
+   "fp": {
+    "n": 6225,
+    "n_efektif": 311,
+    "kena": 688,
+    "stop": 2074,
+    "lewat": 3463,
+    "p_kena": 11.052208835341364,
+    "p_stop": 33.31726907630522,
+    "median_hari": 10.0,
     "q1": 5,
-    "q3": 26,
-    "harapan": 0.981237686967845
+    "q3": 15,
+    "harapan": -0.3045867681251324
+   },
+   "fp60": {
+    "n": 6185,
+    "n_efektif": 103,
+    "kena": 1590,
+    "stop": 3392,
+    "lewat": 1203,
+    "p_kena": 25.70735650767987,
+    "p_stop": 54.842360549717064,
+    "median_hari": 24.0,
+    "q1": 11,
+    "q3": 38,
+    "harapan": 1.2289920435689057
    }
   },
   {
    "harga": 1040,
-   "pct": 35.947712418300654,
+   "pct": 36.84210526315789,
    "sentuhan": 1,
    "terakhir": "2026-09-08",
    "fp": {
-    "n": 6224,
+    "n": 6225,
     "n_efektif": 311,
-    "kena": 232,
-    "stop": 3262,
-    "lewat": 2730,
-    "p_kena": 3.7275064267352187,
-    "p_stop": 52.41002570694088,
-    "median_hari": 12.0,
+    "kena": 247,
+    "stop": 2121,
+    "lewat": 3857,
+    "p_kena": 3.9678714859437756,
+    "p_stop": 34.0722891566265,
+    "median_hari": 12,
     "q1": 7,
-    "q3": 16,
-    "harapan": -1.4004402103600653
+    "q3": 17,
+    "harapan": -1.4522299725216654
    },
    "fp60": {
-    "n": 6184,
+    "n": 6185,
     "n_efektif": 103,
-    "kena": 718,
-    "stop": 4311,
-    "lewat": 1155,
-    "p_kena": 11.610608020698578,
-    "p_stop": 69.71216041397153,
-    "median_hari": 29.0,
-    "q1": 17,
-    "q3": 42,
-    "harapan": 0.5286676982133955
+    "kena": 886,
+    "stop": 3477,
+    "lewat": 1822,
+    "p_kena": 14.324979789814066,
+    "p_stop": 56.216653193209375,
+    "median_hari": 32.0,
+    "q1": 19,
+    "q3": 44,
+    "harapan": 0.4696208994596436
    }
   }
  ],
@@ -162,10 +201,10 @@
  "fundamental": {
   "name": "PT BFI Finance Indonesia Tbk",
   "updated": "2026-12-05 04:09",
-  "harga_pada": "2026-12-07",
-  "pe": 6.66028208253526,
+  "harga_pada": "2026-12-08",
+  "pe": 6.6167508270938535,
   "pb": 0.9886,
-  "pbv": 0.9885828374265831,
+  "pbv": 0.9821215116917689,
   "eps": 114.86,
   "roe": 0.1549,
   "der": 107.02,
@@ -191,37 +230,37 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-12-07",
-  "n_total": 1671,
+  "akhir": "2026-12-08",
+  "n_total": 1672,
   "periode": {
    "5": {
     "n": 5,
-    "beli": 19341100,
-    "jual": 29185000,
-    "net": -9843900,
-    "porsi_beli_pct": 37.49001744524133,
-    "porsi_jual_pct": 56.57104089939911
+    "beli": 15055000,
+    "jual": 22877600,
+    "net": -7822600,
+    "porsi_beli_pct": 36.67416146375092,
+    "porsi_jual_pct": 55.73010935258108
    },
    "20": {
     "n": 20,
-    "beli": 109841200,
-    "jual": 137710200,
-    "net": -27869000,
-    "porsi_beli_pct": 49.33432623718485,
-    "porsi_jual_pct": 61.851472243456676
+    "beli": 104465700,
+    "jual": 135578100,
+    "net": -31112400,
+    "porsi_beli_pct": 48.6785151952463,
+    "porsi_jual_pct": 63.17614873583025
    }
   },
   "isian_stockbit": []
  },
- "ma5": 768.0,
- "ma100": 859.7,
- "ma150": 818.4333333333333,
+ "ma5": 764.0,
+ "ma100": 859.45,
+ "ma150": 817.9666666666667,
  "bb20": {
-  "mid": 776.5,
-  "atas": 816.3873413503583,
-  "bawah": 736.6126586496417
+  "mid": 778.25,
+  "atas": 811.4576798346407,
+  "bawah": 745.0423201653593
  },
- "posisi_bb": -0.2883,
+ "posisi_bb": -0.5496,
  "ichimoku": {
   "tenkan": 787.5,
   "kijun": 752.5,
@@ -230,24 +269,24 @@
   "di_atas_kumo": false
  },
  "regresi60": {
-  "kemiringan": -4.054320644623506,
-  "tengah": 712.6475409836066,
-  "posisi": 0.9911
+  "kemiringan": -3.9223395387607667,
+  "tengah": 712.8743169398908,
+  "posisi": 0.8881
  },
- "freq": 1166,
- "ukuran_order": 67.6921,
- "peringkat_value": 120,
- "peringkat_volume": 238,
- "peringkat_freq": 191,
- "porsi_asing": 0.4156,
- "net_asing_rp": 415381500,
- "label_fd": "F 42% : D 58%",
- "tiket_avg": 5206360.21,
- "tiket_avg_med60": 5023299.41,
- "tiket_lonjakan": 1.0364,
- "asing_net_5h": -7638639000,
- "asing_net_20h": -22214330500,
- "asing_streak": 1,
+ "freq": 901,
+ "ukuran_order": 40.4495,
+ "peringkat_value": 172,
+ "peringkat_volume": 310,
+ "peringkat_freq": 227,
+ "porsi_asing": 0.3737,
+ "net_asing_rp": -732383000,
+ "label_fd": "F 37% : D 63%",
+ "tiket_avg": 3105260.27,
+ "tiket_avg_med60": 4743406.87,
+ "tiket_lonjakan": 0.6546,
+ "asing_net_5h": -6049977000,
+ "asing_net_20h": -24621409500,
+ "asing_streak": -1,
  "tiket_broker_maks": null,
  "broker_tiket_maks_kode": null,
  "bval_maks": null,
