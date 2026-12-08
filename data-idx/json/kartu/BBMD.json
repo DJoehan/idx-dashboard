@@ -61,8 +61,8 @@
  "stop_asal": "klaster",
  "stop_pct": 1.7721518987341773,
  "er": 0.21518987341772153,
- "er_persentil": 58.187134502923975,
- "er_n_populasi": 342,
+ "er_persentil": 58.720930232558146,
+ "er_n_populasi": 344,
  "likuiditas_median20": 199000.0,
  "kualitas": {
   "riwayat": "cukup",
@@ -70,8 +70,8 @@
   "lilin": 3241,
   "nilai20": 199000.0
  },
- "beku": 0,
- "beku_sejak": null,
+ "beku": 1,
+ "beku_sejak": "2026-12-04",
  "dihitung": "2026-12-04",
  "rsi": 46.68650482157025,
  "stochrsi": [
@@ -200,10 +200,10 @@
  },
  "fundamental": {
   "name": "PT Bank Mestika Dharma Tbk",
-  "updated": "2026-11-28 04:34",
+  "updated": "2026-12-05 04:08",
   "harga_pada": "2026-12-04",
   "pe": 28.988698077205346,
-  "pb": 1.5109,
+  "pb": 1.507,
   "pbv": 1.5070468748807717,
   "eps": 68.13,
   "roe": 0.05129,
@@ -230,8 +230,8 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-12-04",
-  "n_total": 1670,
+  "akhir": "2026-12-07",
+  "n_total": 1671,
   "periode": {
    "5": {
     "n": 5,
@@ -243,11 +243,11 @@
    },
    "20": {
     "n": 20,
-    "beli": 1300,
+    "beli": 1100,
     "jual": 2200,
-    "net": -900,
-    "porsi_beli_pct": 5.8558558558558556,
-    "porsi_jual_pct": 9.90990990990991
+    "net": -1100,
+    "porsi_beli_pct": 15.068493150684931,
+    "porsi_jual_pct": 30.136986301369863
    }
   },
   "isian_stockbit": []
@@ -275,9 +275,9 @@
  },
  "freq": 3,
  "ukuran_order": 1.3333,
- "peringkat_value": 810,
- "peringkat_volume": 821,
- "peringkat_freq": 817,
+ "peringkat_value": 1,
+ "peringkat_volume": 1,
+ "peringkat_freq": 1,
  "porsi_asing": 0.0,
  "net_asing_rp": 0,
  "label_fd": "F 0% : D 100%",
@@ -287,12 +287,12 @@
  "asing_net_5h": 1200000,
  "asing_net_20h": -1760500,
  "asing_streak": 0,
- "tiket_broker_maks": null,
- "broker_tiket_maks_kode": null,
- "bval_maks": null,
- "nego_blok_rp": null,
+ "tiket_broker_maks": 263333.0,
+ "broker_tiket_maks_kode": "GR",
+ "bval_maks": 790000.0,
+ "nego_blok_rp": 0.0,
  "nego_broker_maks_kode": null,
- "top3_pct": null,
- "number_broker_buysell": null,
- "label_accdist": null
+ "top3_pct": 200,
+ "number_broker_buysell": -2,
+ "label_accdist": "Acc"
 }

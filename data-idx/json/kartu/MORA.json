@@ -47,8 +47,8 @@
  "stop_asal": "klaster",
  "stop_pct": 62.22222222222222,
  "er": 0.1394351416708491,
- "er_persentil": 0.8771929824561403,
- "er_n_populasi": 342,
+ "er_persentil": 0.872093023255814,
+ "er_n_populasi": 344,
  "likuiditas_median20": 2857968000.0,
  "kualitas": {
   "riwayat": "cukup",
@@ -56,7 +56,7 @@
   "lilin": 1036,
   "nilai20": 2857968000.0
  },
- "beku": 3,
+ "beku": 4,
  "beku_sejak": "2026-12-01",
  "dihitung": "2026-12-01",
  "rsi": 20.37638966535802,
@@ -186,10 +186,10 @@
  },
  "fundamental": {
   "name": "PT Mora Telematika Indonesia Tbk",
-  "updated": "2026-11-28 04:46",
+  "updated": "2026-12-05 04:23",
   "harga_pada": "2026-12-01",
   "pe": 46.00371747211896,
-  "pb": 2.6121,
+  "pb": 2.599,
   "pbv": 2.5989709125275646,
   "eps": 21.52,
   "roe": 0.062030002,
@@ -198,7 +198,7 @@
   "rev_yoy": null,
   "ni_yoy": null,
   "dividend_yield": 0.0,
-  "beta": 0.66,
+  "beta": 0.81,
   "shares": 47774192736,
   "float_pct": 18.88,
   "week52_high": 16725,
@@ -216,24 +216,24 @@
    "frekuensi": "kali"
   },
   "mulai": "2022-08-08",
-  "akhir": "2026-12-04",
-  "n_total": 1039,
+  "akhir": "2026-12-07",
+  "n_total": 1040,
   "periode": {
    "5": {
     "n": 5,
-    "beli": 1013200,
-    "jual": 497600,
-    "net": 515600,
-    "porsi_beli_pct": 18.66961488852036,
-    "porsi_jual_pct": 9.168969964989865
+    "beli": 383000,
+    "jual": 248200,
+    "net": 134800,
+    "porsi_beli_pct": 17.628647703212742,
+    "porsi_jual_pct": 11.424100156494523
    },
    "20": {
     "n": 20,
-    "beli": 7325300,
-    "jual": 11383900,
-    "net": -4058600,
-    "porsi_beli_pct": 8.634873558801376,
-    "porsi_jual_pct": 13.419045923858269
+    "beli": 7283000,
+    "jual": 11037300,
+    "net": -3754300,
+    "porsi_beli_pct": 8.623180169172043,
+    "porsi_jual_pct": 13.068327129095508
    }
   },
   "isian_stockbit": []
@@ -273,12 +273,12 @@
  "asing_net_5h": 662559500,
  "asing_net_20h": -5697195000,
  "asing_streak": 2,
- "tiket_broker_maks": null,
- "broker_tiket_maks_kode": null,
- "bval_maks": null,
- "nego_blok_rp": null,
+ "tiket_broker_maks": 6421155.0,
+ "broker_tiket_maks_kode": "GR",
+ "bval_maks": 616687500.0,
+ "nego_blok_rp": 0.0,
  "nego_broker_maks_kode": null,
- "top3_pct": null,
- "number_broker_buysell": null,
- "label_accdist": null
+ "top3_pct": 118.53,
+ "number_broker_buysell": 4,
+ "label_accdist": "Dist"
 }

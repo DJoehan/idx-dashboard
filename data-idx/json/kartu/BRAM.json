@@ -61,8 +61,8 @@
  "stop_asal": "klaster",
  "stop_pct": 3.6637931034482754,
  "er": 0.27722772277227725,
- "er_persentil": 94.15204678362574,
- "er_n_populasi": 342,
+ "er_persentil": 94.18604651162791,
+ "er_n_populasi": 344,
  "likuiditas_median20": 4298000.0,
  "kualitas": {
   "riwayat": "cukup",
@@ -70,7 +70,7 @@
   "lilin": 5817,
   "nilai20": 4298000.0
  },
- "beku": 1,
+ "beku": 2,
  "beku_sejak": "2026-12-03",
  "dihitung": "2026-12-03",
  "rsi": 54.72075463797872,
@@ -200,18 +200,18 @@
  },
  "fundamental": {
   "name": "PT Indo Kordsa Tbk",
-  "updated": "2026-11-28 04:36",
+  "updated": "2026-12-05 04:10",
   "harga_pada": "2026-12-03",
-  "pe": 12.718252336704767,
-  "pb": 0.5091,
-  "pbv": 0.5260770975056689,
-  "eps": 364.83,
+  "pe": 12.360478435760143,
+  "pb": 0.5245,
+  "pbv": 0.5244786862713183,
+  "eps": 375.39,
   "roe": 0.052550003,
   "der": 1.299,
   "npm": 0.06231,
   "rev_yoy": null,
   "ni_yoy": null,
-  "dividend_yield": 4.33,
+  "dividend_yield": 4.31,
   "beta": 0.12,
   "shares": 450056980,
   "float_pct": 6.33,
@@ -230,8 +230,8 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-12-04",
-  "n_total": 1670,
+  "akhir": "2026-12-07",
+  "n_total": 1671,
   "periode": {
    "5": {
     "n": 5,
@@ -239,15 +239,15 @@
     "jual": 300,
     "net": -300,
     "porsi_beli_pct": 0.0,
-    "porsi_jual_pct": 6.521739130434782
+    "porsi_jual_pct": 8.333333333333332
    },
    "20": {
     "n": 20,
     "beli": 500,
     "jual": 1200,
     "net": -700,
-    "porsi_beli_pct": 1.4245014245014245,
-    "porsi_jual_pct": 3.418803418803419
+    "porsi_beli_pct": 1.4326647564469914,
+    "porsi_jual_pct": 3.4383954154727796
    }
   },
   "isian_stockbit": []
@@ -275,9 +275,9 @@
  },
  "freq": 7,
  "ukuran_order": 1.7143,
- "peringkat_value": 2,
- "peringkat_volume": 2,
- "peringkat_freq": 3,
+ "peringkat_value": 1,
+ "peringkat_volume": 1,
+ "peringkat_freq": 1,
  "porsi_asing": 0.0,
  "net_asing_rp": 0,
  "label_fd": "F 0% : D 100%",

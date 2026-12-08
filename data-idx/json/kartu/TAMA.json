@@ -1,16 +1,16 @@
 {
  "kode": "TAMA",
- "tgl": "2026-12-04",
+ "tgl": "2026-12-07",
  "harga": 137.0,
- "prev": 138.0,
- "chg": -0.7246376811594235,
- "n": 1643,
+ "prev": 137.0,
+ "chg": 0.0,
+ "n": 1644,
  "mulai": "2020-02-10",
- "ma20": 136.75,
- "ma50": 148.94,
- "ma200": 164.57,
- "atr": 8.193395370045,
- "atr_pct": 5.980580562076642,
+ "ma20": 138.4,
+ "ma50": 147.88,
+ "ma200": 164.995,
+ "atr": 8.322438557898929,
+ "atr_pct": 6.074772669999218,
  "support": [
   {
    "level": 120.0,
@@ -60,23 +60,23 @@
  "stop": 120,
  "stop_asal": "klaster",
  "stop_pct": 12.408759124087592,
- "er": 0.2,
- "er_persentil": 26.31578947368421,
- "er_n_populasi": 342,
+ "er": 0.20326086956521738,
+ "er_persentil": 42.151162790697676,
+ "er_n_populasi": 344,
  "likuiditas_median20": 46854450.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "tipis",
-  "lilin": 1643,
+  "lilin": 1644,
   "nilai20": 46854450.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-12-04",
- "rsi": 47.5254533328947,
+ "dihitung": "2026-12-07",
+ "rsi": 47.525453332894706,
  "stochrsi": [
-  22.338394195362863,
-  18.85843635072752
+  28.0583021740193,
+  21.418485805327226
  ],
  "target": [
   {
@@ -85,30 +85,30 @@
    "sentuhan": 2,
    "terakhir": "2026-11-20",
    "fp": {
-    "n": 1622,
+    "n": 1623,
     "n_efektif": 81,
-    "kena": 766,
+    "kena": 767,
     "stop": 496,
     "lewat": 360,
-    "p_kena": 47.22564734895191,
-    "p_stop": 30.579531442663377,
-    "median_hari": 4.0,
+    "p_kena": 47.25816389402341,
+    "p_stop": 30.560690080098585,
+    "median_hari": 4,
     "q1": 2,
     "q3": 8,
-    "harapan": 0.6867254088401262
+    "harapan": 0.692148899712616
    },
    "fp60": {
-    "n": 1582,
+    "n": 1583,
     "n_efektif": 26,
     "kena": 842,
-    "stop": 566,
+    "stop": 567,
     "lewat": 174,
-    "p_kena": 53.22376738305942,
-    "p_stop": 35.77749683944374,
+    "p_kena": 53.19014529374605,
+    "p_stop": 35.818066961465576,
     "median_hari": 4.0,
     "q1": 2,
     "q3": 11,
-    "harapan": 0.6108870781695526
+    "harapan": 0.6026624122174002
    }
   },
   {
@@ -117,30 +117,30 @@
    "sentuhan": 6,
    "terakhir": "2026-10-06",
    "fp": {
-    "n": 1622,
+    "n": 1623,
     "n_efektif": 81,
-    "kena": 187,
+    "kena": 188,
     "stop": 662,
     "lewat": 773,
-    "p_kena": 11.52897657213317,
-    "p_stop": 40.81381011097411,
-    "median_hari": 12,
+    "p_kena": 11.583487369069625,
+    "p_stop": 40.788662969808996,
+    "median_hari": 12.0,
     "q1": 8,
     "q3": 15,
-    "harapan": 0.23715877487467107
+    "harapan": 0.26534623185863815
    },
    "fp60": {
-    "n": 1582,
+    "n": 1583,
     "n_efektif": 26,
     "kena": 318,
-    "stop": 860,
+    "stop": 861,
     "lewat": 404,
-    "p_kena": 20.101137800252843,
-    "p_stop": 54.36156763590392,
+    "p_kena": 20.088439671509793,
+    "p_stop": 54.3903979785218,
     "median_hari": 17.0,
     "q1": 11,
     "q3": 32,
-    "harapan": 2.497992931427465
+    "harapan": 2.48857615817698
    }
   },
   {
@@ -149,30 +149,30 @@
    "sentuhan": 1,
    "terakhir": "2026-05-19",
    "fp": {
-    "n": 1622,
+    "n": 1623,
     "n_efektif": 81,
     "kena": 60,
     "stop": 669,
-    "lewat": 893,
-    "p_kena": 3.6991368680641186,
-    "p_stop": 41.245376078914916,
+    "lewat": 894,
+    "p_kena": 3.6968576709796674,
+    "p_stop": 41.21996303142329,
     "median_hari": 15.0,
     "q1": 10,
     "q3": 17,
-    "harapan": -2.012924478205694
+    "harapan": -2.0116842289893007
    },
    "fp60": {
-    "n": 1582,
+    "n": 1583,
     "n_efektif": 26,
     "kena": 164,
-    "stop": 904,
+    "stop": 905,
     "lewat": 514,
-    "p_kena": 10.366624525916562,
-    "p_stop": 57.14285714285714,
+    "p_kena": 10.360075805432722,
+    "p_stop": 57.16993051168667,
     "median_hari": 28.5,
     "q1": 17,
     "q3": 39,
-    "harapan": 1.6111915989184897
+    "harapan": 1.6023350286575875
    }
   }
  ],
@@ -200,10 +200,10 @@
  },
  "fundamental": {
   "name": "PT Lancartama Sejati Tbk",
-  "updated": "2026-11-28 04:53",
-  "harga_pada": "2026-12-04",
+  "updated": "2026-12-05 04:31",
+  "harga_pada": "2026-12-07",
   "pe": null,
-  "pb": -2.7245,
+  "pb": -2.6285,
   "pbv": null,
   "eps": -3.556,
   "roe": 1.58065,
@@ -212,13 +212,13 @@
   "rev_yoy": null,
   "ni_yoy": null,
   "dividend_yield": 0.0,
-  "beta": -0.25,
+  "beta": -0.27,
   "shares": 1200000696,
   "float_pct": 27.33,
   "week52_high": 290,
   "week52_low": 32,
-  "pb_keystats": -2.65,
-  "pe_keystats": -1.68,
+  "pb_keystats": -2.63,
+  "pe_keystats": -1.66,
   "roe_keystats": 158.06
  },
  "asing": {
@@ -230,8 +230,8 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-02-10",
-  "akhir": "2026-12-04",
-  "n_total": 1643,
+  "akhir": "2026-12-07",
+  "n_total": 1644,
   "periode": {
    "5": {
     "n": 5,
@@ -252,38 +252,38 @@
   },
   "isian_stockbit": []
  },
- "ma5": 136.8,
- "ma100": 184.0,
- "ma150": 180.27333333333334,
+ "ma5": 136.2,
+ "ma100": 183.66,
+ "ma150": 180.04666666666665,
  "bb20": {
-  "mid": 136.75,
-  "atas": 158.04671336145557,
-  "bawah": 115.45328663854443
+  "mid": 138.4,
+  "atas": 153.50496607079936,
+  "bawah": 123.29503392920064
  },
- "posisi_bb": 0.0117,
+ "posisi_bb": -0.0927,
  "ichimoku": {
-  "tenkan": 140.0,
+  "tenkan": 139.0,
   "kijun": 119.5,
-  "senkou_a": 129.75,
+  "senkou_a": 129.25,
   "senkou_b": 148.5,
   "di_atas_kumo": false
  },
  "regresi60": {
-  "kemiringan": -1.3963323145318145,
-  "tengah": 115.47486338797813,
-  "posisi": 1.0593
+  "kemiringan": -1.3805501528202277,
+  "tengah": 115.14043715846996,
+  "posisi": 1.0685
  },
- "freq": 83,
- "ukuran_order": 142.3012,
- "peringkat_value": 458,
- "peringkat_volume": 434,
- "peringkat_freq": 574,
+ "freq": 78,
+ "ukuran_order": 59.141,
+ "peringkat_value": 602,
+ "peringkat_volume": 529,
+ "peringkat_freq": 612,
  "porsi_asing": 0.0,
  "net_asing_rp": 0,
  "label_fd": "F 0% : D 100%",
- "tiket_avg": 1999214.46,
- "tiket_avg_med60": 1658795.35,
- "tiket_lonjakan": 1.2052,
+ "tiket_avg": 763029.49,
+ "tiket_avg_med60": 1642831.94,
+ "tiket_lonjakan": 0.4645,
  "asing_net_5h": 0,
  "asing_net_20h": 0,
  "asing_streak": 0,
