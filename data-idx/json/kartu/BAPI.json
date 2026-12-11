@@ -1,20 +1,20 @@
 {
  "kode": "BAPI",
- "tgl": "2026-12-08",
+ "tgl": "2026-12-10",
  "harga": 15.0,
  "prev": 15.0,
  "chg": 0.0,
- "n": 1746,
+ "n": 1748,
  "mulai": "2019-09-16",
  "ma20": 15.55,
- "ma50": 16.74,
- "ma200": 21.555,
- "atr": 1.6098641672362441,
- "atr_pct": 10.732427781574962,
+ "ma50": 16.54,
+ "ma200": 21.405,
+ "atr": 1.5921787972598227,
+ "atr_pct": 10.614525315065485,
  "support": [
   {
-   "level": 8.598039215686274,
-   "sentuhan": 102,
+   "level": 8.584158415841584,
+   "sentuhan": 101,
    "terakhir": "2025-08-12",
    "dalam_atr": false,
    "harga": 8
@@ -47,22 +47,22 @@
  "stop_asal": "klaster",
  "stop_pct": 46.666666666666664,
  "er": 0.16666666666666666,
- "er_persentil": 5.637982195845697,
- "er_n_populasi": 337,
- "likuiditas_median20": 185681400.0,
+ "er_persentil": 5.389221556886228,
+ "er_n_populasi": 334,
+ "likuiditas_median20": 164783600.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "tipis",
-  "lilin": 1746,
-  "nilai20": 185681400.0
+  "lilin": 1748,
+  "nilai20": 164783600.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-12-08",
- "rsi": 43.54026935999126,
+ "dihitung": "2026-12-10",
+ "rsi": 43.54026935999125,
  "stochrsi": [
-  29.312090536691755,
-  50.10229140186024
+  5.956527910402847,
+  14.73447010423295
  ],
  "target": [
   {
@@ -71,30 +71,30 @@
    "sentuhan": 21,
    "terakhir": "2026-12-01",
    "fp": {
-    "n": 1725,
+    "n": 1727,
     "n_efektif": 86,
     "kena": 177,
     "stop": 48,
-    "lewat": 1500,
-    "p_kena": 10.26086956521739,
-    "p_stop": 2.782608695652174,
+    "lewat": 1502,
+    "p_kena": 10.2489866821077,
+    "p_stop": 2.779386218876665,
     "median_hari": 7,
     "q1": 4,
     "q3": 13,
-    "harapan": 1.4376811594202898
+    "harapan": 1.4360162130862768
    },
    "fp60": {
-    "n": 1685,
+    "n": 1687,
     "n_efektif": 28,
-    "kena": 269,
+    "kena": 271,
     "stop": 135,
     "lewat": 1281,
-    "p_kena": 15.964391691394658,
-    "p_stop": 8.011869436201781,
+    "p_kena": 16.064018968583284,
+    "p_stop": 8.002371072910492,
     "median_hari": 14,
     "q1": 6,
     "q3": 29,
-    "harapan": 0.5182987141444118
+    "harapan": 0.5492985575973139
    }
   },
   {
@@ -103,30 +103,30 @@
    "sentuhan": 8,
    "terakhir": "2026-10-08",
    "fp": {
-    "n": 1725,
+    "n": 1727,
     "n_efektif": 86,
     "kena": 62,
     "stop": 51,
-    "lewat": 1612,
-    "p_kena": 3.5942028985507246,
-    "p_stop": 2.9565217391304346,
+    "lewat": 1614,
+    "p_kena": 3.590040532715692,
+    "p_stop": 2.9530978575564566,
     "median_hari": 11.0,
     "q1": 9,
     "q3": 15,
-    "harapan": 1.0164251207729464
+    "harapan": 1.015248021617448
    },
    "fp60": {
-    "n": 1685,
+    "n": 1687,
     "n_efektif": 28,
     "kena": 168,
     "stop": 140,
-    "lewat": 1377,
-    "p_kena": 9.970326409495549,
-    "p_stop": 8.30860534124629,
+    "lewat": 1379,
+    "p_kena": 9.95850622406639,
+    "p_stop": 8.29875518672199,
     "median_hari": 27.0,
     "q1": 14,
     "q3": 42,
-    "harapan": 2.7695351137487627
+    "harapan": 2.7662517289073296
    }
   },
   {
@@ -135,30 +135,30 @@
    "sentuhan": 10,
    "terakhir": "2026-09-28",
    "fp": {
-    "n": 1725,
+    "n": 1727,
     "n_efektif": 86,
     "kena": 36,
     "stop": 51,
-    "lewat": 1638,
-    "p_kena": 2.086956521739131,
-    "p_stop": 2.9565217391304346,
+    "lewat": 1640,
+    "p_kena": 2.0845396641574987,
+    "p_stop": 2.9530978575564566,
     "median_hari": 13.5,
     "q1": 12,
     "q3": 17,
-    "harapan": 0.7072463768115946
+    "harapan": 0.7064273306311524
    },
    "fp60": {
-    "n": 1685,
+    "n": 1687,
     "n_efektif": 28,
     "kena": 116,
     "stop": 140,
-    "lewat": 1429,
-    "p_kena": 6.884272997032641,
-    "p_stop": 8.30860534124629,
+    "lewat": 1431,
+    "p_kena": 6.876111440426794,
+    "p_stop": 8.29875518672199,
     "median_hari": 31.5,
     "q1": 18,
     "q3": 46,
-    "harapan": 3.006923837784372
+    "harapan": 3.003359019956531
    }
   }
  ],
@@ -187,7 +187,7 @@
  "fundamental": {
   "name": "PT Bhakti Agung Propertindo Tbk",
   "updated": "2026-12-05 04:08",
-  "harga_pada": "2026-12-08",
+  "harga_pada": "2026-12-10",
   "pe": null,
   "pb": 0.2246,
   "pbv": 0.21056769049357066,
@@ -216,31 +216,31 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-12-08",
-  "n_total": 1672,
+  "akhir": "2026-12-10",
+  "n_total": 1674,
   "periode": {
    "5": {
     "n": 5,
     "beli": 400,
     "jual": 0,
     "net": 400,
-    "porsi_beli_pct": 0.0007533439052594704,
+    "porsi_beli_pct": 0.001417841407349381,
     "porsi_jual_pct": 0.0
    },
    "20": {
     "n": 20,
-    "beli": 1300,
+    "beli": 700,
     "jual": 0,
-    "net": 1300,
-    "porsi_beli_pct": 0.0004129320142378958,
+    "net": 700,
+    "porsi_beli_pct": 0.00024297641948559809,
     "porsi_jual_pct": 0.0
    }
   },
   "isian_stockbit": []
  },
- "ma5": 15.6,
- "ma100": 18.13,
- "ma150": 18.453333333333333,
+ "ma5": 15.2,
+ "ma100": 18.14,
+ "ma150": 18.266666666666666,
  "bb20": {
   "mid": 15.55,
   "atas": 16.72898261225516,
@@ -251,27 +251,27 @@
   "tenkan": 16.0,
   "kijun": 16.0,
   "senkou_a": 16.0,
-  "senkou_b": 21.5,
+  "senkou_b": 18.5,
   "di_atas_kumo": false
  },
  "regresi60": {
-  "kemiringan": -0.13100861350375104,
-  "tengah": 13.785245901639342,
-  "posisi": 0.793
+  "kemiringan": -0.1279522089469297,
+  "tengah": 13.675409836065572,
+  "posisi": 0.8603
  },
- "freq": 174,
- "ukuran_order": 580.6437,
- "peringkat_value": 476,
- "peringkat_volume": 194,
- "peringkat_freq": 470,
+ "freq": 70,
+ "ukuran_order": 520.7571,
+ "peringkat_value": 602,
+ "peringkat_volume": 291,
+ "peringkat_freq": 611,
  "porsi_asing": 0.0,
  "net_asing_rp": 0,
  "label_fd": "F 0% : D 100%",
- "tiket_avg": 871525.86,
- "tiket_avg_med60": 871525.86,
- "tiket_lonjakan": 1.0,
+ "tiket_avg": 739830.0,
+ "tiket_avg_med60": 812188.35,
+ "tiket_lonjakan": 0.9109,
  "asing_net_5h": 6400,
- "asing_net_20h": 20200,
+ "asing_net_20h": 11200,
  "asing_streak": 0,
  "tiket_broker_maks": null,
  "broker_tiket_maks_kode": null,

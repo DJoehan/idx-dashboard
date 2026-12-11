@@ -1,16 +1,16 @@
 {
  "kode": "INPS",
- "tgl": "2026-12-08",
- "harga": 1600.0,
- "prev": 1665.0,
- "chg": -3.9039039039039047,
- "n": 2091,
+ "tgl": "2026-12-10",
+ "harga": 1300.0,
+ "prev": 1440.0,
+ "chg": -9.722222222222221,
+ "n": 2093,
  "mulai": "2018-04-06",
- "ma20": 1380.5,
- "ma50": 1191.2,
- "ma200": 798.65,
- "atr": 81.91546057552485,
- "atr_pct": 5.119716285970303,
+ "ma20": 1411.0,
+ "ma50": 1203.4,
+ "ma200": 809.38,
+ "atr": 91.24343284318215,
+ "atr_pct": 7.0187256033217045,
  "support": [
   {
    "level": 1065.0,
@@ -34,29 +34,70 @@
    "harga": 382
   }
  ],
- "resistance": [],
+ "resistance": [
+  {
+   "level": 2100.0,
+   "sentuhan": 1,
+   "terakhir": "2026-12-03",
+   "dalam_atr": false,
+   "harga": 2100
+  }
+ ],
  "stop": 1065,
  "stop_asal": "klaster",
- "stop_pct": 33.4375,
+ "stop_pct": 18.076923076923077,
  "er": 0.20689655172413793,
- "er_persentil": 46.58753709198813,
- "er_n_populasi": 337,
- "likuiditas_median20": 103320500.0,
+ "er_persentil": 45.209580838323355,
+ "er_n_populasi": 334,
+ "likuiditas_median20": 286286000.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "tipis",
-  "lilin": 2091,
-  "nilai20": 103320500.0
+  "lilin": 2093,
+  "nilai20": 286286000.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-12-08",
- "rsi": 60.44487580276903,
+ "dihitung": "2026-12-10",
+ "rsi": 45.59766554486465,
  "stochrsi": [
   0.0,
-  11.111111111111112
+  0.0
  ],
- "target": [],
+ "target": [
+  {
+   "harga": 2100,
+   "pct": 61.53846153846154,
+   "sentuhan": 1,
+   "terakhir": "2026-12-03",
+   "fp": {
+    "n": 2072,
+    "n_efektif": 104,
+    "kena": 231,
+    "stop": 516,
+    "lewat": 1325,
+    "p_kena": 11.14864864864865,
+    "p_stop": 24.903474903474905,
+    "median_hari": 11,
+    "q1": 7,
+    "q3": 15,
+    "harapan": 2.3589248589248593
+   },
+   "fp60": {
+    "n": 2032,
+    "n_efektif": 34,
+    "kena": 472,
+    "stop": 919,
+    "lewat": 641,
+    "p_kena": 23.228346456692915,
+    "p_stop": 45.226377952755904,
+    "median_hari": 22.0,
+    "q1": 11,
+    "q3": 41,
+    "harapan": 6.11882949727438
+   }
+  }
+ ],
  "musiman": {
   "n": 9,
   "naik": 3,
@@ -82,7 +123,7 @@
  "fundamental": {
   "name": "PT Indah Prakasa Sentosa Tbk",
   "updated": "2026-12-05 04:18",
-  "harga_pada": "2026-12-08",
+  "harga_pada": "2026-12-10",
   "pe": null,
   "pb": -27.4285,
   "pbv": null,
@@ -97,7 +138,7 @@
   "shares": 650000000,
   "float_pct": 34.14,
   "week52_high": 2100,
-  "week52_low": 155,
+  "week52_low": 165,
   "pb_keystats": -28.79,
   "pe_keystats": -143.9,
   "roe_keystats": 20.01
@@ -111,8 +152,8 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-12-08",
-  "n_total": 1672,
+  "akhir": "2026-12-10",
+  "n_total": 1674,
   "periode": {
    "5": {
     "n": 5,
@@ -133,38 +174,38 @@
   },
   "isian_stockbit": []
  },
- "ma5": 1806.0,
- "ma100": 985.5,
- "ma150": 873.5333333333333,
+ "ma5": 1571.0,
+ "ma100": 999.9,
+ "ma150": 882.5666666666667,
  "bb20": {
-  "mid": 1380.5,
-  "atas": 2068.2710374826784,
-  "bawah": 692.7289625173215
+  "mid": 1411.0,
+  "atas": 2067.883551323977,
+  "bawah": 754.116448676023
  },
- "posisi_bb": 0.3191,
+ "posisi_bb": -0.169,
  "ichimoku": {
-  "tenkan": 1755.0,
+  "tenkan": 1700.0,
   "kijun": 1582.5,
-  "senkou_a": 1668.75,
+  "senkou_a": 1641.25,
   "senkou_b": 1582.5,
   "di_atas_kumo": true
  },
  "regresi60": {
-  "kemiringan": 9.077660461239233,
-  "tengah": 1436.3743169398908,
-  "posisi": 0.8472
+  "kemiringan": 9.199777716032232,
+  "tengah": 1451.7267759562842,
+  "posisi": -0.7869
  },
- "freq": 192,
- "ukuran_order": 61.1979,
- "peringkat_value": 207,
- "peringkat_volume": 431,
- "peringkat_freq": 450,
+ "freq": 61,
+ "ukuran_order": 30.8361,
+ "peringkat_value": 395,
+ "peringkat_volume": 599,
+ "peringkat_freq": 632,
  "porsi_asing": 0.0,
  "net_asing_rp": 0,
  "label_fd": "F 0% : D 100%",
- "tiket_avg": 9859763.02,
- "tiket_avg_med60": 9859763.02,
- "tiket_lonjakan": 1.0,
+ "tiket_avg": 4008688.52,
+ "tiket_avg_med60": 9000836.45,
+ "tiket_lonjakan": 0.4454,
  "asing_net_5h": 0,
  "asing_net_20h": 0,
  "asing_streak": 0,

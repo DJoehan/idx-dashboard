@@ -1,0 +1,1909 @@
+{
+ "tanggal": "2026-12-10",
+ "dibangun": "2026-12-11T05:02:42+00:00",
+ "backtest": false,
+ "presets": [
+  {
+   "preset": "scalping",
+   "saham": [
+    {
+     "kode": "SMCB",
+     "close": 775.0,
+     "entry": null,
+     "tp1": 785,
+     "tp2": 795,
+     "sl": 760,
+     "ringkas": {
+      "freq": 9,
+      "ukuran_order": 12.0,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 0.8571
+    },
+    {
+     "kode": "MFMI",
+     "close": 1300.0,
+     "entry": null,
+     "tp1": 1320,
+     "tp2": 1335,
+     "sl": 1275,
+     "ringkas": {
+      "freq": 5,
+      "ukuran_order": 7.4,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 0.8571
+    },
+    {
+     "kode": "DEWA",
+     "close": 274.0,
+     "entry": [
+      262.0,
+      274.0
+     ],
+     "tp1": 294,
+     "tp2": 312,
+     "sl": 244,
+     "ringkas": {
+      "freq": 18184,
+      "ukuran_order": 421.8732,
+      "fd": "F 22% : D 78%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 0.8333
+    },
+    {
+     "kode": "UNTR",
+     "close": 25575.0,
+     "entry": [
+      25200.0,
+      25575.0
+     ],
+     "tp1": 26225,
+     "tp2": 26875,
+     "sl": 24200,
+     "ringkas": {
+      "freq": 3196,
+      "ukuran_order": 6.3673,
+      "fd": "F 52% : D 48%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 0.8333
+    },
+    {
+     "kode": "ICBP",
+     "close": 7275.0,
+     "entry": [
+      7125.0,
+      7275.0
+     ],
+     "tp1": 7475,
+     "tp2": 7650,
+     "sl": 7000,
+     "ringkas": {
+      "freq": 2994,
+      "ukuran_order": 12.3594,
+      "fd": "F 28% : D 72%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 0.8333
+    },
+    {
+     "kode": "IDEA",
+     "close": 494.0,
+     "entry": null,
+     "tp1": 535,
+     "tp2": 575,
+     "sl": 436,
+     "ringkas": {
+      "freq": 1619,
+      "ukuran_order": 172.2909,
+      "fd": "F 17% : D 83%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 0.7143
+    },
+    {
+     "kode": "BHAT",
+     "close": 1770.0,
+     "entry": null,
+     "tp1": 1950,
+     "tp2": 2130,
+     "sl": 1505,
+     "ringkas": {
+      "freq": 376,
+      "ukuran_order": 2.6011,
+      "fd": "F 8% : D 92%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Dist"
+     },
+     "skor": 0.7143
+    },
+    {
+     "kode": "IGAR",
+     "close": 510.0,
+     "entry": null,
+     "tp1": 525,
+     "tp2": 540,
+     "sl": 486,
+     "ringkas": {
+      "freq": 267,
+      "ukuran_order": 17.3933,
+      "fd": "F 5% : D 95%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 0.7143
+    },
+    {
+     "kode": "DPNS",
+     "close": 310.0,
+     "entry": null,
+     "tp1": 330,
+     "tp2": 350,
+     "sl": 280,
+     "ringkas": {
+      "freq": 47,
+      "ukuran_order": 57.9787,
+      "fd": "F 18% : D 82%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 0.7143
+    },
+    {
+     "kode": "BIMA",
+     "close": 82.0,
+     "entry": null,
+     "tp1": 85,
+     "tp2": 88,
+     "sl": 77,
+     "ringkas": {
+      "freq": 27,
+      "ukuran_order": 18.7778,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 0.7143
+    },
+    {
+     "kode": "GLOB",
+     "close": 155.0,
+     "entry": null,
+     "tp1": 164,
+     "tp2": 173,
+     "sl": 142,
+     "ringkas": {
+      "freq": 26,
+      "ukuran_order": 47.6923,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 0.7143
+    },
+    {
+     "kode": "UNIT",
+     "close": 316.0,
+     "entry": null,
+     "tp1": 350,
+     "tp2": 382,
+     "sl": 266,
+     "ringkas": {
+      "freq": 26,
+      "ukuran_order": 3.8846,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Dist"
+     },
+     "skor": 0.7143
+    },
+    {
+     "kode": "MTSM",
+     "close": 500.0,
+     "entry": null,
+     "tp1": 530,
+     "tp2": 555,
+     "sl": 460,
+     "ringkas": {
+      "freq": 10,
+      "ukuran_order": 8.7,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 0.7143
+    },
+    {
+     "kode": "IBST",
+     "close": 8475.0,
+     "entry": null,
+     "tp1": 8800,
+     "tp2": 9100,
+     "sl": 8000,
+     "ringkas": {
+      "freq": 7,
+      "ukuran_order": 1.2857,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Dist"
+     },
+     "skor": 0.7143
+    },
+    {
+     "kode": "BBMD",
+     "close": 1975.0,
+     "entry": null,
+     "tp1": 2010,
+     "tp2": 2030,
+     "sl": 1930,
+     "ringkas": {
+      "freq": 3,
+      "ukuran_order": 1.3333,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 0.7143
+    },
+    {
+     "kode": "FASW",
+     "close": 5275.0,
+     "entry": null,
+     "tp1": 5400,
+     "tp2": 5525,
+     "sl": 5075,
+     "ringkas": {
+      "freq": 1,
+      "ukuran_order": 1.03,
+      "fd": "F 50% : D 50%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Dist"
+     },
+     "skor": 0.7143
+    },
+    {
+     "kode": "IHSG",
+     "close": 5312.355,
+     "entry": [
+      5237.884,
+      5312.355
+     ],
+     "tp1": 5425,
+     "tp2": 5525,
+     "sl": 5150,
+     "ringkas": {
+      "freq": 989720,
+      "ukuran_order": 148.3248,
+      "fd": "F 35% : D 65%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 0.6667
+    },
+    {
+     "kode": "BUMI",
+     "close": 144.0,
+     "entry": [
+      138.0,
+      144.0
+     ],
+     "tp1": 153,
+     "tp2": 162,
+     "sl": 131,
+     "ringkas": {
+      "freq": 21907,
+      "ukuran_order": 814.186,
+      "fd": "F 13% : D 87%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 0.6667
+    },
+    {
+     "kode": "BBCA",
+     "close": 6025.0,
+     "entry": [
+      5875.0,
+      6025.0
+     ],
+     "tp1": 6225,
+     "tp2": 6400,
+     "sl": 5750,
+     "ringkas": {
+      "freq": 19172,
+      "ukuran_order": 48.8214,
+      "fd": "F 61% : D 39%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 0.6667
+    },
+    {
+     "kode": "ADRO",
+     "close": 2370.0,
+     "entry": [
+      2330.0,
+      2370.0
+     ],
+     "tp1": 2450,
+     "tp2": 2530,
+     "sl": 2250,
+     "ringkas": {
+      "freq": 15805,
+      "ukuran_order": 26.6004,
+      "fd": "F 23% : D 77%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 0.6667
+    }
+   ],
+   "n_lolos": 889,
+   "n_sempurna": 0,
+   "ditampilkan": 20
+  },
+  {
+   "preset": "swing",
+   "saham": [
+    {
+     "kode": "BBCA",
+     "close": 6025.0,
+     "entry": [
+      5875.0,
+      6025.0
+     ],
+     "tp1": 6225,
+     "tp2": 6400,
+     "sl": 5750,
+     "ringkas": {
+      "freq": 19172,
+      "ukuran_order": 48.8214,
+      "fd": "F 61% : D 39%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "POLA",
+     "close": 136.0,
+     "entry": [
+      125.0,
+      136.0
+     ],
+     "tp1": 148,
+     "tp2": 159,
+     "sl": 95,
+     "ringkas": {
+      "freq": 5791,
+      "ukuran_order": 90.761,
+      "fd": "F 19% : D 81%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "VOKS",
+     "close": 675.0,
+     "entry": [
+      585.0,
+      675.0
+     ],
+     "tp1": 750,
+     "tp2": 820,
+     "sl": 505,
+     "ringkas": {
+      "freq": 5632,
+      "ukuran_order": 20.4009,
+      "fd": "F 14% : D 86%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "INDF",
+     "close": 7600.0,
+     "entry": [
+      7425.0,
+      7600.0
+     ],
+     "tp1": 7800,
+     "tp2": 8000,
+     "sl": 7275,
+     "ringkas": {
+      "freq": 4633,
+      "ukuran_order": 13.681,
+      "fd": "F 60% : D 40%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "MKNT",
+     "close": 32.0,
+     "entry": null,
+     "tp1": 34,
+     "tp2": 36,
+     "sl": 29,
+     "ringkas": {
+      "freq": 3460,
+      "ukuran_order": 748.2312,
+      "fd": "F 1% : D 99%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "UNTR",
+     "close": 25575.0,
+     "entry": [
+      25200.0,
+      25575.0
+     ],
+     "tp1": 26225,
+     "tp2": 26875,
+     "sl": 24200,
+     "ringkas": {
+      "freq": 3196,
+      "ukuran_order": 6.3673,
+      "fd": "F 52% : D 48%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "MYOR",
+     "close": 1530.0,
+     "entry": [
+      1495.0,
+      1530.0
+     ],
+     "tp1": 1575,
+     "tp2": 1615,
+     "sl": 1465,
+     "ringkas": {
+      "freq": 3103,
+      "ukuran_order": 18.7538,
+      "fd": "F 25% : D 75%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "ICBP",
+     "close": 7275.0,
+     "entry": [
+      7125.0,
+      7275.0
+     ],
+     "tp1": 7475,
+     "tp2": 7650,
+     "sl": 7000,
+     "ringkas": {
+      "freq": 2994,
+      "ukuran_order": 12.3594,
+      "fd": "F 28% : D 72%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "SIDO",
+     "close": 348.0,
+     "entry": [
+      344.0,
+      348.0
+     ],
+     "tp1": 356,
+     "tp2": 364,
+     "sl": 336,
+     "ringkas": {
+      "freq": 2708,
+      "ukuran_order": 83.4435,
+      "fd": "F 38% : D 62%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "JSMR",
+     "close": 2750.0,
+     "entry": [
+      2650.0,
+      2750.0
+     ],
+     "tp1": 2850,
+     "tp2": 2940,
+     "sl": 2600,
+     "ringkas": {
+      "freq": 2128,
+      "ukuran_order": 30.4112,
+      "fd": "F 31% : D 69%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "MANG",
+     "close": 79.0,
+     "entry": [
+      70.0,
+      79.0
+     ],
+     "tp1": 87,
+     "tp2": 94,
+     "sl": 68,
+     "ringkas": {
+      "freq": 1663,
+      "ukuran_order": 255.6001,
+      "fd": "F 14% : D 86%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "AVIA",
+     "close": 334.0,
+     "entry": [
+      332.0,
+      334.0
+     ],
+     "tp1": 344,
+     "tp2": 354,
+     "sl": 320,
+     "ringkas": {
+      "freq": 1620,
+      "ukuran_order": 45.3877,
+      "fd": "F 78% : D 22%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "IDEA",
+     "close": 494.0,
+     "entry": null,
+     "tp1": 535,
+     "tp2": 575,
+     "sl": 436,
+     "ringkas": {
+      "freq": 1619,
+      "ukuran_order": 172.2909,
+      "fd": "F 17% : D 83%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "DEWI",
+     "close": 266.0,
+     "entry": [
+      258.0,
+      266.0
+     ],
+     "tp1": 278,
+     "tp2": 290,
+     "sl": 248,
+     "ringkas": {
+      "freq": 1327,
+      "ukuran_order": 60.1228,
+      "fd": "F 10% : D 90%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "ASPR",
+     "close": 218.0,
+     "entry": [
+      210.0,
+      218.0
+     ],
+     "tp1": 232,
+     "tp2": 244,
+     "sl": 185,
+     "ringkas": {
+      "freq": 1317,
+      "ukuran_order": 153.1124,
+      "fd": "F 7% : D 93%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "GULA",
+     "close": 800.0,
+     "entry": [
+      790.0,
+      800.0
+     ],
+     "tp1": 825,
+     "tp2": 850,
+     "sl": 760,
+     "ringkas": {
+      "freq": 1144,
+      "ukuran_order": 65.0594,
+      "fd": "F 24% : D 76%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "ACES",
+     "close": 354.0,
+     "entry": [
+      346.0,
+      354.0
+     ],
+     "tp1": 364,
+     "tp2": 374,
+     "sl": 340,
+     "ringkas": {
+      "freq": 1141,
+      "ukuran_order": 105.4978,
+      "fd": "F 37% : D 63%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "CMRY",
+     "close": 4390.0,
+     "entry": [
+      4360.0,
+      4390.0
+     ],
+     "tp1": 4520,
+     "tp2": 4640,
+     "sl": 4200,
+     "ringkas": {
+      "freq": 1018,
+      "ukuran_order": 5.5472,
+      "fd": "F 88% : D 12%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "HRME",
+     "close": 51.0,
+     "entry": [
+      49.0,
+      51.0
+     ],
+     "tp1": 57,
+     "tp2": 63,
+     "sl": 42,
+     "ringkas": {
+      "freq": 1008,
+      "ukuran_order": 271.4653,
+      "fd": "F 5% : D 95%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "KKGI",
+     "close": 336.0,
+     "entry": [
+      322.0,
+      336.0
+     ],
+     "tp1": 350,
+     "tp2": 364,
+     "sl": 314,
+     "ringkas": {
+      "freq": 882,
+      "ukuran_order": 53.271,
+      "fd": "F 11% : D 89%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    }
+   ],
+   "n_lolos": 805,
+   "n_sempurna": 32,
+   "ditampilkan": 20
+  },
+  {
+   "preset": "whale-tiket",
+   "saham": [
+    {
+     "kode": "META",
+     "close": 238.0,
+     "entry": null,
+     "tp1": 266,
+     "tp2": 292,
+     "sl": 198,
+     "ringkas": {
+      "freq": 10153,
+      "ukuran_order": 237.4004,
+      "fd": "F 9% : D 91%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Dist"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "BREN",
+     "close": 2850.0,
+     "entry": [
+      2660.0,
+      2850.0
+     ],
+     "tp1": 3060,
+     "tp2": 3260,
+     "sl": 2540,
+     "ringkas": {
+      "freq": 4948,
+      "ukuran_order": 77.8236,
+      "fd": "F 41% : D 59%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "PLAN",
+     "close": 66.0,
+     "entry": [
+      66.0,
+      66.0
+     ],
+     "tp1": 73,
+     "tp2": 79,
+     "sl": 51,
+     "ringkas": {
+      "freq": 1721,
+      "ukuran_order": 438.9494,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "IDEA",
+     "close": 494.0,
+     "entry": null,
+     "tp1": 535,
+     "tp2": 575,
+     "sl": 436,
+     "ringkas": {
+      "freq": 1619,
+      "ukuran_order": 172.2909,
+      "fd": "F 17% : D 83%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "ASPR",
+     "close": 218.0,
+     "entry": [
+      210.0,
+      218.0
+     ],
+     "tp1": 232,
+     "tp2": 244,
+     "sl": 185,
+     "ringkas": {
+      "freq": 1317,
+      "ukuran_order": 153.1124,
+      "fd": "F 7% : D 93%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "GPRA",
+     "close": 96.0,
+     "entry": [
+      90.0,
+      96.0
+     ],
+     "tp1": 101,
+     "tp2": 105,
+     "sl": 87,
+     "ringkas": {
+      "freq": 981,
+      "ukuran_order": 1670.2854,
+      "fd": "F 9% : D 91%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "DKFT",
+     "close": 735.0,
+     "entry": [
+      710.0,
+      735.0
+     ],
+     "tp1": 770,
+     "tp2": 805,
+     "sl": 685,
+     "ringkas": {
+      "freq": 854,
+      "ukuran_order": 259.4227,
+      "fd": "F 77% : D 23%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "CFIN",
+     "close": 372.0,
+     "entry": [
+      368.0,
+      372.0
+     ],
+     "tp1": 382,
+     "tp2": 390,
+     "sl": 332,
+     "ringkas": {
+      "freq": 707,
+      "ukuran_order": 146.3182,
+      "fd": "F 18% : D 82%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "TRIO",
+     "close": 426.0,
+     "entry": null,
+     "tp1": 450,
+     "tp2": 472,
+     "sl": 392,
+     "ringkas": {
+      "freq": 591,
+      "ukuran_order": 47.1489,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Dist"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "PKPK",
+     "close": 6550.0,
+     "entry": [
+      6450.0,
+      6550.0
+     ],
+     "tp1": 6900,
+     "tp2": 7225,
+     "sl": 6025,
+     "ringkas": {
+      "freq": 506,
+      "ukuran_order": 42.7431,
+      "fd": "F 35% : D 65%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "BHAT",
+     "close": 1770.0,
+     "entry": null,
+     "tp1": 1950,
+     "tp2": 2130,
+     "sl": 1505,
+     "ringkas": {
+      "freq": 376,
+      "ukuran_order": 2.6011,
+      "fd": "F 8% : D 92%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Dist"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "FUJI",
+     "close": 308.0,
+     "entry": [
+      304.0,
+      308.0
+     ],
+     "tp1": 332,
+     "tp2": 356,
+     "sl": 272,
+     "ringkas": {
+      "freq": 363,
+      "ukuran_order": 684.1901,
+      "fd": "F 4% : D 96%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "JECX",
+     "close": 910.0,
+     "entry": [
+      905.0,
+      910.0
+     ],
+     "tp1": 960,
+     "tp2": 1010,
+     "sl": 835,
+     "ringkas": {
+      "freq": 313,
+      "ukuran_order": 151.8754,
+      "fd": "F 50% : D 50%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "MKAP",
+     "close": 1150.0,
+     "entry": [
+      1120.0,
+      1150.0
+     ],
+     "tp1": 1175,
+     "tp2": 1200,
+     "sl": 1105,
+     "ringkas": {
+      "freq": 295,
+      "ukuran_order": 378.0712,
+      "fd": "F 2% : D 98%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "IPAC",
+     "close": 189.0,
+     "entry": null,
+     "tp1": 200,
+     "tp2": 212,
+     "sl": 172,
+     "ringkas": {
+      "freq": 190,
+      "ukuran_order": 23.0316,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Dist"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "MTPS",
+     "close": 81.0,
+     "entry": null,
+     "tp1": 87,
+     "tp2": 93,
+     "sl": 72,
+     "ringkas": {
+      "freq": 54,
+      "ukuran_order": 316.8148,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Dist"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "DPNS",
+     "close": 310.0,
+     "entry": null,
+     "tp1": 330,
+     "tp2": 350,
+     "sl": 280,
+     "ringkas": {
+      "freq": 47,
+      "ukuran_order": 57.9787,
+      "fd": "F 18% : D 82%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "GLOB",
+     "close": 155.0,
+     "entry": null,
+     "tp1": 164,
+     "tp2": 173,
+     "sl": 142,
+     "ringkas": {
+      "freq": 26,
+      "ukuran_order": 47.6923,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "KOIN",
+     "close": 78.0,
+     "entry": null,
+     "tp1": 81,
+     "tp2": 84,
+     "sl": 73,
+     "ringkas": {
+      "freq": 24,
+      "ukuran_order": 25.625,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Dist"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "ARTA",
+     "close": 2390.0,
+     "entry": null,
+     "tp1": 2580,
+     "tp2": 2760,
+     "sl": 2110,
+     "ringkas": {
+      "freq": 3,
+      "ukuran_order": 667.3333,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    }
+   ],
+   "n_lolos": 883,
+   "n_sempurna": 22,
+   "ditampilkan": 20
+  },
+  {
+   "preset": "whale-akdis",
+   "saham": [
+    {
+     "kode": "MKNT",
+     "close": 32.0,
+     "entry": null,
+     "tp1": 34,
+     "tp2": 36,
+     "sl": 29,
+     "ringkas": {
+      "freq": 3460,
+      "ukuran_order": 748.2312,
+      "fd": "F 1% : D 99%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "WSKT",
+     "close": 202.0,
+     "entry": null,
+     "tp1": 216,
+     "tp2": 228,
+     "sl": 183,
+     "ringkas": {
+      "freq": 1826,
+      "ukuran_order": 101.6062,
+      "fd": "F 14% : D 86%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "IDEA",
+     "close": 494.0,
+     "entry": null,
+     "tp1": 535,
+     "tp2": 575,
+     "sl": 436,
+     "ringkas": {
+      "freq": 1619,
+      "ukuran_order": 172.2909,
+      "fd": "F 17% : D 83%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "WIKA",
+     "close": 204.0,
+     "entry": null,
+     "tp1": 220,
+     "tp2": 234,
+     "sl": 182,
+     "ringkas": {
+      "freq": 1563,
+      "ukuran_order": 127.8106,
+      "fd": "F 33% : D 67%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "IGAR",
+     "close": 510.0,
+     "entry": null,
+     "tp1": 525,
+     "tp2": 540,
+     "sl": 486,
+     "ringkas": {
+      "freq": 267,
+      "ukuran_order": 17.3933,
+      "fd": "F 5% : D 95%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "ZINC",
+     "close": 30.0,
+     "entry": null,
+     "tp1": 32,
+     "tp2": 34,
+     "sl": 27,
+     "ringkas": {
+      "freq": 233,
+      "ukuran_order": 226.1416,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "WSBP",
+     "close": 14.0,
+     "entry": null,
+     "tp1": 15,
+     "tp2": 16,
+     "sl": 12,
+     "ringkas": {
+      "freq": 193,
+      "ukuran_order": 1054.5233,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "TRIL",
+     "close": 50.0,
+     "entry": null,
+     "tp1": 51,
+     "tp2": 51,
+     "sl": 49,
+     "ringkas": {
+      "freq": 119,
+      "ukuran_order": 259.7815,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "IPPE",
+     "close": 14.0,
+     "entry": null,
+     "tp1": 15,
+     "tp2": 16,
+     "sl": 12,
+     "ringkas": {
+      "freq": 101,
+      "ukuran_order": 259.5248,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "DPNS",
+     "close": 310.0,
+     "entry": null,
+     "tp1": 330,
+     "tp2": 350,
+     "sl": 280,
+     "ringkas": {
+      "freq": 47,
+      "ukuran_order": 57.9787,
+      "fd": "F 18% : D 82%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "TOYS",
+     "close": 8.0,
+     "entry": null,
+     "tp1": 9,
+     "tp2": 10,
+     "sl": 6,
+     "ringkas": {
+      "freq": 41,
+      "ukuran_order": 516.8537,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "LCGP",
+     "close": 114.0,
+     "entry": null,
+     "tp1": 119,
+     "tp2": 124,
+     "sl": 106,
+     "ringkas": {
+      "freq": 38,
+      "ukuran_order": 383.0263,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "DEAL",
+     "close": 6.0,
+     "entry": null,
+     "tp1": 7,
+     "tp2": 8,
+     "sl": 4,
+     "ringkas": {
+      "freq": 34,
+      "ukuran_order": 495.2353,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "BIMA",
+     "close": 82.0,
+     "entry": null,
+     "tp1": 85,
+     "tp2": 88,
+     "sl": 77,
+     "ringkas": {
+      "freq": 27,
+      "ukuran_order": 18.7778,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "GLOB",
+     "close": 155.0,
+     "entry": null,
+     "tp1": 164,
+     "tp2": 173,
+     "sl": 142,
+     "ringkas": {
+      "freq": 26,
+      "ukuran_order": 47.6923,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "INTA",
+     "close": 61.0,
+     "entry": null,
+     "tp1": 66,
+     "tp2": 70,
+     "sl": 54,
+     "ringkas": {
+      "freq": 20,
+      "ukuran_order": 62.2,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "ALTO",
+     "close": 18.0,
+     "entry": null,
+     "tp1": 19,
+     "tp2": 20,
+     "sl": 16,
+     "ringkas": {
+      "freq": 13,
+      "ukuran_order": 34.4615,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "MTSM",
+     "close": 500.0,
+     "entry": null,
+     "tp1": 530,
+     "tp2": 555,
+     "sl": 460,
+     "ringkas": {
+      "freq": 10,
+      "ukuran_order": 8.7,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "SMCB",
+     "close": 775.0,
+     "entry": null,
+     "tp1": 785,
+     "tp2": 795,
+     "sl": 760,
+     "ringkas": {
+      "freq": 9,
+      "ukuran_order": 12.0,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "MFMI",
+     "close": 1300.0,
+     "entry": null,
+     "tp1": 1320,
+     "tp2": 1335,
+     "sl": 1275,
+     "ringkas": {
+      "freq": 5,
+      "ukuran_order": 7.4,
+      "fd": "F 0% : D 100%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Acc"
+     },
+     "skor": 1.0
+    }
+   ],
+   "n_lolos": 126,
+   "n_sempurna": 22,
+   "ditampilkan": 20
+  },
+  {
+   "preset": "whale-asing",
+   "saham": [
+    {
+     "kode": "KOTA",
+     "close": 66.0,
+     "entry": [
+      61.0,
+      66.0
+     ],
+     "tp1": 74,
+     "tp2": 81,
+     "sl": 55,
+     "ringkas": {
+      "freq": 11320,
+      "ukuran_order": 618.9679,
+      "fd": "F 20% : D 80%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "TLKM",
+     "close": 2110.0,
+     "entry": [
+      2080.0,
+      2110.0
+     ],
+     "tp1": 2190,
+     "tp2": 2260,
+     "sl": 1995,
+     "ringkas": {
+      "freq": 10665,
+      "ukuran_order": 60.0609,
+      "fd": "F 70% : D 30%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "BRIS",
+     "close": 1150.0,
+     "entry": [
+      1105.0,
+      1150.0
+     ],
+     "tp1": 1200,
+     "tp2": 1250,
+     "sl": 1075,
+     "ringkas": {
+      "freq": 7860,
+      "ukuran_order": 38.4193,
+      "fd": "F 37% : D 63%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "INDF",
+     "close": 7600.0,
+     "entry": [
+      7425.0,
+      7600.0
+     ],
+     "tp1": 7800,
+     "tp2": 8000,
+     "sl": 7275,
+     "ringkas": {
+      "freq": 4633,
+      "ukuran_order": 13.681,
+      "fd": "F 60% : D 40%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "MEDC",
+     "close": 1240.0,
+     "entry": [
+      1215.0,
+      1240.0
+     ],
+     "tp1": 1295,
+     "tp2": 1345,
+     "sl": 1160,
+     "ringkas": {
+      "freq": 3702,
+      "ukuran_order": 114.5843,
+      "fd": "F 32% : D 68%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "MYOR",
+     "close": 1530.0,
+     "entry": [
+      1495.0,
+      1530.0
+     ],
+     "tp1": 1575,
+     "tp2": 1615,
+     "sl": 1465,
+     "ringkas": {
+      "freq": 3103,
+      "ukuran_order": 18.7538,
+      "fd": "F 25% : D 75%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "SIDO",
+     "close": 348.0,
+     "entry": [
+      344.0,
+      348.0
+     ],
+     "tp1": 356,
+     "tp2": 364,
+     "sl": 336,
+     "ringkas": {
+      "freq": 2708,
+      "ukuran_order": 83.4435,
+      "fd": "F 38% : D 62%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "INDY",
+     "close": 1590.0,
+     "entry": [
+      1550.0,
+      1590.0
+     ],
+     "tp1": 1690,
+     "tp2": 1790,
+     "sl": 1440,
+     "ringkas": {
+      "freq": 2582,
+      "ukuran_order": 37.7889,
+      "fd": "F 31% : D 69%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "ISAT",
+     "close": 1425.0,
+     "entry": [
+      1395.0,
+      1425.0
+     ],
+     "tp1": 1495,
+     "tp2": 1565,
+     "sl": 1320,
+     "ringkas": {
+      "freq": 2292,
+      "ukuran_order": 60.9908,
+      "fd": "F 53% : D 47%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "TOBA",
+     "close": 380.0,
+     "entry": [
+      374.0,
+      380.0
+     ],
+     "tp1": 412,
+     "tp2": 442,
+     "sl": 334,
+     "ringkas": {
+      "freq": 2047,
+      "ukuran_order": 65.702,
+      "fd": "F 23% : D 77%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "AMRT",
+     "close": 1040.0,
+     "entry": [
+      1020.0,
+      1040.0
+     ],
+     "tp1": 1085,
+     "tp2": 1130,
+     "sl": 975,
+     "ringkas": {
+      "freq": 1991,
+      "ukuran_order": 59.1888,
+      "fd": "F 61% : D 39%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "AVIA",
+     "close": 334.0,
+     "entry": [
+      332.0,
+      334.0
+     ],
+     "tp1": 344,
+     "tp2": 354,
+     "sl": 320,
+     "ringkas": {
+      "freq": 1620,
+      "ukuran_order": 45.3877,
+      "fd": "F 78% : D 22%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "SMGR",
+     "close": 1540.0,
+     "entry": [
+      1500.0,
+      1540.0
+     ],
+     "tp1": 1600,
+     "tp2": 1655,
+     "sl": 1455,
+     "ringkas": {
+      "freq": 1576,
+      "ukuran_order": 29.2595,
+      "fd": "F 37% : D 63%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "PGEO",
+     "close": 855.0,
+     "entry": [
+      840.0,
+      855.0
+     ],
+     "tp1": 890,
+     "tp2": 920,
+     "sl": 805,
+     "ringkas": {
+      "freq": 1176,
+      "ukuran_order": 42.1565,
+      "fd": "F 23% : D 77%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "PTPP",
+     "close": 161.0,
+     "entry": null,
+     "tp1": 170,
+     "tp2": 178,
+     "sl": 148,
+     "ringkas": {
+      "freq": 602,
+      "ukuran_order": 82.6246,
+      "fd": "F 20% : D 80%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": "Dist"
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "SILO",
+     "close": 1550.0,
+     "entry": [
+      1480.0,
+      1550.0
+     ],
+     "tp1": 1615,
+     "tp2": 1680,
+     "sl": 1450,
+     "ringkas": {
+      "freq": 600,
+      "ukuran_order": 9.825,
+      "fd": "F 62% : D 38%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "WBSA",
+     "close": 448.0,
+     "entry": [
+      442.0,
+      448.0
+     ],
+     "tp1": 472,
+     "tp2": 496,
+     "sl": 412,
+     "ringkas": {
+      "freq": 367,
+      "ukuran_order": 15.4441,
+      "fd": "F 42% : D 58%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "TBIG",
+     "close": 1450.0,
+     "entry": [
+      1415.0,
+      1450.0
+     ],
+     "tp1": 1515,
+     "tp2": 1575,
+     "sl": 1350,
+     "ringkas": {
+      "freq": 293,
+      "ukuran_order": 19.2355,
+      "fd": "F 52% : D 48%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "INTP",
+     "close": 6200.0,
+     "entry": [
+      6175.0,
+      6200.0
+     ],
+     "tp1": 6400,
+     "tp2": 6575,
+     "sl": 5925,
+     "ringkas": {
+      "freq": 283,
+      "ukuran_order": 5.4629,
+      "fd": "F 57% : D 43%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    },
+    {
+     "kode": "IPCC",
+     "close": 995.0,
+     "entry": [
+      995.0,
+      995.0
+     ],
+     "tp1": 1015,
+     "tp2": 1035,
+     "sl": 965,
+     "ringkas": {
+      "freq": 174,
+      "ukuran_order": 25.0172,
+      "fd": "F 28% : D 72%",
+      "bandar_top1_kode": null,
+      "bandar_top1_avg": null,
+      "label_accdist": null
+     },
+     "skor": 1.0
+    }
+   ],
+   "n_lolos": 417,
+   "n_sempurna": 25,
+   "ditampilkan": 20
+  }
+ ]
+}

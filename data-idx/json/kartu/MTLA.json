@@ -1,16 +1,16 @@
 {
  "kode": "MTLA",
- "tgl": "2026-12-08",
+ "tgl": "2026-12-10",
  "harga": 700.0,
  "prev": 700.0,
  "chg": 0.0,
- "n": 3749,
+ "n": 3751,
  "mulai": "2011-06-20",
  "ma20": 700.5,
- "ma50": 701.8,
- "ma200": 575.18,
- "atr": 17.698466226927806,
- "atr_pct": 2.528352318132544,
+ "ma50": 701.2,
+ "ma200": 576.18,
+ "atr": 16.28082036913673,
+ "atr_pct": 2.325831481305247,
  "support": [
   {
    "level": 685.0,
@@ -20,18 +20,18 @@
    "harga": 685
   },
   {
+   "level": 670.0,
+   "sentuhan": 1,
+   "terakhir": "2026-12-03",
+   "dalam_atr": false,
+   "harga": 670
+  },
+  {
    "level": 642.5,
    "sentuhan": 2,
    "terakhir": "2026-10-28",
    "dalam_atr": false,
    "harga": 640
-  },
-  {
-   "level": 502.6190476190476,
-   "sentuhan": 21,
-   "terakhir": "2026-09-24",
-   "dalam_atr": false,
-   "harga": 500
   }
  ],
  "resistance": [
@@ -47,18 +47,18 @@
  "stop_asal": "klaster",
  "stop_pct": 2.142857142857143,
  "er": 0.15789473684210525,
- "er_persentil": 2.967359050445104,
- "er_n_populasi": 337,
+ "er_persentil": 2.694610778443114,
+ "er_n_populasi": 334,
  "likuiditas_median20": 6930000.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "tipis",
-  "lilin": 3749,
+  "lilin": 3751,
   "nilai20": 6930000.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-12-08",
+ "dihitung": "2026-12-10",
  "rsi": 53.96029729952432,
  "stochrsi": [
   0.0,
@@ -71,30 +71,30 @@
    "sentuhan": 6,
    "terakhir": "2026-10-26",
    "fp": {
-    "n": 3728,
+    "n": 3730,
     "n_efektif": 186,
     "kena": 858,
-    "stop": 2694,
+    "stop": 2696,
     "lewat": 176,
-    "p_kena": 23.015021459227466,
-    "p_stop": 72.26394849785407,
+    "p_kena": 23.002680965147455,
+    "p_stop": 72.27882037533512,
     "median_hari": 4.0,
     "q1": 2,
     "q3": 8,
-    "harapan": -0.23336909871244638
+    "harapan": -0.23439295289161222
    },
    "fp60": {
-    "n": 3688,
-    "n_efektif": 61,
+    "n": 3690,
+    "n_efektif": 62,
     "kena": 943,
-    "stop": 2743,
+    "stop": 2745,
     "lewat": 2,
-    "p_kena": 25.569414316702822,
-    "p_stop": 74.3763557483731,
+    "p_kena": 25.555555555555554,
+    "p_stop": 74.39024390243902,
     "median_hari": 4,
     "q1": 2,
     "q3": 10,
-    "harapan": -0.13266966222497656
+    "harapan": -0.13375919473480447
    }
   }
  ],
@@ -123,7 +123,7 @@
  "fundamental": {
   "name": "PT Metropolitan Land Tbk",
   "updated": "2026-12-05 04:24",
-  "harga_pada": "2026-12-08",
+  "harga_pada": "2026-12-10",
   "pe": 14.761703922395613,
   "pb": 0.958,
   "pbv": 0.9579828712662618,
@@ -152,31 +152,31 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-12-08",
-  "n_total": 1672,
+  "akhir": "2026-12-10",
+  "n_total": 1674,
   "periode": {
    "5": {
     "n": 5,
     "beli": 6100,
-    "jual": 2300,
-    "net": 3800,
-    "porsi_beli_pct": 13.00639658848614,
-    "porsi_jual_pct": 4.904051172707889
+    "jual": 3300,
+    "net": 2800,
+    "porsi_beli_pct": 6.482465462274177,
+    "porsi_jual_pct": 3.5069075451647183
    },
    "20": {
     "n": 20,
     "beli": 12100,
-    "jual": 12800,
-    "net": -700,
-    "porsi_beli_pct": 1.8151815181518154,
-    "porsi_jual_pct": 1.9201920192019204
+    "jual": 12300,
+    "net": -200,
+    "porsi_beli_pct": 1.8035474735430017,
+    "porsi_jual_pct": 1.833358175585035
    }
   },
   "isian_stockbit": []
  },
  "ma5": 700.0,
- "ma100": 614.5,
- "ma150": 578.8066666666666,
+ "ma100": 618.15,
+ "ma150": 581.4066666666666,
  "bb20": {
   "mid": 700.5,
   "atas": 704.8588989435407,
@@ -187,28 +187,28 @@
   "tenkan": 690.0,
   "kijun": 687.5,
   "senkou_a": 688.75,
-  "senkou_b": 652.5,
+  "senkou_b": 677.5,
   "di_atas_kumo": true
  },
  "regresi60": {
-  "kemiringan": 2.071130869686024,
-  "tengah": 737.5983606557377,
-  "posisi": -0.7524
+  "kemiringan": 1.6248958043901083,
+  "tengah": 730.2677595628415,
+  "posisi": -0.6437
  },
- "freq": 17,
- "ukuran_order": 4.7059,
- "peringkat_value": 768,
- "peringkat_volume": 771,
- "peringkat_freq": 760,
- "porsi_asing": 0.263,
- "net_asing_rp": 2240000,
- "label_fd": "F 26% : D 74%",
- "tiket_avg": 328823.53,
- "tiket_avg_med60": 1020935.19,
- "tiket_lonjakan": 0.3221,
- "asing_net_5h": 2648000,
- "asing_net_20h": -474000,
- "asing_streak": 2,
+ "freq": 10,
+ "ukuran_order": 3.7,
+ "peringkat_value": 788,
+ "peringkat_volume": 786,
+ "peringkat_freq": 787,
+ "porsi_asing": 0.0406,
+ "net_asing_rp": -210000,
+ "label_fd": "F 4% : D 96%",
+ "tiket_avg": 258400.0,
+ "tiket_avg_med60": 1060298.91,
+ "tiket_lonjakan": 0.2437,
+ "asing_net_5h": 1963000,
+ "asing_net_20h": -116000,
+ "asing_streak": -2,
  "tiket_broker_maks": null,
  "broker_tiket_maks_kode": null,
  "bval_maks": null,

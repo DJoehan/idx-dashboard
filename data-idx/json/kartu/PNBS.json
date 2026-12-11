@@ -1,22 +1,22 @@
 {
  "kode": "PNBS",
- "tgl": "2026-12-08",
+ "tgl": "2026-12-10",
  "harga": 35.0,
- "prev": 36.0,
- "chg": -2.777777777777779,
- "n": 3119,
+ "prev": 35.0,
+ "chg": 0.0,
+ "n": 3121,
  "mulai": "2014-01-15",
- "ma20": 36.6,
- "ma50": 37.96,
- "ma200": 47.26,
- "atr": 1.8117086360765564,
- "atr_pct": 5.176310388790161,
+ "ma20": 36.45,
+ "ma50": 37.74,
+ "ma200": 47.08,
+ "atr": 1.837646732127235,
+ "atr_pct": 5.250419234649243,
  "support": [],
  "resistance": [
   {
    "level": 37.0,
-   "sentuhan": 2,
-   "terakhir": "2026-12-01",
+   "sentuhan": 4,
+   "terakhir": "2026-12-03",
    "dalam_atr": false,
    "harga": 37
   },
@@ -38,55 +38,55 @@
  "stop": 33,
  "stop_asal": "fallback5pct",
  "stop_pct": 5.714285714285714,
- "er": 0.21875,
- "er_persentil": 62.61127596439169,
- "er_n_populasi": 337,
- "likuiditas_median20": 41078300.0,
+ "er": 0.21739130434782608,
+ "er_persentil": 59.2814371257485,
+ "er_n_populasi": 334,
+ "likuiditas_median20": 44979900.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "tipis",
-  "lilin": 3119,
-  "nilai20": 41078300.0
+  "lilin": 3121,
+  "nilai20": 44979900.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-12-08",
+ "dihitung": "2026-12-10",
  "rsi": 37.682834655070586,
  "stochrsi": [
-  19.88255528445814,
-  46.64570103607241
+  0.0,
+  9.94127764222907
  ],
  "target": [
   {
    "harga": 37,
    "pct": 5.714285714285714,
-   "sentuhan": 2,
-   "terakhir": "2026-12-01",
+   "sentuhan": 4,
+   "terakhir": "2026-12-03",
    "fp": {
-    "n": 3098,
+    "n": 3100,
     "n_efektif": 155,
-    "kena": 1178,
+    "kena": 1180,
     "stop": 1087,
     "lewat": 833,
-    "p_kena": 38.02453195610071,
-    "p_stop": 35.087153001936734,
+    "p_kena": 38.064516129032256,
+    "p_stop": 35.064516129032256,
     "median_hari": 5.0,
     "q1": 2,
     "q3": 9,
-    "harapan": 0.1678502259522272
+    "harapan": 0.17142857142857126
    },
    "fp60": {
-    "n": 3058,
+    "n": 3060,
     "n_efektif": 51,
     "kena": 1544,
-    "stop": 1200,
+    "stop": 1202,
     "lewat": 314,
-    "p_kena": 50.49051667756703,
-    "p_stop": 39.24133420536298,
+    "p_kena": 50.45751633986928,
+    "p_stop": 39.28104575163399,
     "median_hari": 7.0,
     "q1": 3,
     "q3": 20,
-    "harapan": 0.6428104269830888
+    "harapan": 0.6386554621848739
    }
   },
   {
@@ -95,30 +95,30 @@
    "sentuhan": 2,
    "terakhir": "2026-11-18",
    "fp": {
-    "n": 3098,
+    "n": 3100,
     "n_efektif": 155,
-    "kena": 580,
+    "kena": 581,
     "stop": 1263,
-    "lewat": 1255,
-    "p_kena": 18.72175597159458,
-    "p_stop": 40.768237572627505,
-    "median_hari": 9.0,
+    "lewat": 1256,
+    "p_kena": 18.741935483870968,
+    "p_stop": 40.74193548387097,
+    "median_hari": 9,
     "q1": 4,
     "q3": 14,
-    "harapan": 0.3449229917919392
+    "harapan": 0.3493087557603687
    },
    "fp60": {
-    "n": 3058,
+    "n": 3060,
     "n_efektif": 51,
     "kena": 925,
-    "stop": 1534,
+    "stop": 1536,
     "lewat": 599,
-    "p_kena": 30.2485284499673,
-    "p_stop": 50.16350555918901,
+    "p_kena": 30.22875816993464,
+    "p_stop": 50.19607843137255,
     "median_hari": 15,
     "q1": 7,
     "q3": 30,
-    "harapan": 1.4547323180416698
+    "harapan": 1.4500466853408027
    }
   },
   {
@@ -127,30 +127,30 @@
    "sentuhan": 1,
    "terakhir": "2026-10-20",
    "fp": {
-    "n": 3098,
+    "n": 3100,
     "n_efektif": 155,
     "kena": 264,
     "stop": 1298,
-    "lewat": 1536,
-    "p_kena": 8.521626856036152,
-    "p_stop": 41.89799870884441,
+    "lewat": 1538,
+    "p_kena": 8.516129032258064,
+    "p_stop": 41.87096774193548,
     "median_hari": 11.0,
     "q1": 6,
     "q3": 17,
-    "harapan": -0.4463709305542747
+    "harapan": -0.4460829493087559
    },
    "fp60": {
-    "n": 3058,
+    "n": 3060,
     "n_efektif": 51,
     "kena": 551,
-    "stop": 1613,
+    "stop": 1615,
     "lewat": 894,
-    "p_kena": 18.01831262262917,
-    "p_stop": 52.746893394375405,
+    "p_kena": 18.00653594771242,
+    "p_stop": 52.77777777777778,
     "median_hari": 21,
     "q1": 12,
     "q3": 34,
-    "harapan": 1.1043632626366442
+    "harapan": 1.0999066293183946
    }
   }
  ],
@@ -179,7 +179,7 @@
  "fundamental": {
   "name": "PT Bank Panin Dubai Syariah Tbk",
   "updated": "2026-12-05 04:26",
-  "harga_pada": "2026-12-08",
+  "harga_pada": "2026-12-10",
   "pe": 26.923076923076923,
   "pb": 0.4714,
   "pbv": 0.4583191472644894,
@@ -208,8 +208,8 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-12-08",
-  "n_total": 1672,
+  "akhir": "2026-12-10",
+  "n_total": 1674,
   "periode": {
    "5": {
     "n": 5,
@@ -221,49 +221,49 @@
    },
    "20": {
     "n": 20,
-    "beli": 283600,
+    "beli": 0,
     "jual": 86800,
-    "net": 196800,
-    "porsi_beli_pct": 0.7783660351362552,
-    "porsi_jual_pct": 0.23823050722788067
+    "net": -86800,
+    "porsi_beli_pct": 0.0,
+    "porsi_jual_pct": 0.2106218440088034
    }
   },
   "isian_stockbit": []
  },
- "ma5": 36.2,
- "ma100": 43.9,
- "ma150": 45.986666666666665,
+ "ma5": 35.4,
+ "ma100": 43.59,
+ "ma150": 45.77333333333333,
  "bb20": {
-  "mid": 36.6,
-  "atas": 38.06969384566991,
-  "bawah": 35.13030615433009
+  "mid": 36.45,
+  "atas": 38.17916164657906,
+  "bawah": 34.720838353420945
  },
- "posisi_bb": -1.0887,
+ "posisi_bb": -0.8386,
  "ichimoku": {
-  "tenkan": 36.0,
+  "tenkan": 35.5,
   "kijun": 36.5,
-  "senkou_a": 36.25,
+  "senkou_a": 36.0,
   "senkou_b": 39.5,
   "di_atas_kumo": false
  },
  "regresi60": {
-  "kemiringan": -0.22570158377327035,
-  "tengah": 33.09180327868852,
-  "posisi": 0.7157
+  "kemiringan": -0.20569602667407613,
+  "tengah": 33.18196721311476,
+  "posisi": 0.7025
  },
- "freq": 86,
- "ukuran_order": 145.7442,
- "peringkat_value": 596,
- "peringkat_volume": 424,
- "peringkat_freq": 582,
+ "freq": 87,
+ "ukuran_order": 640.046,
+ "peringkat_value": 422,
+ "peringkat_volume": 240,
+ "peringkat_freq": 574,
  "porsi_asing": 0.0,
  "net_asing_rp": 0,
  "label_fd": "F 0% : D 100%",
- "tiket_avg": 510551.16,
- "tiket_avg_med60": 506975.52,
- "tiket_lonjakan": 1.0071,
+ "tiket_avg": 2240243.68,
+ "tiket_avg_med60": 510551.16,
+ "tiket_lonjakan": 4.3879,
  "asing_net_5h": 0,
- "asing_net_20h": 6540800,
+ "asing_net_20h": -3385200,
  "asing_streak": 0,
  "tiket_broker_maks": null,
  "broker_tiket_maks_kode": null,
