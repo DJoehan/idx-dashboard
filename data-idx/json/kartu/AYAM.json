@@ -1,16 +1,16 @@
 {
  "kode": "AYAM",
- "tgl": "2026-12-10",
+ "tgl": "2026-12-11",
  "harga": 580.0,
- "prev": 570.0,
- "chg": 1.7543859649122862,
- "n": 720,
+ "prev": 580.0,
+ "chg": 0.0,
+ "n": 721,
  "mulai": "2023-11-30",
- "ma20": 537.9,
- "ma50": 511.1,
- "ma200": 414.25,
- "atr": 24.607582418202053,
- "atr_pct": 4.24268662382794,
+ "ma20": 542.0,
+ "ma50": 512.6,
+ "ma200": 415.15,
+ "atr": 24.992755102616194,
+ "atr_pct": 4.30909570734762,
  "support": [
   {
    "level": 475.0,
@@ -39,22 +39,22 @@
  "stop_asal": "klaster",
  "stop_pct": 18.275862068965516,
  "er": 0.1875,
- "er_persentil": 17.664670658682635,
- "er_n_populasi": 334,
- "likuiditas_median20": 17958624200.0,
+ "er_persentil": 17.71771771771772,
+ "er_n_populasi": 333,
+ "likuiditas_median20": 16248419000.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "cukup",
-  "lilin": 720,
-  "nilai20": 17958624200.0
+  "lilin": 721,
+  "nilai20": 16248419000.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-12-10",
+ "dihitung": "2026-12-11",
  "rsi": 66.2279526631025,
  "stochrsi": [
-  35.5730241964246,
-  50.56159422802284
+  34.95997664741275,
+  39.31774179285514
  ],
  "target": [],
  "musiman": {
@@ -82,7 +82,7 @@
  "fundamental": {
   "name": "PT Janu Putra Sejahtera Tbk.",
   "updated": "2026-12-05 04:08",
-  "harga_pada": "2026-12-10",
+  "harga_pada": "2026-12-11",
   "pe": 67.36353077816493,
   "pb": 10.6898,
   "pbv": 10.248074068838788,
@@ -98,8 +98,8 @@
   "float_pct": 20.97,
   "week52_high": 625,
   "week52_low": 280,
-  "pb_keystats": 10.42,
-  "pe_keystats": 68.59,
+  "pb_keystats": 10.34,
+  "pe_keystats": 68.01,
   "roe_keystats": 15.2
  },
  "asing": {
@@ -111,63 +111,63 @@
    "frekuensi": "kali"
   },
   "mulai": "2023-11-30",
-  "akhir": "2026-12-10",
-  "n_total": 720,
+  "akhir": "2026-12-11",
+  "n_total": 721,
   "periode": {
    "5": {
     "n": 5,
-    "beli": 14130700,
-    "jual": 11040900,
-    "net": 3089800,
-    "porsi_beli_pct": 13.19515062550133,
-    "porsi_jual_pct": 10.309916602935285
+    "beli": 12810200,
+    "jual": 11599300,
+    "net": 1210900,
+    "porsi_beli_pct": 12.419422859718944,
+    "porsi_jual_pct": 11.245461552258195
    },
    "20": {
     "n": 20,
-    "beli": 100522900,
-    "jual": 42700500,
-    "net": 57822400,
-    "porsi_beli_pct": 15.986852735625925,
-    "porsi_jual_pct": 6.79095614270574
+    "beli": 100476900,
+    "jual": 43936400,
+    "net": 56540500,
+    "porsi_beli_pct": 16.43293551035014,
+    "porsi_jual_pct": 7.185771334077265
    }
   },
   "isian_stockbit": []
  },
- "ma5": 583.0,
- "ma100": 489.92,
- "ma150": 439.1333333333333,
+ "ma5": 578.0,
+ "ma100": 491.78,
+ "ma150": 440.74666666666667,
  "bb20": {
-  "mid": 537.9,
-  "atas": 607.8654200301835,
-  "bawah": 467.93457996981647
+  "mid": 542.0,
+  "atas": 611.7423830966508,
+  "bawah": 472.25761690334923
  },
- "posisi_bb": 0.6017,
+ "posisi_bb": 0.5449,
  "ichimoku": {
-  "tenkan": 567.5,
+  "tenkan": 577.5,
   "kijun": 549.5,
-  "senkou_a": 558.5,
+  "senkou_a": 563.5,
   "senkou_b": 529.5,
   "di_atas_kumo": true
  },
  "regresi60": {
-  "kemiringan": 0.9625451514309531,
-  "tengah": 537.7617486338797,
-  "posisi": 1.602
+  "kemiringan": 1.0624617949430397,
+  "tengah": 542.0426229508197,
+  "posisi": 1.4201
  },
- "freq": 881,
- "ukuran_order": 212.1703,
- "peringkat_value": 81,
- "peringkat_volume": 127,
- "peringkat_freq": 197,
- "porsi_asing": 0.0934,
- "net_asing_rp": -1321533000,
- "label_fd": "F 9% : D 91%",
- "tiket_avg": 12117022.7,
- "tiket_avg_med60": 12253956.91,
- "tiket_lonjakan": 0.9888,
- "asing_net_5h": 2026755500,
- "asing_net_20h": 30914008600,
- "asing_streak": -3,
+ "freq": 750,
+ "ukuran_order": 261.508,
+ "peringkat_value": 82,
+ "peringkat_volume": 112,
+ "peringkat_freq": 210,
+ "porsi_asing": 0.1153,
+ "net_asing_rp": 126252000,
+ "label_fd": "F 12% : D 88%",
+ "tiket_avg": 15237754.0,
+ "tiket_avg_med60": 12593904.83,
+ "tiket_lonjakan": 1.2099,
+ "asing_net_5h": 900246000,
+ "asing_net_20h": 30298363200,
+ "asing_streak": 1,
  "tiket_broker_maks": null,
  "broker_tiket_maks_kode": null,
  "bval_maks": null,

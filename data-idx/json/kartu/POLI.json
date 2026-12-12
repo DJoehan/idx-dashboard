@@ -1,16 +1,16 @@
 {
  "kode": "POLI",
- "tgl": "2026-12-10",
+ "tgl": "2026-12-11",
  "harga": 625.0,
- "prev": 630.0,
- "chg": -0.7936507936507908,
- "n": 1913,
+ "prev": 625.0,
+ "chg": 0.0,
+ "n": 1914,
  "mulai": "2019-01-10",
- "ma20": 632.75,
- "ma50": 713.2,
- "ma200": 893.525,
- "atr": 36.46875147302297,
- "atr_pct": 5.835000235683675,
+ "ma20": 630.0,
+ "ma50": 708.3,
+ "ma200": 890.825,
+ "atr": 34.22098351066419,
+ "atr_pct": 5.475357361706271,
  "support": [],
  "resistance": [
   {
@@ -38,23 +38,23 @@
  "stop": 590,
  "stop_asal": "fallback5pct",
  "stop_pct": 5.6000000000000005,
- "er": 0.17972350230414746,
- "er_persentil": 12.574850299401197,
- "er_n_populasi": 334,
- "likuiditas_median20": 9339000.0,
+ "er": 0.18002568557830323,
+ "er_persentil": 12.912912912912914,
+ "er_n_populasi": 333,
+ "likuiditas_median20": 7114000.0,
  "kualitas": {
   "riwayat": "cukup",
   "likuiditas": "tipis",
-  "lilin": 1913,
-  "nilai20": 9339000.0
+  "lilin": 1914,
+  "nilai20": 7114000.0
  },
  "beku": 0,
  "beku_sejak": null,
- "dihitung": "2026-12-10",
+ "dihitung": "2026-12-11",
  "rsi": 42.281430835785635,
  "stochrsi": [
-  92.57182160107051,
-  88.45891929077887
+  92.87666753301632,
+  93.86065898954973
  ],
  "target": [
   {
@@ -63,30 +63,30 @@
    "sentuhan": 144,
    "terakhir": "2026-08-07",
    "fp": {
-    "n": 1892,
+    "n": 1893,
     "n_efektif": 95,
     "kena": 193,
-    "stop": 1310,
+    "stop": 1311,
     "lewat": 389,
-    "p_kena": 10.200845665961946,
-    "p_stop": 69.23890063424946,
+    "p_kena": 10.195456946645535,
+    "p_stop": 69.25515055467511,
     "median_hari": 5,
     "q1": 3,
     "q3": 10,
-    "harapan": -1.5923890063424944
+    "harapan": -1.5945060750132063
    },
    "fp60": {
-    "n": 1852,
+    "n": 1853,
     "n_efektif": 31,
     "kena": 270,
-    "stop": 1484,
+    "stop": 1485,
     "lewat": 98,
-    "p_kena": 14.578833693304535,
-    "p_stop": 80.12958963282938,
+    "p_kena": 14.57096600107933,
+    "p_stop": 80.14031300593632,
     "median_hari": 9.0,
     "q1": 4,
     "q3": 25,
-    "harapan": -1.22159827213823
+    "harapan": -1.2239611440906635
    }
   },
   {
@@ -95,30 +95,30 @@
    "sentuhan": 2,
    "terakhir": "2026-10-13",
    "fp": {
-    "n": 1892,
+    "n": 1893,
     "n_efektif": 95,
     "kena": 85,
-    "stop": 1351,
+    "stop": 1352,
     "lewat": 456,
-    "p_kena": 4.492600422832981,
-    "p_stop": 71.40591966173362,
+    "p_kena": 4.490227152667723,
+    "p_stop": 71.42102482831486,
     "median_hari": 8,
     "q1": 5,
     "q3": 13,
-    "harapan": -2.0938689217758992
+    "harapan": -2.095721077654517
    },
    "fp60": {
-    "n": 1852,
+    "n": 1853,
     "n_efektif": 31,
     "kena": 125,
-    "stop": 1550,
+    "stop": 1551,
     "lewat": 177,
-    "p_kena": 6.749460043196544,
-    "p_stop": 83.69330453563715,
+    "p_kena": 6.7458175930922835,
+    "p_stop": 83.70210469508905,
     "median_hari": 13,
     "q1": 7,
     "q3": 25,
-    "harapan": -1.8250539956803462
+    "harapan": -1.827091203453859
    }
   },
   {
@@ -127,30 +127,30 @@
    "sentuhan": 1,
    "terakhir": "2026-06-15",
    "fp": {
-    "n": 1892,
+    "n": 1893,
     "n_efektif": 95,
     "kena": 51,
-    "stop": 1359,
+    "stop": 1360,
     "lewat": 482,
-    "p_kena": 2.6955602536997887,
-    "p_stop": 71.82875264270614,
+    "p_kena": 2.694136291600634,
+    "p_stop": 71.84363444268357,
     "median_hari": 11,
     "q1": 7,
     "q3": 16,
-    "harapan": -2.5128964059196615
+    "harapan": -2.5145272054939247
    },
    "fp60": {
-    "n": 1852,
+    "n": 1853,
     "n_efektif": 31,
     "kena": 92,
-    "stop": 1577,
+    "stop": 1578,
     "lewat": 183,
-    "p_kena": 4.967602591792657,
-    "p_stop": 85.1511879049676,
+    "p_kena": 4.96492174851592,
+    "p_stop": 85.15920129519698,
     "median_hari": 18.5,
     "q1": 11,
     "q3": 33,
-    "harapan": -1.986609071274298
+    "harapan": -1.9885590933621158
    }
   }
  ],
@@ -179,7 +179,7 @@
  "fundamental": {
   "name": "PT Pollux Hotels Group Tbk",
   "updated": "2026-12-05 04:26",
-  "harga_pada": "2026-12-10",
+  "harga_pada": "2026-12-11",
   "pe": 20.10939510939511,
   "pb": 0.5671,
   "pbv": 0.5858532835904839,
@@ -208,8 +208,8 @@
    "frekuensi": "kali"
   },
   "mulai": "2020-01-02",
-  "akhir": "2026-12-10",
-  "n_total": 1674,
+  "akhir": "2026-12-11",
+  "n_total": 1675,
   "periode": {
    "5": {
     "n": 5,
@@ -217,51 +217,51 @@
     "jual": 600,
     "net": -600,
     "porsi_beli_pct": 0.0,
-    "porsi_jual_pct": 0.9724473257698543
+    "porsi_jual_pct": 1.2903225806451613
    },
    "20": {
     "n": 20,
     "beli": 21200,
     "jual": 13300,
     "net": 7900,
-    "porsi_beli_pct": 3.2130948772355263,
-    "porsi_jual_pct": 2.0157623522279478
+    "porsi_beli_pct": 3.4143984538573044,
+    "porsi_jual_pct": 2.142051860202931
    }
   },
   "isian_stockbit": []
  },
- "ma5": 621.0,
- "ma100": 774.45,
- "ma150": 793.6,
+ "ma5": 625.0,
+ "ma100": 773.65,
+ "ma150": 790.2666666666667,
  "bb20": {
-  "mid": 632.75,
-  "atas": 669.0094815186318,
-  "bawah": 596.4905184813682
+  "mid": 630.0,
+  "atas": 659.1547594742265,
+  "bawah": 600.8452405257735
  },
- "posisi_bb": -0.2137,
+ "posisi_bb": -0.1715,
  "ichimoku": {
   "tenkan": 620.0,
-  "kijun": 675.0,
-  "senkou_a": 647.5,
+  "kijun": 667.5,
+  "senkou_a": 643.75,
   "senkou_b": 812.5,
   "di_atas_kumo": false
  },
  "regresi60": {
-  "kemiringan": -5.956098916365657,
-  "tengah": 570.795081967213,
-  "posisi": 1.2382
+  "kemiringan": -5.852736871353153,
+  "tengah": 568.844262295082,
+  "posisi": 1.2644
  },
- "freq": 10,
- "ukuran_order": 2.2,
- "peringkat_value": 807,
- "peringkat_volume": 799,
- "peringkat_freq": 788,
+ "freq": 4,
+ "ukuran_order": 18.25,
+ "peringkat_value": 768,
+ "peringkat_volume": 768,
+ "peringkat_freq": 816,
  "porsi_asing": 0.0,
  "net_asing_rp": 0,
  "label_fd": "F 0% : D 100%",
- "tiket_avg": 135950.0,
+ "tiket_avg": 1140750.0,
  "tiket_avg_med60": 386500.0,
- "tiket_lonjakan": 0.3517,
+ "tiket_lonjakan": 2.9515,
  "asing_net_5h": -367500,
  "asing_net_20h": 5011500,
  "asing_streak": 0,
